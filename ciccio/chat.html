@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>B&B La Quiete – Homepage</title>
+    <link rel="stylesheet" href="design-system.css" />
+  </head>
+  <style>
+    /* ==========================================================
+   DESIGN SYSTEM — B&B La Quiete
+   ========================================================== */
+
+    /* -------- VARIABILI GLOBALI -------- */
+    :root {
+      /* Colori */
+      --color-primary: #3c6e71; /* verde acqua calmo */
+      --color-primary-dark: #25494a;
+      --color-accent: #f4a261; /* arancio sabbia */
+      --color-bg: #f8f8f6; /* sfondo neutro caldo */
+      --color-surface: #ffffff;
+      --color-text: #2f2f2f;
+      --color-text-light: #6f6f6f;
+      --color-border: #e0e0e0;
+
+      /* Tipografia */
+      --font-sans: "Inter", "Poppins", Arial, sans-serif;
+      --font-serif: "Merriweather", Georgia, serif;
+
+      /* Dimensioni testo */
+      --fs-xl: 2.5rem; /* hero title */
+      --fs-l: 1.5rem; /* section heading */
+      --fs-m: 1rem; /* body text */
+      --fs-s: 0.875rem; /* small text */
+
+      /* Spaziatura (8 pt system) */
+      --space-1: 0.5rem;
+      --space-2: 1rem;
+      --space-3: 1.5rem;
+      --space-4: 2rem;
+      --space-5: 3rem;
+
+      /* Ombre e raggi */
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --shadow-soft: 0 2px 6px rgba(0, 0, 0, 0.08);
+      --shadow-hover: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+      /* Transizione */
+      --transition-fast: 0.2s ease;
+    }
+
+    /* -------- BASE RESETS -------- */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: var(--fs-m);
+      color: var(--color-text);
+      background-color: var(--color-bg);
+      line-height: 1.6;
+    }
+
+    /* -------- TIPOGRAFIA -------- */
+    h1,
+    h2,
+    h3,
+    h4,
+    h5 {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      color: var(--color-primary-dark);
+      margin: var(--space-2) 0 var(--space-1);
+    }
+
+    h1 {
+      font-size: var(--fs-xl);
+      line-height: 1.2;
+    }
+    h2 {
+      font-size: var(--fs-l);
+    }
+    p,
+    li {
+      font-family: var(--font-sans);
+    }
+
+    small {
+      font-size: var(--fs-s);
+      color: var(--color-text-light);
+    }
+
+    a {
+      color: var(--color-primary);
+      text-decoration: underline;
+      transition: color var(--transition-fast);
+    }
+    a:hover {
+      color: var(--color-accent);
+    }
+
+    /* -------- LAYOUT -------- */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin-inline: auto;
+      padding-inline: var(--space-2);
+    }
+
+    .section {
+      padding-block: var(--space-4);
+    }
+
+    .section--light {
+      background-color: var(--color-surface);
+    }
+
+    .section--alt {
+      background-color: #f1f3f2;
+    }
+
+    /* -------- HEADER -------- */
+    .header {
+      background-color: var(--color-surface);
+      box-shadow: var(--shadow-soft);
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: var(--space-2);
+    }
+
+    .navbar__logo {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--color-primary-dark);
+      text-decoration: none;
+    }
+
+    .navbar__links {
+      display: flex;
+      gap: var(--space-2);
+    }
+
+    .navbar__links a {
+      text-decoration: none;
+      color: var(--color-text);
+      font-weight: 500;
+      transition: color var(--transition-fast);
+    }
+
+    .navbar__links a:hover {
+      color: var(--color-accent);
+    }
+
+    /* -------- BOTTONI -------- */
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      border-radius: var(--radius-md);
+      border: none;
+      font-weight: 600;
+      font-size: 1rem;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all var(--transition-fast);
+    }
+
+    .btn--primary {
+      background-color: var(--color-primary);
+      color: white;
+    }
+
+    .btn--primary:hover {
+      background-color: var(--color-primary-dark);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .btn--secondary {
+      background-color: var(--color-accent);
+      color: #fff;
+    }
+
+    .btn--secondary:hover {
+      background-color: #e68c42;
+    }
+
+    /* -------- CARD (es. camere / servizi) -------- */
+    .card {
+      background-color: var(--color-surface);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-soft);
+      overflow: hidden;
+      transition: transform var(--transition-fast),
+        box-shadow var(--transition-fast);
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .card__image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .card__body {
+      padding: var(--space-2);
+    }
+
+    .card__title {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: var(--space-1);
+      color: var(--color-primary-dark);
+    }
+
+    .card__text {
+      font-size: 0.95rem;
+      color: var(--color-text-light);
+    }
+
+    /* -------- HERO -------- */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background-size: cover;
+      background-position: center;
+      color: white;
+      min-height: 70vh;
+      position: relative;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.45);
+    }
+
+    .hero__content {
+      position: relative;
+      padding: var(--space-4);
+      z-index: 1;
+    }
+
+    .hero__title {
+      font-size: 3rem;
+      font-family: var(--font-serif);
+      margin-bottom: var(--space-2);
+    }
+
+    /* -------- FOOTER -------- */
+    .footer {
+      background-color: var(--color-primary-dark);
+      color: white;
+      padding: var(--space-3) var(--space-2);
+      text-align: center;
+      font-size: var(--fs-s);
+    }
+
+    .footer a {
+      color: #f4f4f4;
+      text-decoration: underline;
+    }
+
+    /* -------- ACCESSIBILITÀ / UTILITY -------- */
+    .text-center {
+      text-align: center;
+    }
+    .text-right {
+      text-align: right;
+    }
+    .mt-2 {
+      margin-top: var(--space-2);
+    }
+    .mb-2 {
+      margin-bottom: var(--space-2);
+    }
+    .hidden-sm {
+      display: none;
+    }
+
+    @media (min-width: 768px) {
+      .hidden-sm {
+        display: block;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: var(--space-3);
+      }
+    }
+
+    /* -------- FORM -------- */
+    input,
+    textarea,
+    select {
+      width: 100%;
+      padding: 0.6rem;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+    }
+
+    input:focus,
+    textarea:focus,
+    select:focus {
+      outline: 2px solid var(--color-primary);
+      border-color: var(--color-primary);
+    }
+
+    /* -------- ANIMAZIONI OPZIONALI -------- */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeIn 0.6s ease forwards;
+    }
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <nav class="navbar container">
+        <a href="#" class="navbar__logo">B&B La Quiete</a>
+        <div class="navbar__links">
+          <a href="#camere">Camere</a>
+          <a href="#servizi">Servizi</a>
+          <a href="#contatti">Contatti</a>
+          <a href="#" class="btn btn--primary">Prenota Ora</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section
+      class="hero"
+      style="
+        background-image: url('https://picsum.photos/1600/900?grayscale&blur=1');
+      "
+    >
+      <div class="hero__content fade-in">
+        <h1 class="hero__title">Un rifugio di pace tra collina e mare</h1>
+        <p>Scopri la nostra ospitalità autentica nel cuore della natura.</p>
+        <a href="#camere" class="btn btn--secondary mt-2">Scopri le camere</a>
+      </div>
+    </section>
+
+    <!-- CAMERE -->
+    <section id="camere" class="section section--light">
+      <div class="container text-center">
+        <h2>Le nostre camere</h2>
+        <p>Ogni dettaglio è pensato per offrirti relax e comfort.</p>
+
+        <div class="grid mt-2">
+          <div class="card">
+            <div class="card__image">
+              <img
+                src="https://picsum.photos/600/400?random=1"
+                alt="Camera matrimoniale B&B La Quiete"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Camera Matrimoniale</h3>
+              <p class="card__text">
+                Letto king size, bagno privato, balcone vista giardino.
+              </p>
+              <button class="btn btn--primary mt-2">Dettagli & Prezzi</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__image">
+              <img
+                src="https://picsum.photos/600/400?random=2"
+                alt="Camera familiare B&B La Quiete"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Camera Familiare</h3>
+              <p class="card__text">
+                Ideale per 4 persone, ampio spazio e zona living dedicata.
+              </p>
+              <button class="btn btn--primary mt-2">Dettagli & Prezzi</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__image">
+              <img
+                src="https://picsum.photos/600/400?random=3"
+                alt="Camera deluxe con terrazza privata"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Suite Deluxe</h3>
+              <p class="card__text">
+                Terrazza privata panoramica e colazione in camera inclusa.
+              </p>
+              <button class="btn btn--primary mt-2">Dettagli & Prezzi</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIZI -->
+    <section id="servizi" class="section">
+      <div class="container text-center">
+        <h2>I nostri servizi</h2>
+        <p>Il comfort di casa, con l’accoglienza di un luogo speciale.</p>
+
+        <div class="grid mt-2">
+          <div class="card">
+            <div class="card__body">
+              <h3 class="card__title">Wi‑Fi Ultra veloce</h3>
+              <p class="card__text">
+                Connessione
+                stabile in tutta la struttura per smart working o svago.
+              </p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__body">
+              <h3 class="card__title">Piscina Panoramica</h3>
+              <p class="card__text">
+                Un’oasi di relax con vista sulla vallata e servizio bar dedicato.
+              </p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__body">
+              <h3 class="card__title">Colazione Km Zero</h3>
+              <p class="card__text">
+                Prodotti locali freschi ogni mattina, anche per intolleranze e bio.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATTI -->
+    <section id="contatti" class="section section--light">
+      <div class="container text-center">
+        <h2>Contattaci</h2>
+        <p>Vuoi prenotare o avere informazioni? Scrivici subito!</p>
+
+        <form class="mt-2" style="max-width: 600px; margin: auto">
+          <div class="grid">
+            <div>
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input type="email" id="email" required />
+            </div>
+          </div>
+          <div class="mt-2">
+            <label for="messaggio">Messaggio</label>
+            <textarea id="messaggio" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--secondary mt-2">
+            Invia Richiesta
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>
+        &copy; 2025 B&B La Quiete – via dei Ciliegi 12, Umbria • P.IVA 0123456789
+      </p>
+      <p>
+        <a href="#">Privacy Policy</a> | <a href="#">Termini di Servizio</a>
+      </p>
+    </footer>
+  </body>
+</html>

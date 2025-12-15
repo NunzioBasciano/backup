@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Il Giardino Segreto - B&B e Casa Vacanze</title>
+    <style>
+      /* BASE RESET */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Arial", sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background-color: #f4f4f4;
+      }
+
+      /* UTILITY */
+      .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 40px 0;
+      }
+
+      h2 {
+        text-align: center;
+        font-size: 2.5em;
+        margin-bottom: 20px;
+        color: #5d4037; /* Marrone scuro */
+      }
+
+      /* HEADER & NAVBAR */
+      header {
+        background-color: #8d6e63; /* Marrone medio */
+        color: white;
+        padding: 15px 0;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+      }
+
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo a {
+        font-size: 1.8em;
+        font-weight: bold;
+        color: white;
+        text-decoration: none;
+      }
+
+      .nav-links a {
+        color: white;
+        text-decoration: none;
+        margin-left: 25px;
+        font-weight: 500;
+        transition: color 0.3s;
+      }
+
+      .nav-links a:hover {
+        color: #fce4ec; /* Rosa pallido per l'hover */
+      }
+
+      /* HERO SECTION (SLIDER) */
+      .hero {
+        position: relative;
+        height: 80vh; /* Altezza viewport */
+        overflow: hidden;
+        text-align: center;
+        color: white;
+      }
+
+      /* Simulazione Slider */
+      .slider-item {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        transition: opacity 1s ease-in-out;
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .slider-item.active {
+        opacity: 1;
+      }
+
+      /* Immagini di sfondo per lo slider (simulazione) */
+      .slide-1 {
+        background-image: url("https://picsum.photos/1200/800?random=1");
+      }
+      .slide-2 {
+        background-image: url("https://picsum.photos/1200/800?random=2");
+      }
+      .slide-3 {
+        background-image: url("https://picsum.photos/1200/800?random=3");
+      }
+
+      .hero-overlay {
+        background-color: rgba(0, 0, 0, 0.4);
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .hero h1 {
+        font-size: 4em;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+      }
+
+      .hero p {
+        font-size: 1.5em;
+        margin-bottom: 30px;
+      }
+
+      .btn-prenota {
+        background-color: #e57373; /* Rosso corallo */
+        color: white;
+        padding: 12px 30px;
+        text-decoration: none;
+        font-size: 1.2em;
+        border-radius: 5px;
+        transition: background-color 0.3s;
+      }
+
+      .btn-prenota:hover {
+        background-color: #ef5350;
+      }
+
+      /* FEATURES SECTION */
+      .features {
+        background-color: white;
+      }
+
+      .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+      }
+
+      .feature-card {
+        background: #fff;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s;
+      }
+
+      .feature-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .feature-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .feature-content {
+        padding: 20px;
+      }
+
+      .feature-content h3 {
+        color: #5d4037;
+        margin-bottom: 10px;
+      }
+
+      /* TESTIMONIALS SECTION */
+      .testimonials {
+        background-color: #fce4ec; /* Rosa pallido */
+        text-align: center;
+      }
+
+      .testimonial-card {
+        background: white;
+        padding: 30px;
+        border-radius: 8px;
+        margin-top: 30px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+
+      .testimonial-card p {
+        font-style: italic;
+        margin-bottom: 15px;
+      }
+
+      .testimonial-author {
+        font-weight: bold;
+        color: #e57373;
+      }
+
+      /* CONTACT SECTION */
+      .contact {
+        background-color: #efebe9; /* Grigio-marrone chiaro */
+      }
+
+      .contact-content {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+        justify-content: center;
+        margin-top: 40px;
+      }
+
+      .contact-info,
+      .contact-form {
+        flex: 1 1 45%;
+        min-width: 300px;
+      }
+
+      .contact-info h3 {
+        color: #5d4037;
+        margin-bottom: 15px;
+      }
+
+      .contact-info p {
+        margin-bottom: 10px;
+      }
+
+      .contact-form form {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .contact-form input,
+      .contact-form textarea {
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 1em;
+      }
+
+      .contact-form textarea {
+        resize: vertical;
+      }
+
+      .contact-form button {
+        background-color: #8d6e63;
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+      }
+
+      .contact-form button:hover {
+        background-color: #5d4037;
+      }
+
+      /* FOOTER */
+      footer {
+        background-color: #5d4037;
+        color: white;
+        text-align: center;
+        padding: 20px 0;
+        font-size: 0.9em;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="navbar container">
+        <div class="logo"><a href="#">Il Giardino Segreto</a></div>
+        <nav class="nav-links">
+          <a href="#features">Servizi</a>
+          <a href="#testimonials">Recensioni</a>
+          <a href="#contact">Contatti</a>
+          <a href="#" class="btn-prenota">Prenota Ora</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="slider-item slide-1 active">
+        <div class="hero-overlay">
+          <h1>Il Giardino Segreto</h1>
+          <p>La tua oasi di pace nel cuore della città.</p>
+          <a href="#contact" class="btn-prenota">Verifica Disponibilità</a>
+        </div>
+      </div>
+      <div class="slider-item slide-2">
+        <div class="hero-overlay">
+          <h1>Soggiorni Indimenticabili</h1>
+          <p>Camere curate con amore e stile.</p>
+          <a href="#contact" class="btn-prenota">Scopri di più</a>
+        </div>
+      </div>
+      <div class="slider-item slide-3">
+        <div class="hero-overlay">
+          <h1>Colazione Genuina</h1>
+          <p>Inizia la giornata con prodotti locali e freschi.</p>
+          <a href="#contact" class="btn-prenota">Prenota Ora</a>
+        </div>
+      </div>
+
+      <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll(".slider-item");
+        const totalSlides = slides.length;
+
+        function changeSlide() {
+          slides[currentSlide].classList.remove("active");
+          currentSlide = (currentSlide + 1) % totalSlides;
+          slides[currentSlide].classList.add("active");
+        }
+
+        // Inizializza lo slider e cambia ogni 5 secondi
+        slides[currentSlide].classList.add("active");
+        setInterval(changeSlide, 5000);
+      </script>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <h2>Perché Sceglierci?</h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <img
+              src="https://picsum.photos/400/200?random=4"
+              alt="Camera Accogliente"
+            />
+            <div class="feature-content">
+              <h3>Camere Comfort</h3>
+              <p>
+                Dormi sonni tranquilli nelle nostre stanze dotate di ogni
+                comfort moderno, aria condizionata e Wi-Fi gratuito.
+              </p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <img src="https://picsum.photos/400/200?random=5" alt="Colazione" />
+            <div class="feature-content">
+              <h3>Colazione km 0</h3>
+              <p>
+                Gustosa colazione preparata con ingredienti freschi e di
+                provenienza locale per un buongiorno genuino.
+              </p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <img
+              src="https://picsum.photos/400/200?random=6"
+              alt="Posizione Centrale"
+            />
+            <div class="feature-content">
+              <h3>Posizione Strategica</h3>
+              <p>
+                Siamo nel cuore della città, a pochi passi dalle principali
+                attrazioni turistiche e dai mezzi pubblici.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <h2>Cosa Dicono di Noi</h2>
+
+        <div class="feature-grid">
+          <div class="testimonial-card">
+            <p>
+              "Un posto meraviglioso, curato nei minimi dettagli. La colazione è
+              stata eccezionale e l'accoglienza calorosa. Torneremo
+              sicuramente!"
+            </p>
+            <div class="testimonial-author">- Marco R.</div>
+          </div>
+          <div class="testimonial-card">
+            <p>
+              "Perfetto per una vacanza in famiglia. La casa è spaziosa e i
+              bambini hanno adorato il giardino. Un vero rifugio di pace."
+            </p>
+            <div class="testimonial-author">- Elena G.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contattaci e Prenota</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <h3>Contatti</h3>
+            <p>
+              <strong>Indirizzo:</strong> Via dei Fiori, 123 - 00100 Roma (RM)
+            </p>
+            <p><strong>Telefono:</strong> +39 06 1234 5678</p>
+            <p><strong>Email:</strong> info@ilgiardinosegreto.it</p>
+
+            <h3>Orari Check-in/out</h3>
+            <p>Check-in: 14:00 - 20:00</p>
+            <p>Check-out: entro le 10:00</p>
+          </div>
+
+          <div class="contact-form">
+            <h3>Inviaci un Messaggio</h3>
+            <form>
+              <input type="text" placeholder="Nome Completo" required />
+              <input type="email" placeholder="Email" required />
+              <input type="tel" placeholder="Telefono (opzionale)" />
+              <textarea
+                placeholder="Il tuo messaggio o richiesta di prenotazione..."
+                rows="5"
+                required
+              ></textarea>
+              <button type="submit">Invia Richiesta</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        &copy; 2025 Il Giardino Segreto - Tutti i diritti riservati. |
+        <a href="#" style="color: white">Privacy Policy</a>
+      </div>
+    </footer>
+  </body>
+</html>

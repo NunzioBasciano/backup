@@ -1,0 +1,1289 @@
+<!-- https://bebgiardinosegreto.it/
+    https://www.giardinidieva.com/contatti
+-->
+
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Il Giardino Segreto - B&B e Casa Vacanze di Charme</title>
+    <link rel="icon" type="image/x-icon" href="/file.svg" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap");
+      @import url("https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap");
+
+      /* ======================================= */
+      /* BASE & TYPOGRAPHY */
+      /* ======================================= */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Roboto", sans-serif;
+
+        color: #4a4a4a; /* Grigio scuro elegante */
+        background-color: #fcf7ed; /* Bianco crema */
+      }
+
+      /* Titoli con font elegante */
+      h1,
+      h2,
+      h3 {
+        font-family: "Playfair Display", serif;
+        color: #6d4c41; /* Marrone cioccolato per contrasto */
+      }
+
+      h2 {
+        text-align: center;
+        font-size: 2.8em;
+        /*    margin-bottom: 50px; */
+        position: relative;
+      }
+
+      /* UTILITY */
+      .container {
+        width: 90%;
+        max-width: 1300px;
+        margin: 0 auto;
+      }
+
+      /* ======================================= */
+      /* HEADER & NAVBAR */
+      /* ======================================= */
+      header {
+        background-color: #6d4c41; /* Marrone scuro */
+        padding: 20px 0;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        padding-inline: 80px;
+      }
+
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo a {
+        font-size: 2em;
+        font-weight: bold;
+        color: #fff3e0; /* Bianco crema per il logo */
+        text-decoration: none;
+        letter-spacing: 1px;
+      }
+
+      .nav-links a {
+        color: #fff3e0;
+        text-decoration: none;
+        margin-left: 35px;
+        font-weight: 400;
+        transition: color 0.3s;
+      }
+
+      .nav-links a:hover {
+        color: #ffe0b2; /* Tocco d'oro/crema all'hover */
+      }
+
+      /* ======================================= */
+      /* HERO SECTION (SLIDER) */
+      /* ======================================= */
+      .hero {
+        position: relative;
+        height: 100vh;
+        overflow: hidden;
+        text-align: center;
+      }
+
+      .slider-item {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        transition: opacity 1.5s ease-in-out;
+        background-size: cover;
+        background-position: center;
+      }
+
+      .slider-item.active {
+        opacity: 1;
+      }
+
+      .slide-1 {
+        background-image: url("/1.jpeg");
+      }
+      .slide-2 {
+        background-image: url("https://picsum.photos/1920/1080?random=102");
+      }
+      .slide-3 {
+        background-image: url("https://picsum.photos/1920/1080?random=103");
+      }
+
+      .hero-overlay {
+        background-color: rgba(0, 0, 0, 0.5);
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        padding: 0 20px;
+      }
+
+      /*      .hero h1 {
+          font-size: 5em;
+          margin-bottom: 15px;
+          color: white;
+          text-shadow: 0 4px 6px rgba(0, 0, 0, 0.7);
+        } */
+
+      .hero p {
+        font-size: 1.8em;
+        margin-bottom: 40px;
+        font-weight: 300;
+      }
+
+      .btn-prenota {
+        background-color: #a1887f; /* Tocco di colore */
+        color: white;
+        padding: 15px 40px;
+        text-decoration: none;
+        font-size: 1.3em;
+
+        font-weight: bold;
+        letter-spacing: 1px;
+        transition: background-color 0.3s, transform 0.3s;
+      }
+
+      .btn-prenota:hover {
+        background-color: #8d6e63;
+        transform: translateY(-2px);
+      }
+
+      /* ======================================= */
+      /* FEATURES SECTION */
+      /* ======================================= */
+      .features {
+        background-color: #fcfbf8;
+      }
+
+      .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 40px;
+        margin-top: 40px;
+      }
+
+      .feature-card {
+        background: white;
+        /* border-radius: 12px; */
+        overflow: hidden;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        text-align: center;
+      }
+
+      .feature-card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+      }
+
+      .feature-content {
+        padding: 25px;
+      }
+
+      .feature-content h3 {
+        font-size: 1.5em;
+        margin-bottom: 10px;
+      }
+
+      /* ======================================= */
+      /* NEW: ROOMS SECTION */
+      /* ======================================= */
+      .rooms {
+        background-color: #efebe9; /* Colore di sfondo per staccare */
+      }
+
+      .room-card {
+        display: grid;
+        grid-template-columns: 1fr;
+        background: white;
+        /* border-radius: 12px; */
+        overflow: hidden;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        margin-bottom: 40px;
+      }
+
+      .room-card:nth-child(even) {
+        /* Per alternare l'immagine a destra */
+        direction: rtl;
+      }
+
+      .room-card > * {
+        direction: ltr;
+      }
+
+      .room-card img {
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+        border-radius: 0;
+      }
+
+      .room-details {
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .room-details h3 {
+        font-size: 2em;
+        margin-bottom: 15px;
+        color: #a1887f;
+      }
+
+      .room-details ul {
+        list-style: none;
+        padding: 0;
+        margin-top: 15px;
+      }
+
+      .room-details li {
+        margin-bottom: 8px;
+        color: #4a4a4a;
+      }
+
+      @media (min-width: 768px) {
+        .room-card {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      /* ======================================= */
+      /* GALLERY SECTION */
+      /* ======================================= */
+      .gallery {
+        background-color: #fcfbf8;
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 15px;
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        /* border-radius: 8px; */
+        transition: transform 0.5s, box-shadow 0.5s;
+      }
+
+      .gallery-item img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      /* ======================================= */
+      /* ACTIVITIES SECTION */
+      /* ======================================= */
+      .activities {
+        background-color: #efebe9;
+      }
+
+      .activity-card {
+        display: flex;
+        align-items: center;
+        margin-bottom: 30px;
+        padding: 20px;
+        border-bottom: 1px dashed #ddd;
+      }
+
+      .activity-card img {
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        /* border-radius: 8px; */
+        margin-right: 25px;
+      }
+
+      .activity-info h3 {
+        font-size: 1.4em;
+        margin-bottom: 8px;
+      }
+
+      /* ======================================= */
+      /* TESTIMONIALS SECTION */
+      /* ======================================= */
+      .testimonials {
+        background-color: #fff8e1;
+        text-align: center;
+      }
+
+      .testimonial-card {
+        background: white;
+        padding: 30px;
+        /* border-radius: 12px; */
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .testimonial-card p {
+        font-style: italic;
+        margin-bottom: 15px;
+        font-size: 1.1em;
+        color: #4a4a4a;
+      }
+
+      .testimonial-author {
+        font-weight: bold;
+        color: #a1887f;
+      }
+
+      /* ======================================= */
+      /* CONTACT SECTION */
+      /* ======================================= */
+      .contact {
+        background-color: #fcfbf8;
+        padding-bottom: 0;
+      }
+
+      .contact-content {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 40px;
+      }
+
+      .contact-info,
+      .contact-form {
+        flex: 1 1 48%;
+        min-width: 300px;
+        padding: 20px;
+        background: #ffffff;
+        /* border-radius: 8px; */
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      }
+
+      .contact-info h3,
+      .contact-form h3 {
+        border-bottom: 2px solid #efebe9;
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+      }
+
+      .contact-form form input,
+      .contact-form form textarea {
+        border: 1px solid #d7ccc8;
+        /* border-radius: 5px; */
+        padding: 12px;
+        margin-bottom: 15px;
+        width: 100%;
+      }
+
+      .contact-form button {
+        background-color: #6d4c41;
+        color: white;
+        padding: 15px 30px;
+        border: none;
+        /* border-radius: 5px; */
+        cursor: pointer;
+      }
+
+      /* ======================================= */
+      /* FOOTER */
+      /* ======================================= */
+      footer {
+        background-color: #6d4c41;
+        color: white;
+        text-align: center;
+        padding: 30px 0;
+        font-size: 0.9em;
+      }
+
+      /* Media Queries per Mobile */
+      @media (max-width: 768px) {
+        h1 {
+          font-size: 28px !important;
+        }
+        h2 {
+          font-size: 16px !important;
+        }
+        .navbar {
+          flex-direction: column;
+        }
+        .nav-links {
+          display: none;
+        }
+        .nav-links a {
+          margin: 0 10px;
+        }
+        .contact-info,
+        .contact-form {
+          min-width: 100%;
+        }
+        .activity-card {
+          flex-direction: column;
+          text-align: center;
+        }
+        .activity-card img {
+          margin: 0 0 15px 0;
+        }
+        .room-card {
+          direction: ltr !important;
+        } /* Su mobile, l'ordine rimane standard */
+      }
+      .container-log-title {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+      .container-logo {
+        background-color: #fff3dd;
+
+        border-radius: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      h1,
+      .hero-title {
+        color: #fff3dd;
+        font-size: 42px;
+        font-family: Playfair Display;
+        text-shadow: 0.5px 0.5px 1px #ab7657;
+        font-weight: 500;
+
+        z-index: 10000;
+
+        font-family: Great Vibes;
+        font-style: oblique;
+      }
+      h2 {
+        color: #fff3dd;
+        font-size: 45px;
+        font-family: Josefin Sans;
+        text-shadow: 0.5px 0.5px 1px #ab7657;
+        font-weight: 300;
+        letter-spacing: 0.5px;
+      }
+      .desktop {
+        display: none;
+      }
+      .topnav {
+        overflow: hidden;
+        background-color: #333;
+        position: relative;
+      }
+
+      /* Hide the links inside the navigation menu (except for logo/home) */
+      .topnav #myLinks {
+        display: none;
+      }
+
+      /* Style navigation menu links */
+      .topnav a {
+        color: white;
+        padding: 14px 16px;
+        text-decoration: none;
+        font-size: 17px;
+        display: block;
+      }
+
+      /* Style the hamburger menu */
+      .topnav a.icon {
+        background: black;
+        display: block;
+        position: absolute;
+        right: 0;
+        top: 0;
+      }
+
+      /* Add a grey background color on mouse-over */
+      .topnav a:hover {
+        background-color: #ddd;
+        color: black;
+      }
+
+      /* Style the active link (or home/logo) */
+      .active {
+        background-color: #04aa6d;
+        color: white;
+      }
+      @media (min-width: 1024px) {
+        h1,
+        h2,
+        .hero-title {
+          display: block;
+        }
+        h1 {
+          font-size: 80px;
+        }
+        .hero-title {
+          font-size: 76px;
+        }
+        .container-title h1 {
+          font-size: 24px;
+        }
+        .container-title {
+          display: flex;
+          flex-direction: column;
+          align-items: anchor-center;
+        }
+
+        header {
+          padding: 10px 8.3333vw;
+        }
+        ul {
+          display: flex;
+          list-style: none;
+          gap: 1rem;
+          color: #fff3dd;
+        }
+        #menuToggle {
+          display: none !important;
+        }
+        .desktop {
+          display: block;
+        }
+        .hero-section {
+          background-image: url("https://plus.unsplash.com/premium_photo-1676823553207-758c7a66e9bb?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+
+          height: 70dvh;
+        }
+        .hero-content {
+          padding: 40px;
+          margin: 0px 8.3333vw;
+        }
+        button {
+          width: fit-content;
+        }
+        .mobile {
+          display: none;
+        }
+
+        .feautures-section {
+          display: flex;
+          justify-content: space-between;
+          padding: 60px 8.3333vw;
+          gap: 2rem;
+          background-color: #717e54;
+        }
+        .section-form {
+          display: flex;
+          padding: 60px 8.3333vw;
+        }
+        .text-form {
+          width: 50%;
+          display: flex;
+          flex-direction: column;
+          font-size: 16px;
+          background-color: #fff3dd;
+        }
+        .text-form h3 {
+          padding: 40px;
+          color: #5c3f2f;
+          font-size: 32px;
+          padding-bottom: 0;
+        }
+        .text-form p {
+          padding: 40px;
+          padding-bottom: 0;
+          color: #5c3f2f;
+          font-size: 16px;
+          line-height: 23px;
+          border-radius: 8px 0 0 8px;
+        }
+        .feature {
+          padding: 0;
+        }
+        form {
+          background-color: #fff3dd;
+          border-radius: 0 8px 8px 0;
+
+          width: 50%;
+          display: flex;
+          flex-direction: column;
+          gap: 24px;
+          padding: 40px;
+        }
+        form input {
+          padding: 12px 16px;
+          border: 1px solid #ccc;
+          border-radius: 4px;
+          font-size: 16px;
+        }
+        form div {
+          display: flex;
+          flex-direction: column;
+          gap: 6px;
+        }
+      }
+      * {
+        scroll-behavior: smooth;
+      }
+
+      #menuToggle {
+        display: block;
+        /* You can also use relative/absolute here if you want to stay on the top */
+        position: fixed;
+        top: 36px;
+
+        right: 16px;
+
+        z-index: 1;
+
+        -webkit-user-select: none;
+        user-select: none;
+      }
+
+      #menuToggle a {
+        text-decoration: none;
+        /* qui */
+        color: #717e54;
+
+        transition: color 0.3s ease;
+      }
+
+      #menuToggle a:hover {
+        color: tomato;
+      }
+
+      #menuToggle input {
+        display: block;
+        width: 40px;
+        height: 32px;
+        position: absolute;
+        top: -7px;
+        left: -5px;
+
+        cursor: pointer;
+
+        opacity: 0; /* hide this */
+        z-index: 2; /* and place it over the hamburger */
+
+        -webkit-touch-callout: none;
+      }
+
+      /*
+      * Just a quick hamburger
+      */
+      #menuToggle span {
+        display: block;
+        width: 33px;
+        height: 4px;
+        margin-bottom: 5px;
+        position: relative;
+
+        background: #cdcdcd;
+        border-radius: 3px;
+
+        z-index: 1;
+
+        transform-origin: 4px 0px;
+
+        transition: transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1),
+          background 0.5s cubic-bezier(0.77, 0.2, 0.05, 1), opacity 0.55s ease;
+      }
+
+      #menuToggle span:first-child {
+        transform-origin: 0% 0%;
+      }
+
+      #menuToggle span:nth-last-child(2) {
+        transform-origin: 0% 100%;
+      }
+
+      /*
+      * Transform all the slices of hamburger
+      * into a crossmark.
+      */
+      #menuToggle input:checked ~ span {
+        opacity: 1;
+        transform: rotate(45deg) translate(-2px, -1px);
+        background: #232323;
+      }
+
+      /*
+      * But let's hide the middle one.
+      */
+      #menuToggle input:checked ~ span:nth-last-child(3) {
+        opacity: 0;
+        transform: rotate(0deg) scale(0.2, 0.2);
+      }
+
+      /*
+      * Ohyeah and the last one should go the other direction
+      */
+      #menuToggle input:checked ~ span:nth-last-child(2) {
+        transform: rotate(-45deg) translate(0, -1px);
+      }
+
+      /*
+      * Make this absolute positioned
+      * at the top left of the screen
+      */
+      #menu {
+        position: absolute;
+
+        width: 100vw;
+        height: 100vh;
+        /*         margin: 0 -100px -50px 0; */
+        padding: 50px;
+        padding-top: 125px;
+        box-sizing: border-box;
+        overflow-y: auto;
+        background: #fff3dd;
+        list-style-type: none;
+        -webkit-font-smoothing: antialiased;
+        /* to stop flickering of text in safari */
+
+        transform-origin: 0% 0%;
+        transform: translate(100%, 0);
+
+        transition: transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1);
+        top: 60px;
+        right: -15px;
+      }
+
+      #menu li {
+        padding: 10px 0;
+        font-size: 22px;
+      }
+
+      #menu li label {
+        cursor: pointer;
+      }
+
+      /*
+      * And let's slide it in from the left
+      */
+      #menuToggle input:checked ~ ul {
+        transform: none;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="navbar container">
+        <div class="container-log-title">
+          <div class="container-logo">
+            <img
+              src="/file.svg"
+              alt=""
+              width="72px"
+              height="72px"
+              style="
+                border-radius: 50px;
+                box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+              "
+            />
+          </div>
+          <div class="container-title">
+            <h1 style="">
+              <b style="color: #f5cb9e">T</b>arta<b style="color: #f5cb9e">R</b
+              >igo
+            </h1>
+            <div
+              style="
+                height: 1px;
+
+                background-color: #f5cb9e;
+                margin-top: 3px;
+                margin-bottom: 4px;
+
+                margin-left: 40px;
+                margin-right: 40px;
+              "
+            ></div>
+            <h2 style="font-size: 12px; font-family: Roboto">
+              B&B e Case vacanze
+            </h2>
+          </div>
+        </div>
+        <nav class="desktop">
+          <ul>
+            <li>Lorem</li>
+            <li>Lorem</li>
+            <li>Lorem</li>
+          </ul>
+        </nav>
+        <a href="\login.html" class="desktop">Lorem</a>
+
+        <nav
+          class="mobile"
+          role="navigation"
+          style="position: relative; border: 1px solid red"
+        >
+          <div id="menuToggle">
+            <!--
+    A fake / hidden checkbox is used as click reciever,
+    so you can use the :checked selector on it.
+    -->
+            <input type="checkbox" id="menuCheckbox" />
+
+            <!--
+    Some spans to act as a hamburger.
+    
+    They are acting like a real hamburger,
+    not that McDonalds stuff.
+    -->
+            <span></span>
+            <span></span>
+            <span></span>
+
+            <!--
+    Too bad the menu has to be inside of the button
+    but hey, it's pure CSS magic.
+    -->
+            <ul id="menu">
+              <!-- 
+      We can use a label here to close upon click (when doing same page navigation), this
+      does require a slight bit of JS.
+      -->
+              <li>
+                <a href="#">
+                  <label for="menuCheckbox" onclick="this.parentNode.click();"
+                    >Home</label
+                  >
+                </a>
+              </li>
+              <li>
+                <a href="#about">
+                  <label for="menuCheckbox" onclick="this.parentNode.click();"
+                    >About</label
+                  >
+                </a>
+              </li>
+
+              <!-- These just close the menu -->
+              <li>
+                <label for="menuCheckbox"><a>Info</a></label>
+              </li>
+              <li>
+                <label for="menuCheckbox"><a>Contact</a></label>
+              </li>
+
+              <!-- Or just use regular URLs -->
+              <li>
+                <a href="https://erikterwan.com/" target="_blank"
+                  >Show me more</a
+                >
+              </li>
+            </ul>
+          </div>
+        </nav>
+        <!--    <nav class="nav-links">
+          <a href="#features">Comfort</a>
+          <a href="#rooms">Camere</a>
+          <a href="#gallery">Galleria</a>
+          <a href="#activities">Dintorni</a>
+          <a href="#testimonials">Recensioni</a>
+          <a href="#contact">Contatti</a>
+          <a
+            href="#contact"
+            class="btn-prenota"
+            style="
+              margin-left: 50px;
+              border-radius: 4px;
+              padding: 14px 32px;
+              font-size: 16px;
+              text-transform: uppercase;
+            "
+            >Prenota Ora</a
+          >
+        </nav> -->
+      </div>
+    </header>
+
+    <section class="hero" style="display: none">
+      <div class="slider-item slide-1 active">
+        <div class="hero-overlay">
+          <div
+            style="
+              background-color: #fff3dd;
+              border-radius: 50%;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              width: 100px;
+              height: 100px;
+            "
+          >
+            <img
+              src="/file.svg"
+              alt=""
+              width="100px"
+              height="100px"
+              style="border-radius: 50px"
+            />
+          </div>
+          <h1>Vivi la Magia de Il Giardino Segreto</h1>
+          <p>Ospitalità di Charme, tra natura e storia.</p>
+          <a href="#contact" class="btn-prenota">Verifica Disponibilità</a>
+        </div>
+      </div>
+      <div class="slider-item slide-2">
+        <div class="hero-overlay">
+          <h1>Il Tuo Rifugio Lontano dal Caos</h1>
+          <p>Dettagli unici e ambienti curati per il massimo relax.</p>
+          <a href="#contact" class="btn-prenota">Scopri le Camere</a>
+        </div>
+      </div>
+      <div class="slider-item slide-3">
+        <div class="hero-overlay">
+          <h1>Esperienze Autentiche ti Aspettano</h1>
+          <p>Esplora i sapori e le bellezze dei nostri dintorni.</p>
+          <a href="#activities" class="btn-prenota">Esplora la Zona</a>
+        </div>
+      </div>
+
+      <!--       <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll(".slider-item");
+        const totalSlides = slides.length;
+
+        function changeSlide() {
+          slides[currentSlide].classList.remove("active");
+          currentSlide = (currentSlide + 1) % totalSlides;
+          slides[currentSlide].classList.add("active");
+        }
+
+        slides[currentSlide].classList.add("active");
+        setInterval(changeSlide, 6000);
+      </script> -->
+    </section>
+
+    <section
+      id="features"
+      class="features"
+      style="padding: 80px 120px; display: none"
+    >
+      <div class="container">
+        <h2 style="font-size: 40px; color: #717e54">
+          I Nostri Comfort Esclusivi
+        </h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <img src="" alt="Design & Lusso" />
+            <div class="feature-content">
+              <h3>Design & Lusso</h3>
+              <p>
+                Camere eleganti con biancheria di alta qualità e arredi
+                artigianali per un riposo rigenerante.
+              </p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <img
+              src="https://picsum.photos/400/220?random=402"
+              alt="Colazione"
+            />
+            <div class="feature-content">
+              <h3>Breakfast Gourmet</h3>
+              <p>
+                Una ricca colazione a buffet con prodotti biologici, dolci fatti
+                in casa e opzioni per ogni esigenza alimentare.
+              </p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <img
+              src="https://picsum.photos/400/220?random=403"
+              alt="Giardino Privato"
+            />
+            <div class="feature-content">
+              <h3>Giardino Segreto</h3>
+              <p>
+                Rilassati nella nostra corte interna fiorita, perfetta per una
+                lettura o un aperitivo serale in tranquillità.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rooms" class="rooms" style="padding: 80px 120px">
+      <div class="container">
+        <h2 style="color: #6d4c41">Scegli il Tuo Angolo di Paradiso</h2>
+
+        <div class="room-card">
+          <img
+            src="https://picsum.photos/800/600?random=701"
+            alt="Foto della Suite Lavanda"
+            style="height: 100%; width: auto"
+          />
+          <div class="room-details">
+            <h3>Suite Lavanda (Deluxe)</h3>
+            <p>
+              La nostra camera più spaziosa, ideale per coppie o piccole
+              famiglie. Balcone privato con vista panoramica sul giardino.
+            </p>
+            <ul>
+              <li>&#10003; 45 mq</li>
+              <li>&#10003; Letto King Size</li>
+              <li>&#10003; Balcone privato</li>
+              <li>&#10003; Smart TV 55"</li>
+              <li>&#10003; Bagno con doccia cromoterapica</li>
+            </ul>
+            <a
+              href="#contact"
+              class="btn-prenota"
+              style="width: fit-content; margin-top: 15px"
+              >Dettagli e Prezzi</a
+            >
+          </div>
+        </div>
+
+        <div class="room-card">
+          <img
+            src="https://picsum.photos/800/600?random=702"
+            alt="Foto della Camera Olivo"
+            style="height: 100%; width: auto"
+          />
+          <div class="room-details">
+            <h3>Camera Olivo (Matrimoniale)</h3>
+            <p>
+              Un ambiente intimo e accogliente, arredato con materiali naturali
+              e colori rilassanti. Perfetta per un soggiorno romantico.
+            </p>
+            <ul>
+              <li>&#10003; 25 mq</li>
+              <li>&#10003; Letto Matrimoniale</li>
+              <li>&#10003; Vista su corte interna</li>
+              <li>&#10003; Minibar e Cassaforte</li>
+              <li>&#10003; Wi-Fi ad alta velocità</li>
+            </ul>
+            <a
+              href="#contact"
+              class="btn-prenota"
+              style="width: fit-content; margin-top: 15px"
+              >Dettagli e Prezzi</a
+            >
+          </div>
+        </div>
+
+        <div class="room-card">
+          <img
+            src="https://picsum.photos/800/600?random=703"
+            alt="Foto della Camera Famiglia Girasole"
+            style="height: 100%; width: auto"
+          />
+          <div class="room-details">
+            <h3>Camera Girasole (Quadrupla)</h3>
+            <p>
+              Pensata per ospitare comodamente un gruppo di amici o una
+              famiglia. Spaziosa e luminosa.
+            </p>
+            <ul>
+              <li>&#10003; 38 mq</li>
+              <li>&#10003; 1 Letto Matrimoniale + 2 Singoli</li>
+              <li>&#10003; Ampio armadio</li>
+              <li>&#10003; Scrivania da lavoro</li>
+              <li>&#10003; Colazione inclusa</li>
+            </ul>
+            <a
+              href="#contact"
+              class="btn-prenota"
+              style="width: fit-content; margin-top: 15px"
+              >Dettagli e Prezzi</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="gallery" class="gallery" style="padding: 80px 120px">
+      <div class="container">
+        <h2 style="color: #6d4c41">Uno Sguardo sui Nostri Spazi</h2>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img
+              src="https://picsum.photos/400/250?random=501"
+              alt="Immagine Galleria 1"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://picsum.photos/400/250?random=502"
+              alt="Immagine Galleria 2"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://picsum.photos/400/250?random=503"
+              alt="Immagine Galleria 3"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://picsum.photos/400/250?random=504"
+              alt="Immagine Galleria 4"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://picsum.photos/400/250?random=505"
+              alt="Immagine Galleria 5"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://picsum.photos/400/250?random=506"
+              alt="Immagine Galleria 6"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="activities" class="activities" style="padding: 80px 120px">
+      <div class="container">
+        <h2 style="color: #6d4c41">Esplora i Dintorni</h2>
+
+        <div class="activity-card">
+          <img
+            src="https://picsum.photos/150/150?random=601"
+            alt="Tour in Bicicletta"
+          />
+          <div class="activity-info">
+            <h3>Tour Guidati in Bicicletta</h3>
+            <p>
+              Scopri i sentieri nascosti della campagna circostante o i vicoli
+              storici della città con le nostre biciclette a noleggio.
+            </p>
+          </div>
+        </div>
+
+        <div class="activity-card">
+          <img
+            src="https://picsum.photos/150/150?random=602"
+            alt="Degustazioni Vini"
+          />
+          <div class="activity-info">
+            <h3>Degustazioni Enogastronomiche</h3>
+            <p>
+              Collaboriamo con le migliori cantine e aziende agricole locali per
+              offrirti esperienze di degustazione autentiche e indimenticabili.
+            </p>
+          </div>
+        </div>
+
+        <div class="activity-card">
+          <img
+            src="https://picsum.photos/150/150?random=603"
+            alt="Musei e Storia"
+          />
+          <div class="activity-info">
+            <h3>Punti di Interesse Storico</h3>
+            <p>
+              A pochi minuti a piedi o in auto, potrai visitare i principali
+              monumenti, musei e luoghi d'interesse storico della regione.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials" style="padding: 80px 120px">
+      <div class="container">
+        <h2 style="color: #6d4c41">Le Voci dei Nostri Ospiti</h2>
+
+        <div class="feature-grid">
+          <div class="testimonial-card">
+            <p>
+              "L'ospitalità impeccabile! Un'oasi di pace. Sembrava di essere a
+              casa, ma con il lusso di un hotel boutique. La colazione è un
+              sogno."
+            </p>
+            <div class="testimonial-author">- Sofia L., Milano</div>
+          </div>
+          <div class="testimonial-card">
+            <p>
+              "Il Giardino Segreto è esattamente come il nome: un angolo
+              nascosto di bellezza. Perfetto per staccare la spina e ricaricare
+              le energie."
+            </p>
+            <div class="testimonial-author">- Paolo V., Napoli</div>
+          </div>
+          <div class="testimonial-card">
+            <p>
+              "Posizione fantastica e camere pulitissime. I proprietari sono
+              stati gentilissimi e ci hanno fornito ottimi consigli sulla zona."
+            </p>
+            <div class="testimonial-author">- Julia K., Berlino</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" style="padding: 80px 120px">
+      <div class="container">
+        <h2 style="color: #6d4c41">Contatti e Richieste</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <h3>Dettagli</h3>
+            <p>
+              <strong>Indirizzo:</strong> Via dei Fiori Bianchi, 123 - Città di
+              Charme
+            </p>
+            <p>
+              <strong>Telefono:</strong> +39 06 1234 5678 (Chiamaci per un
+              preventivo rapido)
+            </p>
+            <p><strong>Email:</strong> info@ilgiardinosegreto.it</p>
+
+            <h3 style="margin-top: 20px">Orari</h3>
+            <p>Check-in: 15:00 - 20:00 (su appuntamento)</p>
+            <p>Check-out: entro le 10:30</p>
+            <p style="margin-top: 15px">
+              **Siamo disponibili 24/7 per le emergenze.**
+            </p>
+          </div>
+
+          <div class="contact-form">
+            <h3>Invia la tua Richiesta</h3>
+            <form>
+              <input type="text" placeholder="Nome Completo" required />
+              <input type="email" placeholder="Email" required />
+              <input type="date" placeholder="Data Arrivo" required />
+              <input
+                type="number"
+                placeholder="Ospiti (Adulti/Bambini)"
+                min="1"
+                required
+              />
+              <textarea
+                placeholder="Specifiche, richieste o domande..."
+                rows="4"
+              ></textarea>
+              <button type="submit">
+                Invia Richiesta e Ottieni Preventivo
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        &copy; 2025 Il Giardino Segreto. | P.IVA 01234567890 | Design by Charme
+      </div>
+    </footer>
+  </body>
+</html>

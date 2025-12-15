@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>B&B La Quiete – Tariffe dinamiche</title>
+    <style>
+      :root {
+        --accent: #1f845a;
+        --accent-dark: #0f4d33;
+        --text: #2a2a2a;
+        --bg: #faf9f7;
+      }
+
+      body {
+        font-family: "Segoe UI", Roboto, sans-serif;
+        background-color: var(--bg);
+        color: var(--text);
+        margin: 0;
+        padding: 0;
+      }
+
+      header {
+        background-color: var(--accent);
+        color: white;
+        text-align: center;
+        padding: 1rem;
+      }
+
+      main {
+        max-width: 900px;
+        margin: 2rem auto;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        padding: 2rem;
+      }
+
+      h1 {
+        margin-top: 0;
+        font-size: 1.8rem;
+        color: var(--accent);
+        text-align: center;
+      }
+
+      form {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        justify-content: center;
+        margin-bottom: 2rem;
+      }
+
+      label {
+        font-weight: 600;
+        display: block;
+        margin-bottom: 0.3rem;
+      }
+
+      input[type="date"] {
+        padding: 0.5rem;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 1rem;
+      }
+
+      button {
+        padding: 0.6rem 1.4rem;
+        background-color: var(--accent);
+        color: white;
+        font-weight: 700;
+        font-size: 1rem;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      button:hover {
+        background-color: var(--accent-dark);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 1.5rem;
+      }
+
+      th,
+      td {
+        border: 1px solid #e0e0e0;
+        padding: 0.75rem;
+        text-align: center;
+      }
+
+      th {
+        background-color: var(--accent);
+        color: white;
+      }
+
+      .price {
+        font-weight: 700;
+        color: var(--accent-dark);
+      }
+
+      .note {
+        text-align: center;
+        font-size: 0.9rem;
+        color: #666;
+        margin-top: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h2>🏡 B&B La Quiete</h2>
+    </header>
+
+    <main>
+      <h1>Tariffe dinamiche per notte</h1>
+
+      <form id="price-form" aria-label="Seleziona il periodo di soggiorno">
+        <div>
+          <label for="checkin">Check-in</label>
+          <input type="date" id="checkin" required />
+        </div>
+        <div>
+          <label for="checkout">Check-out</label>
+          <input type="date" id="checkout" required />
+        </div>
+        <button type="submit">Calcola tariffe</button>
+      </form>
+
+      <div id="results" aria-live="polite"></div>
+
+      <p class="note">
+        *Le tariffe variano automaticamente in base alla stagione e ai giorni
+        della settimana.
+      </p>
+    </main>
+
+    <script>
+      // Tariffe dinamiche demo: settimana / weekend / alta stagione
+      const basePrice = 80;
+      const weekendMultiplier = 1.2;
+      const highSeasonMultiplier = 1.4;
+      const highSeasonMonths = [6, 7, 8]; // Giugno, Luglio, Agosto
+
+      function calculateNightlyRate(date) {
+        const day = date.getDay(); // 0 = Domenica
+        const month = date.getMonth() + 1;
+        let price = basePrice;
+
+        if (day === 5 || day === 6) price *= weekendMultiplier; // Venerdì o Sabato
+        if (highSeasonMonths.includes(month)) price *= highSeasonMultiplier;
+        return price;
+      }
+
+      function generateDates(start, end) {
+        const dates = [];
+        let current = new Date(start);
+        while (current < end) {
+          dates.push(new Date(current));
+          current.setDate(current.getDate() + 1);
+        }
+        return dates;
+      }
+
+      function renderPrices(dates) {
+        const resultsDiv = document.getElementById("results");
+        if (!dates || dates.length === 0) {
+          resultsDiv.innerHTML =
+            "<p>Seleziona un intervallo di date valido.</p>";
+          return;
+        }
+
+        let total = 0;
+        const rows = dates.map((d) => {
+          const price = calculateNightlyRate(d);
+          total += price;
+          return `<tr>
+          <td>${d.toLocaleDateString("it-IT", { weekday: "long" })}</td>
+          <td>${d.toLocaleDateString("it-IT")}</td>
+          <td class="price">€ ${price.toFixed(2)}</td>
+        </tr>`;
+        });
+
+        resultsDiv.innerHTML = `
+        <table>
+          <thead>
+            <tr><th>Giorno</th><th>Data</th><th>Prezzo per notte</th></tr>
+          </thead>
+          <tbody>${rows.join("")}</tbody>
+          <tfoot>
+            <tr><td colspan="2"><strong>Totale soggiorno</strong></td>
+            <td class="price">€ ${total.toFixed(2)}</td></tr>
+          </tfoot>
+        </table>
+      `;
+      }
+
+      document.getElementById("price-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const checkin = document.getElementById("checkin").value;
+        const checkout = document.getElementById("checkout").value;
+        if (!checkin || !checkout) return;
+
+        const start = new Date(checkin);
+        const end = new Date(checkout);
+        if (end <= start) {
+          document.getElementById("results").innerHTML =
+            "<p>La data di check-out deve essere successiva al check-in.</p>";
+          return;
+        }
+
+        const stayDates = generateDates(start, end);
+        renderPrices(stayDates);
+      });
+    </script>
+  </body>
+</html>

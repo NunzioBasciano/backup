@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="figma.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <header>
+      <!-- non avrei inserito un div dentro header (avrei applicato il flex all'header direttamente) -->
+      <div class="flex-container">
+        <!-- il div che avvolge il titolo è corretto solo se al suo interno c'è anche l'immagine altrimenti è superfluo -->
+        <div class="titolo">
+          <!-- questo è un h1 -->
+          <h3>Elias</h3>
+        </div>
+
+        <nav class="link">
+          <!-- è una soluzione funzionante ma non la più corretta. Ma va benissimo così -->
+          <a href=""><span class="hash">#</span>home</a>
+          <a href=""><span class="hash">#</span>projects</a>
+          <a href=""><span class="hash">#</span>about-me</a>
+        </nav>
+
+        <!-- anche qui il div che avvolge la select è superfluo -->
+        <div class="select">
+          <select class="select" name="Lingua" id="Lingua">
+            <option value="EN">EN</option>
+            <option value="RU">RU</option>
+            <option value="UA">UA</option>
+          </select>
+        </div>
+      </div>
+    </header>
+  </body>
+</html>

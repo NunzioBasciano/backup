@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="assets/css/main.css"> -->
+  </head>
+
+  <style>
+    * {
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      background-color: #fdfaf5;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    header {
+      padding: 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      /*       // position: sticky;
+      // top: 0; */
+    }
+
+    .lcn,
+    .servizi,
+    .btn {
+      font-family: "Inter", sans-serif;
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 90%;
+      letter-spacing: 0;
+      padding-top: 29px;
+      padding-bottom: 29px;
+    }
+
+    .link {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .link a {
+      color: #1c1b1f;
+      text-decoration: none;
+    }
+
+    .btn {
+      padding: 20px 30px;
+      color: white;
+      background-color: #7f5ce5;
+      border-radius: 50px;
+      border: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .hero {
+      padding: 140px 40px;
+    }
+
+    h1 {
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 600;
+      font-size: 100px;
+      line-height: 90%;
+      letter-spacing: -2%;
+      color: #1c1b1f;
+      margin: 0;
+    }
+
+    .pgf {
+      font-family: Inter;
+      font-weight: 500;
+      font-style: normal;
+      font-size: 28px;
+      line-height: 150%;
+      letter-spacing: 0px;
+    }
+
+    .section-1 {
+      margin: 0 auto;
+      max-width: 1440px;
+    }
+
+    h2 {
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 600;
+      font-size: 100px;
+      line-height: 90%;
+      letter-spacing: -2%;
+      padding-right: 40px;
+      padding-bottom: 60px;
+      margin: 0;
+    }
+
+    h3 {
+      font-family: "Inter", serif;
+      font-weight: 500;
+      font-size: 42px;
+      line-height: 150%;
+      letter-spacing: 0px;
+      margin: 0;
+    }
+
+    .container-text p {
+      color: #1c1b1f;
+      font-family: "Inter", serif;
+      font-weight: 400;
+      font-size: 20px;
+      line-height: 150%;
+      letter-spacing: 0%;
+      max-width: 675px;
+      margin: 0;
+    }
+  </style>
+
+  <body>
+    <header class="header">
+      <!-- container logo -->
+      <div class="container">
+        <img src="images/ROOADSCHOOL.jpg" alt="Logo" />
+      </div>
+
+      <!-- container cta -->
+      <nav class="link">
+        <a href="https://www.servizi.com" class="servizi">Servizi</a>
+        <a href="https://www.lavora-con-noi.com" class="lcn">Lavora con noi</a>
+        <button class="btn">
+          Contattaci
+          <img
+            src="images/arrow_circle_right (1).svg"
+            alt=""
+            class="btn-img"
+            width="27px"
+            height="27px"
+          />
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section class="section-1" style="display: flex; justify-content: center">
+        <div class="hero" style="padding-bottom: 70px">
+          <h1>
+            Siamo un'autoscuola <br />
+            giovane e competente.
+          </h1>
+
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              gap: 210px;
+              align-items: center;
+              margin-top: 70px;
+            "
+          >
+            <div class="pgf">
+              <p>
+                Grazie a un team di istruttori esperti e appassionati,
+                utilizziamo metodi di insegnamento moderni e tecnologie
+                all'avanguardia per garantire a ogni allievo un percorso
+                personalizzato e completo.
+              </p>
+              <p style="padding-top: 60px">
+                Puntiamo non solo a trasmettere le competenze necessarie per
+                ottenere la patente, ma anche a formare conducenti consapevoli,
+                sicuri e rispettosi delle regole della strada.
+              </p>
+            </div>
+
+            <div>
+              <img
+                src="images/Group 2.svg"
+                alt=""
+                style="width: 352px; height: 371px"
+              />
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </section>
+
+      <section class="container-text">
+        <div style="display: flex; justify-content: right">
+          <h2>I nostri servizi</h2>
+        </div>
+
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 40px;
+            gap: 10px;
+            background-color: #f2f2f2;
+          "
+        >
+          <h3>Patente AM-A1-A2-A</h3>
+          <p>
+            Corsi completi per ogni categoria di patente moto, con istruttori
+            esperti e mezzi moderni. Ti formiamo per guidare in sicurezza, passo
+            dopo passo, su strada e nella teoria.
+          </p>
+        </div>
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 40px;
+            gap: 10px;
+            background-color: #e6e6e6;
+          "
+        >
+          <h3>Patente B-BE</h3>
+          <p>
+            Formazione completa per la guida di auto e veicoli con rimorchio.
+            Con istruttori qualificati, ti prepariamo a guidare in sicurezza e
+            con consapevolezza.
+          </p>
+        </div>
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 40px;
+            gap: 10px;
+            background-color: #f2f2f2;
+          "
+        >
+          <h3>Patente Superiore C-D-E</h3>
+          <p>
+            Formazione avanzata per veicoli commerciali, autobus e rimorchi.
+            Corsi professionali per una guida sicura e responsabile.
+          </p>
+        </div>
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 40px;
+            gap: 10px;
+            background-color: #e6e6e6;
+          "
+        >
+          <h3>Rinnovo Patente</h3>
+          <p>
+            Servizio rapido e semplice per il rinnovo della tua patente. Ci
+            occupiamo di tutto, inclusa la visita medica, per garantirti massima
+            comodità e zero stress.
+          </p>
+        </div>
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 40px;
+            gap: 10px;
+            background-color: #f2f2f2;
+          "
+        >
+          <h3>Guide Perfezionamento</h3>
+          <p>
+            Lezioni personalizzate per migliorare sicurezza e abilità di guida,
+            adatte a ogni esigenza ed esperienza.
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
