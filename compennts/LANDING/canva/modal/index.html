@@ -1,0 +1,453 @@
+<div
+  id="myModal"
+  class="modal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="modal-title"
+>
+  <div class="modal-content">
+    <button type="button" class="close" aria-label="Chiudi finestra modale">
+      <img
+        src="/content/dam/flybu/elements/Combined%20Shape.svg"
+        alt=""
+        aria-hidden="true"
+      />
+    </button>
+
+    <h2 id="modal-title">Vuoi accedere all’offerta? Scopri come iniziare</h2>
+
+    <div class="container-flex">
+      <div class="top-section">
+        <div>
+          <h3>Sei già cliente TIM BUSINESS?</h3>
+          <p style="font-weight: 700">
+            Perfetto, Canva Pro è tuo gratuitamente per 12 mesi.
+          </p>
+        </div>
+        <div>
+          <a
+            class="button-module -blue"
+            omniturecta="canva:modale:richiedi_codice_sconto"
+            href="https://clienti.timbusiness.it/it/10"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Richiedi Codice Sconto (si apre in una nuova scheda)"
+            style="width: 230px"
+          >
+            RICHIEDI CODICE SCONTO
+          </a>
+        </div>
+      </div>
+      <div class="bottom-section">
+        <div class="cta-section">
+          <h3>Non sei cliente TIM BUSINESS</h3>
+          <p style="font-weight: 700">
+            Diventa cliente e potrai iniziare ad usufruire subito dell’offerta
+            Canva Pro.
+          </p>
+          <div class="flex" style="margin-top: 24px">
+            <p>Attiva una nuova linea Fissa e ricevi l’offerta.</p>
+
+            <a
+              class="button-module -blue margin-top"
+              omniturecta="canva:modale:scopri_le_offerte"
+              href="https://timbusiness.tim.it/fisso/internet"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Scopri le Offerte Mobile (si apre in una nuova scheda)"
+              style="width: 230px"
+            >
+              SCOPRI LE OFFERTE
+            </a>
+          </div>
+        </div>
+        <div class="cta-section flex">
+          <p>Attiva una nuova linea Mobile e ricevi l’offerta.</p>
+          <a
+            class="button-module -blue margin-top"
+            omniturecta="canva:modale:scopri_le_offerte"
+            href="https://timbusiness.tim.it/mobile"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Scopri le Offerte Mobile (si apre in una nuova scheda)"
+            style="width: 230px"
+          >
+            SCOPRI LE OFFERTE
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<style>
+  /* The Modal (background) */
+  #myModal {
+    display: none;
+    position: fixed; /* Stay in place */
+    z-index: 10000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0); /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4); /* Black w/ opacity */
+  }
+
+  /* Modal Content */
+  #myModal .modal-content {
+    background-color: #d0d4f3;
+    margin: auto;
+    padding: 48px 16px;
+    margin: 16px;
+    border: 1px solid #888;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    border-radius: 40px;
+  }
+
+  #myModal .modal-content h2 {
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 31px;
+    color: #000;
+    margin-bottom: 32px;
+  }
+
+  #myModal .container-flex {
+    border-radius: 40px;
+  }
+  #myModal .close {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 33px;
+    right: 37px;
+    background: transparent;
+    border: none;
+  }
+
+  #myModal .close img {
+    width: 24px;
+    height: 24px;
+  }
+
+  #myModal .close:hover,
+  #myModal .close:focus {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  #myModal .top-section {
+    background-color: #fff;
+    border-bottom: 1px solid #d0d4f3;
+    padding: 32px;
+    border-radius: 40px 40px 0 0;
+  }
+  #myModal .bottom-section {
+    background-color: #f6f6fd;
+    padding-inline: 14px;
+    border-radius: 0 0 40px 40px;
+  }
+
+  #myModal .cta-section {
+    padding: 32px 18px;
+  }
+
+  #myModal .cta-section:first-child {
+    border-bottom: 1px solid #d0d4f3;
+  }
+
+  #myModal .modal-content h3 {
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 28px;
+    color: #000;
+    margin-bottom: 8px;
+  }
+
+  #myModal .modal-content p {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+    color: #000;
+  }
+
+  #myModal .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  #myModal .button-module {
+    isolation: isolate;
+    /*        all: unset; */
+    display: inline-block;
+    padding: 14px;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20px; /* 125% */
+    text-transform: uppercase;
+    border-radius: 14px;
+    cursor: pointer;
+    min-width: 221px;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 32px;
+    width: max-content;
+  }
+
+  #myModal .-blue {
+    background-color: #122ac2;
+    color: white;
+  }
+
+  #myModal .-blue:hover {
+    background-color: #081677;
+  }
+
+  #myModal .-blue:focus-visible {
+    background-color: #081677;
+    outline: 0px;
+    outline-offset: 0px;
+  }
+
+  @media (max-width: 767px) {
+    #myModal .close {
+      right: 12px;
+      top: 12px;
+    }
+
+    #myModal .button-module {
+      width: 100%;
+    }
+    #myModal .margin-top {
+      margin-top: 16px;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    #myModal .modal-content {
+      top: 50%;
+      transform: translateY(-50%);
+      margin: 0;
+      margin-inline: 8.3333vw;
+      padding: 40px 48px;
+    }
+    #myModal .modal-content h2 {
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 36px;
+    }
+    #myModal .top-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    #myModal .bottom-section {
+      padding-inline: 32px;
+    }
+    #myModal .cta-section {
+      padding-inline: 0px;
+    }
+    #myModal .modal-content h3 {
+      font-size: 26px;
+      line-height: 33px;
+    }
+    #myModal .modal-content p {
+      font-size: 18px;
+      line-height: 23px;
+    }
+    #myModal .button-module {
+      padding: 14px;
+      margin-top: 0;
+      width: max-content;
+    }
+    #myModal .flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+  }
+</style>
+
+<script>
+  // ======================================================================
+  // VARIABILI GLOBALI
+  // ======================================================================
+  var modal = document.getElementById("myModal");
+
+  // Devi assicurarti che "myBtn" esista nella pagina principale per aprire il modale
+  var openModalButton = document.getElementById("myBtn");
+
+  // Seleziona il pulsante di chiusura (ora un <button.close>)
+  var closeModalButton = modal.querySelector(".close");
+
+  // Elementi focalizzabili all'interno del modale
+  var focusableElements = modal.querySelectorAll(
+    "button, a[href], textarea, input, select"
+  );
+  var firstFocusableElement = focusableElements[0];
+  var lastFocusableElement = focusableElements[focusableElements.length - 1];
+
+  // ======================================================================
+  // FUNZIONI DI BASE
+  // ======================================================================
+  function openModal() {
+    modal.style.display = "block";
+    // Sposta il focus sul primo elemento focalizzabile (il pulsante di chiusura)
+    closeModalButton.focus();
+    // Aggiungi gestione della tastiera (Escape e Tab)
+    document.addEventListener("keydown", handleKeyDown);
+  }
+
+  function closeModal() {
+    modal.style.display = "none";
+    // Rimuovi la gestione della tastiera
+    document.removeEventListener("keydown", handleKeyDown);
+    // Riporta il focus all'elemento che ha aperto il modale (se esiste)
+    if (openModalButton) {
+      openModalButton.focus();
+    }
+  }
+
+  // ======================================================================
+  // GESTIONE EVENTI TASTIERA (FOCUS TRAP E ESCAPE)
+  // ======================================================================
+  function handleKeyDown(e) {
+    const isTabPressed = e.key === "Tab" || e.keyCode === 9;
+    const isEscapePressed = e.key === "Escape" || e.keyCode === 27;
+
+    // 1. CHIUSURA CON ESC
+    if (isEscapePressed) {
+      closeModal();
+      return;
+    }
+
+    // 2. FOCUS TRAP
+    if (isTabPressed) {
+      if (e.shiftKey) {
+        // Se Shift + Tab è premuto
+        // Sposta da first a last
+        if (document.activeElement === firstFocusableElement) {
+          lastFocusableElement.focus();
+          e.preventDefault();
+        }
+      } else {
+        // Se solo Tab è premuto
+        // Sposta da last a first
+        if (document.activeElement === lastFocusableElement) {
+          firstFocusableElement.focus();
+          e.preventDefault();
+        }
+      }
+    }
+  }
+
+  // ======================================================================
+  // INIZIALIZZAZIONE
+  // ======================================================================
+  if (openModalButton) {
+    openModalButton.onclick = openModal;
+  }
+
+  // Chiusura con click sul pulsante
+  closeModalButton.onclick = closeModal;
+
+  // Quando l'utente clicca fuori dal modale, chiudilo
+  window.onclick = function (event) {
+    if (event.target == modal) {
+      closeModal();
+    }
+  };
+</script>
+
+<!-- <script>
+  // ======================================================================
+  // VARIABILI GLOBALI
+  // ======================================================================
+  var modal = document.getElementById("myModal");
+  var openModalButton = document.getElementById("myBtn");
+  var closeModalButton = modal.querySelector(".close");
+
+  var focusableElements = modal.querySelectorAll(
+    "button, a[href], textarea, input, select"
+  );
+  var firstFocusableElement = focusableElements[0];
+  var lastFocusableElement = focusableElements[focusableElements.length - 1];
+
+  // ======================================================================
+  // FUNZIONI DI BASE
+  // ======================================================================
+  function openModal() {
+    modal.style.display = "block";
+    closeModalButton.focus();
+    document.addEventListener("keydown", handleKeyDown);
+  }
+
+  function closeModal() {
+    modal.style.display = "none";
+    document.removeEventListener("keydown", handleKeyDown);
+    if (openModalButton) openModalButton.focus();
+  }
+
+  // ======================================================================
+  // GESTIONE EVENTI TASTIERA
+  // ======================================================================
+  function handleKeyDown(e) {
+    const isTabPressed = e.key === "Tab" || e.keyCode === 9;
+    const isEscapePressed = e.key === "Escape" || e.keyCode === 27;
+
+    if (isEscapePressed) {
+      closeModal();
+      return;
+    }
+
+    if (isTabPressed) {
+      if (e.shiftKey) {
+        if (document.activeElement === firstFocusableElement) {
+          lastFocusableElement.focus();
+          e.preventDefault();
+        }
+      } else {
+        if (document.activeElement === lastFocusableElement) {
+          firstFocusableElement.focus();
+          e.preventDefault();
+        }
+      }
+    }
+  }
+
+  // ======================================================================
+  // INIZIALIZZAZIONE
+  // ======================================================================
+  if (openModalButton) openModalButton.onclick = openModal;
+  closeModalButton.onclick = closeModal;
+
+  window.onclick = function (event) {
+    if (event.target == modal) closeModal();
+  };
+
+  // ======================================================================
+  // 🔥 APRI MODALE AL CARICAMENTO PAGINA
+  // ======================================================================
+  document.addEventListener("DOMContentLoaded", function () {
+    setTimeout(openModal, 3000); // apri dopo 2 secondi
+  });
+</script>
+ -->

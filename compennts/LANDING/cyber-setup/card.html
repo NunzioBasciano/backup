@@ -1,0 +1,327 @@
+<section id="card-section">
+  <h3>Scopri la soluzione per il tuo business</h3>
+  <div class="card">
+    <div class="top-section">
+      <h4>TIM Cyber Setup</h4>
+      <ul role="list" class="bullets-module">
+        <li>
+          <img
+            src="/content/dam/flybu/elements/check-mark-blue.svg"
+            alt=""
+            aria-hidden="true"
+          />
+          <span
+            ><strong>Primo contatto:</strong> Telsy ti contatta per valutare le
+            esigenze e pianificare il supporto da remoto.</span
+          >
+        </li>
+        <li>
+          <img
+            src="/content/dam/flybu/elements/check-mark-blue.svg"
+            alt=""
+            aria-hidden="true"
+          />
+          <span
+            ><strong>Prerequisiti:</strong> Ti saranno chiesti alcuni dati su
+            dispositivi e credenziali degli account che vuoi configurare.</span
+          >
+        </li>
+        <li>
+          <img
+            src="/content/dam/flybu/elements/check-mark-blue.svg"
+            alt=""
+            aria-hidden="true"
+          />
+          <span
+            ><strong>Supporto configurazione:</strong> Telsy ti assiste nella
+            configurazione standard, fornendoti le istruzioni.</span
+          >
+        </li>
+        <li>
+          <img
+            src="/content/dam/flybu/elements/check-mark-blue.svg"
+            alt=""
+            aria-hidden="true"
+          />
+          <span
+            ><strong>Caso d’uso pilota*:</strong> Ti viene mostrata la
+            configurazione di un dispositivo a scopo esemplificativo.</span
+          >
+        </li>
+      </ul>
+    </div>
+    <div class="bottom-section">
+      <section class="price-module" aria-labelledby="price-heading">
+        <div class="price-module-container" aria-describedby="details">
+          <h2 id="price-heading" class="sr-only">Offerta tariffaria</h2>
+          <!-- testo per gli screen reader -->
+          <div class="sr-only">
+            A partire da 45,00 euro al mese, una tantum 29 euro, prezzi IVA
+            esclusa.
+          </div>
+          <!-- aria-hidden true nasconde il div agli screen reader -->
+          <div aria-hidden="true">
+            <div class="price-center">
+              <strong class="price-center-left">85</strong>
+              <div class="price-center-right">
+                <strong class="price-center-right-cents">,00€</strong>
+                <div class="price-center-right-bottom">PER ORA/UOMO**</div>
+              </div>
+            </div>
+            <div class="price-bottom">
+              <div class="price-bottom-second-line">
+                Contratto con validità di 12 mesi
+              </div>
+            </div>
+          </div>
+          <div class="sr-only" role="note" id="details">
+            Il prezzo indicato è da intendersi IVA esclusa.
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="cta-heading" style="margin-top: 8px">
+        <h2 id="cta-heading" class="sr-only">Call to Action</h2>
+        <!-- 
+            _blank	Opens the linked document in a new window or tab... aggiungere rel="noopener" per sicurezza
+            _self	    Opens the linked document in the same frame as it was clicked (this is default)
+            _parent	Opens the linked document in the parent frame
+            _top	    Opens the linked document in the full body of the window
+            framename	Opens the linked document in the named iframe 
+         -->
+        <a
+          class="button-module -white-green"
+          omniturecta="click_scopri_offerta"
+          href=""
+          target="_blank"
+          aria-label="Scopri offerta – si apre in scheda nuova"
+          aria-labelledby="cta-heading"
+        >
+          richiedi contatto
+        </a>
+      </section>
+    </div>
+  </div>
+  <p>
+    * Ti aiutiamo a configurare il primo dispositivo. Potrai replicare il
+    processo sugli altri. Nelle sessioni da remoto puoi coinvolgere altri
+    utenti. <br class="desktop" />
+    **1 unità di TIM Cyber Setup garantisce 1 ora/uomo di supporto tecnico
+    remoto, erogata da specialisti Cyber.
+  </p>
+</section>
+<style>
+  #card-section {
+    padding: 24px 16px;
+    background-color: #f6f6fd;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  #card-section h3 {
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 31px;
+    color: #000;
+    text-align: center;
+  }
+
+  #card-section .card {
+    border-radius: 20px;
+    background-color: #fff;
+    border: 1px solid #d0d4f3;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  #card-section h4 {
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 31px;
+    color: #000;
+    margin-bottom: 16px;
+  }
+
+  #card-section .bullets-module {
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  #card-section .bullets-module img {
+    width: 15.2px;
+    height: 11.2px;
+  }
+  #card-section .bullets-module li {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    list-style-type: none;
+    margin-left: 0;
+  }
+  #card-section .bullets-module span {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 20px;
+    color: #000;
+  }
+  #card-section .bullets-module strong {
+    font-weight: 700;
+  }
+
+  #card-section p {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px;
+    color: #666;
+  }
+
+  #card-section .desktop {
+    display: none;
+  }
+
+  #card-section .price-module {
+    isolation: isolate;
+  }
+  #card-section .price-module-container {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  #card-section .price-center {
+    display: flex;
+  }
+
+  #card-section .price-center-left {
+    font-size: 47px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 40px;
+  }
+
+  #card-section .price-center-right {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #card-section .price-center-right-cents {
+    font-size: 27px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 27px;
+    align-self: stretch;
+  }
+  #card-section .price-center-right-bottom {
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-transform: uppercase;
+    align-self: stretch;
+  }
+  #card-section .price-bottom {
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 15px;
+  }
+
+  #card-section .sr-only {
+    position: absolute;
+    border: 0;
+    padding: 0;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+  }
+
+  #card-section .button-module {
+    isolation: isolate;
+    display: inline-block;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20px; /* 125% */
+    text-transform: uppercase;
+    border-radius: 14px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    width: 100%;
+  }
+
+  #card-section .-white-green {
+    padding: 12px 32px;
+    background-color: white;
+    color: #1f845a;
+    border: 2px solid #1f845a;
+  }
+
+  #card-section .-white-green:hover {
+    color: #0f4d33;
+    border: 2px solid #0f4d33;
+  }
+
+  #card-section .-white-green:focus-visible {
+    color: #0f4d33;
+    border: 2px solid #0f4d33;
+    outline: 0px;
+    outline-offset: 0px;
+  }
+
+  @media (max-width: 767px) {
+    .button-module {
+      width: 100%;
+    }
+  }
+
+  @media (min-width: 768px) {
+    #card-section .card {
+      padding: 32px;
+      max-width: 380px;
+      margin: 0 auto;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    #card-section {
+      padding: 3.47221vw 8.3333vw;
+      gap: 40px;
+    }
+
+    #card-section h3 {
+      font-size: 40px;
+      line-height: 45px;
+    }
+
+    #card-section h4 {
+      font-size: 32px;
+      line-height: 36px;
+      margin-bottom: 24px;
+    }
+    #card-section .bullets-module span {
+      font-size: 18px;
+      line-height: 23px;
+    }
+    #card-section .bullets-module strong {
+      font-weight: 500;
+    }
+
+    #card-section p {
+      text-align: center;
+    }
+    #card-section .desktop {
+      display: block;
+    }
+  }
+</style>

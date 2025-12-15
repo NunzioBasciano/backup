@@ -1,0 +1,391 @@
+<section id="hero-container">
+  <div class="hero-text-container">
+    <nav aria-label="breadcrumb">
+      <ol class="hero-breadcrumbs-container">
+        <li class="breadcrumbs-item">
+          <a
+            class="breadcrumbs-item-link"
+            href="/content/flybu/it/"
+            target="_self"
+          >
+            <span class="breadcrumbs-item-label"> Home </span>
+            <img
+              width="14"
+              height="14"
+              src="/content/dam/flybu/elements/Chevron.svg"
+              alt=""
+              aria-hidden="true"
+            />
+          </a>
+        </li>
+        <li class="breadcrumbs-item">
+          <a
+            class="breadcrumbs-item-link"
+            href="/content/flybu/it/soluzioni-digitali"
+            target="_self"
+          >
+            <span class="breadcrumbs-item-label"> Soluzioni Digitali </span>
+            <img
+              width="14"
+              height="14"
+              src="/content/dam/flybu/elements/Chevron.svg"
+              alt=""
+              aria-hidden="true"
+            />
+          </a>
+        </li>
+        <li class="breadcrumbs-item">
+          <a
+            class="breadcrumbs-item-link"
+            href="/soluzioni-digitali/tim-ti-assicura"
+            target="_self"
+          >
+            <span class="breadcrumbs-item-label"> Tim ti Assicura </span>
+            <img
+              width="14"
+              height="14"
+              src="/content/dam/flybu/elements/Chevron.svg"
+              alt=""
+              aria-hidden="true"
+            />
+          </a>
+        </li>
+        <li class="breadcrumbs-item">
+          <div class="breadcrumbs-item-link">
+            <span class="breadcrumbs-item-label"> Catastrofi Naturali </span>
+          </div>
+        </li>
+      </ol>
+    </nav>
+    <div class="hero-text-content">
+      <h1>TIM Polizza Catastrofale</h1>
+      <h2>In collaborazione con Net Insurance</h2>
+      <div class="hero-text-content-flex">
+        <p style="max-width: 418px">
+          Proteggi la tua impresa da eventi naturali. Attiva ora la polizza
+          obbligatoria e tutela la tua attività.
+        </p>
+        <ul role="list" class="bullets-module">
+          <li>
+            <img
+              src="/content/dam/flybu/elements/check-mark.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <span>Metti in sicurezza il tuo patrimonio</span>
+          </li>
+          <li>
+            <img
+              src="/content/dam/flybu/elements/check-mark.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <span>Garantisci la continuità operativa </span>
+          </li>
+          <li>
+            <img
+              src="/content/dam/flybu/elements/check-mark.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <span>Rispetta l’obbligo di legge </span>
+          </li>
+        </ul>
+
+        <!-- bottone -->
+        <section aria-labelledby="cta-heading" class="button-container">
+          <h2 id="cta-heading" class="sr-only">Call to Action</h2>
+          <!-- 
+            _blank	Opens the linked document in a new window or tab.... aggiungere rel="noopener" per sicurezza
+            _self	    Opens the linked document in the same frame as it was clicked (this is default)
+            _parent	Opens the linked document in the parent frame
+            _top	    Opens the linked document in the full body of the window
+            framename	Opens the linked document in the named iframe 
+         -->
+          <a
+            class="button-module -white-blue"
+            omniturecta="tim_catastrofi_naturali:acquista_or"
+            href="#atterraggio-cta"
+            target="_self"
+            aria-label="Scopri offerta – si apre in scheda nuova"
+            aria-labelledby="cta-heading"
+          >
+            acquista ora
+          </a>
+        </section>
+        <p class="paragraph">
+          Messaggio Pubblicitario con finalità promozionale
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-image-container">
+    <picture>
+      <source
+        srcset="
+          /content/dam/flybu/soluzioni-digitali/marketing-digitale/canva/canva-banner-landing-whitebg-960x535.webp
+        "
+        media="(min-width: 1280px)"
+      />
+      <source
+        srcset="
+          /content/dam/flybu/soluzioni-digitali/marketing-digitale/canva/canva-banner-landing-758x350.webp
+        "
+        media="(min-width: 768px)"
+      />
+      <source
+        srcset="
+          /content/dam/flybu/soluzioni-digitali/marketing-digitale/canva/canva-banner-landing-640x640.webp
+        "
+        media="(min-width: 1px)"
+      />
+      <img
+        src="/content/dam/flybu/soluzioni-digitali/marketing-digitale/canva/canva-banner-landing-640x640.webp"
+        alt="Una professionista sorride e tiene in mano un tablet con il logo di Canva, con uno sfondo che mostra i loghi di TIM Business e Canva."
+        title="TIM Canva"
+      />
+    </picture>
+  </div>
+</section>
+<style>
+  #hero-container {
+    isolation: isolate;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    background-color: #122ac2;
+  }
+
+  #hero-container .bullets-module {
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  #hero-container .bullets-module img {
+    width: 15.2px;
+    height: 11.2px;
+  }
+  #hero-container .bullets-module li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 8px;
+    list-style-type: none;
+  }
+  #hero-container .bullets-module span {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 20px;
+    color: white;
+  }
+  #hero-container .hero-breadcrumbs-container {
+    display: none;
+  }
+  #hero-container .breadcrumbs-item .breadcrumbs-item-link {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    text-decoration: none;
+  }
+  #hero-container .breadcrumbs-item-label {
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 15px;
+  }
+
+  #hero-container h1 {
+    color: white;
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 31px;
+    margin-bottom: 20px;
+  }
+  #hero-container h2 {
+    color: white;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20.25px;
+    margin-bottom: 20px;
+  }
+  #hero-container .hero-text-content-flex {
+    display: flex;
+    flex-direction: column;
+  }
+  #hero-container p {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 20px;
+    color: white;
+    margin-bottom: 8px;
+  }
+
+  #hero-container .hero-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  #hero-container .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  #hero-container .button-container {
+    margin-top: 24px;
+  }
+
+  #hero-container .button-module {
+    isolation: isolate;
+    /*        all: unset; */
+    display: inline-block;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20px; /* 125% */
+    text-transform: uppercase;
+    border-radius: 14px;
+    cursor: pointer;
+    min-width: 221px;
+    text-align: center;
+    text-decoration: none;
+  }
+  .-white-blue {
+    padding: 12px 32px;
+    background-color: white;
+    color: #122ac2;
+    border: 2px solid #122ac2;
+  }
+  .-white-blue:hover {
+    /*       color: #081677;
+          border: 2px solid #081677; */
+    background-color: #d0d4f3;
+  }
+  .-white-blue:focus-visible {
+    color: #081677;
+    border: 2px solid #081677;
+    outline: 0px;
+    outline-offset: 0px;
+  }
+
+  #hero-container .paragraph {
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 15px;
+    margin-top: 24px;
+    margin-bottom: 0px;
+  }
+
+  #hero-container .breadcrumbs-item .breadcrumbs-item-link:hover {
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  @media (max-width: 767px) {
+    #hero-container .button-module {
+      width: 100%;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    #hero-container {
+      padding: 0;
+      flex-direction: row;
+      gap: 0px;
+    }
+
+    #hero-container .hero-text-content {
+      padding: 4.44443vw 1.66666vw 3.88888vw 8.3333vw;
+    }
+    #hero-container h1 {
+      padding-right: 10vw;
+      font-size: 32px;
+      font-weight: 900;
+      line-height: 36px;
+      margin-bottom: 10px;
+    }
+    #hero-container h2 {
+      margin-bottom: 14px;
+    }
+    #hero-container p {
+      font-size: 18px;
+      line-height: 23px;
+      margin-bottom: 24px;
+    }
+    #hero-container .hero-text-container {
+      width: 50%;
+      position: relative;
+    }
+    #hero-container .ta-link__label {
+      line-height: 15px;
+    }
+    #hero-container .hero-text-container,
+    #hero-container .hero-image-container {
+      width: 50%;
+    }
+    #hero-container .button-container {
+      margin-top: 30px;
+    }
+    #hero-container .paragraph {
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 17px;
+      margin-top: 30px;
+      max-width: 528px;
+    }
+  }
+  @media (min-width: 1280px) {
+    #hero-container .hero-breadcrumbs-container {
+      display: flex;
+      gap: 4px;
+      position: absolute;
+      color: white;
+      top: 8px;
+      left: 32px;
+      list-style: none;
+      margin-top: 0px;
+    }
+  }
+  .price-module {
+    isolation: isolate;
+  }
+  .price-module-container {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .note-top {
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    color: #000;
+    text-transform: uppercase;
+  }
+
+  .sr-only {
+    position: absolute;
+    border: 0;
+    padding: 0;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+  }
+</style>

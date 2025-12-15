@@ -1,0 +1,37 @@
+<style>
+  @media (max-width: 768px) {
+    .has-stroke {
+      border-bottom: 1px solid #d0d4f3;
+    }
+  }
+</style>
+
+<script>
+  const riepilogo = document.querySelector(".riepilogo-offerta");
+  const targetEl = document.querySelector(".expand-button-wrapper");
+
+  if (riepilogo && targetEl) {
+    // Funzione che aggiorna lo stroke in base alla classe presente
+    const updateStroke = () => {
+      if (riepilogo.classList.contains("riepilogo-visible")) {
+        targetEl.classList.add("has-stroke");
+      } else {
+        targetEl.classList.remove("has-stroke");
+      }
+    };
+
+    // Controllo iniziale
+    updateStroke();
+
+    // Intercetta ogni variazione di classe
+    const observer = new MutationObserver((mutationsList) => {
+      for (const mutation of mutationsList) {
+        if (mutation.attributeName === "class") {
+          updateStroke();
+        }
+      }
+    });
+
+    observer.observe(riepilogo, { attributes: true });
+  }
+</script>

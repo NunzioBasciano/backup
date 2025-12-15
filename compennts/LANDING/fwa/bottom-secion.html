@@ -1,0 +1,355 @@
+<style>
+  .tm-tooltip__label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0164f2;
+  }
+  .dett-off li {
+    list-style-type: disc !important;
+    list-style-position: outside;
+    margin-left: 20px;
+    margin-bottom: 10px;
+  }
+  .goToInfo {
+    display: none !important;
+  }
+  .sottoelenco {
+    margin-left: 4rem;
+  }
+</style>
+
+<div class="tl-col-12" role="banner">
+  <div class="to-dettaglioofferta -timinformacustom">
+    <div class="tm-module-bg"></div>
+    <div class="tl-col-12">
+      <div class="to-message-banner__wrapper">
+        <div class="to-message-banner__text">
+          <div style="display: flex; flex-direction: column; gap: 8px">
+            <div
+              class="margin-top"
+              style="height: 1px; background-color: #d0d4f3; width: 100%"
+            ></div>
+            <div class="flex-container">
+              <h3 class="ta-do-heading timinforma">TIM Informa:</h3>
+
+              <div>
+                <a
+                  class="ta-do-link note"
+                  href="#m-dettaglio-costi"
+                  js-modal-overlay-trigger-open
+                >
+                  Dettaglio Costi e recesso</a
+                >
+                |
+
+                <a
+                  class="ta-do-link note"
+                  href="https://risorse.tim.it/content/dam/flybu/documenti/profili-commerciali/fisso/2025/TIM_FWA_5G_NIPULLNegWeb_01092025.pdf"
+                  target="_blank"
+                  >Dettagli Offerta</a
+                >
+                |
+
+                <a
+                  class="ta-do-link note"
+                  href="/content/dam/flybu/assistenza/condizioni-generali/FWA-voce-dati.pdf"
+                  title="Condizioni Generali di Contratto del Servizio TIM FWA"
+                  target="_blank"
+                  >Condizioni Contrattuali</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div
+  id="m-dettaglio-costi"
+  class="tm-modal-overlay__overlay tm-modal-overlay--natural-height"
+  js-modal-overlay-trigger-close
+>
+  <div class="tm-modal-overlay__container">
+    <a
+      href="#"
+      class="tm-modal-overlay__close-button"
+      js-modal-overlay-trigger-close
+    >
+      <svg class="ta-icon-svg ta-icon-svg__close-big" viewBox="0 0 24 24">
+        <use xlink:href="#close-big"></use>
+      </svg>
+    </a>
+
+    <div class="tm-modal-overlay__content">
+      <div class="tm-modal-overlay__par-container">
+        <h3 class="ta-heading ta-heading--h3">TIM FWA 5G</h3>
+
+        <p class="ta-paragraph ta-paragraph--body">
+          <b>Canone offerta</b><br />
+          34,90€/mese (con domiciliazione) anziché 39,90€/mese<br />
+          <!--L’Offerta non prevede il contributo di attivazione per i nuovi clienti o passaggi da altro operatore. -->
+          L’Offerta prevede un contributo di attivazione rateizzato pari a 96€
+          (4€/mese per 24mesi) per i nuovi clienti o passaggi da altro
+          operatore.
+          <!--span class="tm-tooltip__label">INFO</span>
+					<span class="tm-tooltip__wrapper -fixed-width">
+						<span class="tm-tooltip__balloon-wrapper"><span class="tm-tooltip__balloon-paragraph">gli importi mensili includono il contributo di attivazione di 15€/mese per 24 mesi</span></span>
+						<span class="tm-tooltip__icon-peak-wrapper"><span class="tm-tooltip__icon"><svg class="ta-icon-svg ta-icon-svg__help" viewBox="0 0 14 14"><use xlink:href="#help"></use></svg></span></span>
+					</span-->
+          <!--br>
+					Corrispettivo applicato fino al 31/03/2024. Dal 1/04/2024, il canone mensile dell’offerta è soggetto ad adeguamento annuale dei prezzi.
+					<span class="tm-tooltip__wrapper -full-width-s -fixed-width-m -fixed-width-l -centered" js-tooltip="">
+						<span class="tm-tooltip__icon-peak-wrapper">
+						  <span class="tm-tooltip__icon">
+							<svg class="ta-icon-svg ta-icon-svg__help" viewBox="0 0 14 14"><use xlink:href="#help"></use></svg>
+						  </span>
+						</span>
+							 Offerta soggetta ad adeguamento annuale dei prezzi: dal 1/04/2024 Il costo mensile dell’offerta sarà incrementato annualmente in misura percentuale pari all’indice di inflazione (IPCA) ISTAT, non tenendo conto di eventuali valori negativi, più un coefficiente pari a 3,5 punti percentuali. L’incremento complessivo non potrà superare il 10%.
+					</span-->
+        </p>
+        <br />
+
+        <p class="ta-paragraph ta-paragraph--body">
+          <b>Internet Illimitato</b><br />
+          Accesso illimitato ad Internet con indirizzo IP dinamico incluso su
+          architettura FWA (Fixed Wireless Access) con velocità di connessione
+          fino a 300M in download e 50M in upload.<br />
+          <span
+            class="tm-tooltip__label"
+            style="color: #122ac2; font-size: 12px; font-weight: bold"
+            >INFO</span
+          >
+          <span class="tm-tooltip__wrapper -fixed-width">
+            <span class="tm-tooltip__balloon-wrapper"
+              ><span class="tm-tooltip__balloon-paragraph"
+                >Traffico illimitato secondo il principio di utilizzo di buona
+                fede e correttezza</span
+              ></span
+            >
+            <span class="tm-tooltip__icon-peak-wrapper"
+              ><span class="tm-tooltip__icon"
+                ><svg class="ta-icon-svg ta-icon-svg__help" viewBox="0 0 14 14">
+                  <use xlink:href="#help"></use></svg></span
+            ></span>
+          </span>
+        </p>
+        <br />
+
+        <p class="ta-paragraph ta-paragraph--body">
+          <b>Apparato FWA</b><br />
+          In comodato d’uso gratuito con installazione inclusa a cura tecnico
+          TIM. Non è consentito lo spostamento dell’apparato in sede/luogo
+          diverso dalla sede impianto contrattuale<br />
+          <span
+            class="tm-tooltip__label"
+            style="color: #122ac2; font-size: 12px; font-weight: bold"
+            >INFO</span
+          >
+          <span class="tm-tooltip__wrapper -fixed-width">
+            <span class="tm-tooltip__balloon-wrapper"
+              ><span class="tm-tooltip__balloon-paragraph"
+                >In caso di cessazione dell’Offerta per qualsiasi motivo, il
+                Cliente sarà tenuto a restituire a TIM l’Apparato FWA integro e
+                funzionante e la Carta SIM dati, entro 30 giorni dalla data di
+                comunicazione di recesso o cessazione. In alternativa, il
+                Cliente può esercitare l’opzione d’acquisto dell’Apparato Router
+                FWA</span
+              ></span
+            >
+            <span class="tm-tooltip__icon-peak-wrapper"
+              ><span class="tm-tooltip__icon"
+                ><svg class="ta-icon-svg ta-icon-svg__help" viewBox="0 0 14 14">
+                  <use xlink:href="#help"></use></svg></span
+            ></span>
+          </span>
+        </p>
+        <br />
+
+        <p class="ta-paragraph ta-paragraph--body">
+          <b>Traffico Voce illimitato</b><br />
+          1 Canale VoIP incluso con chiamate illimitate verso tutti i numeri
+          fissi e mobili<br />
+          <span
+            class="tm-tooltip__label"
+            style="color: #122ac2; font-size: 12px; font-weight: bold"
+            >INFO</span
+          >
+          <span class="tm-tooltip__wrapper -fixed-width">
+            <span class="tm-tooltip__balloon-wrapper"
+              ><span class="tm-tooltip__balloon-paragraph"
+                >Il Cliente è tenuto ad utilizzare la componente di traffico
+                illimitata inclusa nell’Offerta, secondo i principi di buona
+                fede e correttezza astenendosi dal conseguire vantaggi diversi
+                da quelli connessi alla normale comunicazione interpersonale,
+                secondo quanto previsto per l’uso improprio dalle Condizioni
+                Generali di Contratto per il Servizio FWA Voce e Dati. Per
+                quanto riguarda il traffico dati si presume un uso conforme ai
+                suddetti principi, un traffico dati non superiore a 1000 GB al
+                mese. In caso di inosservanza di tali principi TIM si riserva,
+                previa comunicazione al Cliente, di interrompere, totalmente o
+                parzialmente, la prestazione del servizio fruito, anche
+                limitando la velocità di connessione.<br />TIM inoltre si
+                riserva, la facoltà di sospendere immediatamente la fornitura
+                del Servizio, senza preavviso, qualora il Richiedente ne faccia
+                un uso improprio come indicato agli articoli 10. 1 e 10.2 delle
+                Condizioni Generali di Contratto per il Servizio FWA Voce e
+                Dati, disponibili sul sito timbusiness.it</span
+              ></span
+            >
+            <span class="tm-tooltip__icon-peak-wrapper"
+              ><span class="tm-tooltip__icon"
+                ><svg class="ta-icon-svg ta-icon-svg__help" viewBox="0 0 14 14">
+                  <use xlink:href="#help"></use></svg></span
+            ></span>
+          </span>
+        </p>
+        <br />
+
+        <p class="ta-paragraph ta-paragraph--body">
+          <b>Assistenza Tecnica</b><br />
+          <span
+            class="tm-tooltip__label"
+            style="color: #122ac2; font-size: 12px; font-weight: bold"
+            >INFO</span
+          >
+          <span class="tm-tooltip__wrapper -fixed-width">
+            <span class="tm-tooltip__balloon-wrapper"
+              ><span class="tm-tooltip__balloon-paragraph"
+                >Risoluzione del guasto sulla linea fissa entro il giorno
+                lavorativo successivo alla data di accettazione della
+                segnalazione dalle ore 8 alle ore 16</span
+              ></span
+            >
+            <span class="tm-tooltip__icon-peak-wrapper"
+              ><span class="tm-tooltip__icon"
+                ><svg class="ta-icon-svg ta-icon-svg__help" viewBox="0 0 14 14">
+                  <use xlink:href="#help"></use></svg></span
+            ></span>
+          </span>
+        </p>
+        <br />
+
+        <p class="ta-paragraph ta-paragraph--body">
+          <b>Copia cartacea della fattura</b><br />
+          La fattura, emessa con cadenza mensile, sarà spedita in copia cartacea
+          al costo di 3,90€ + iva 22%. Potrai scegliere di ricevere
+          gratuitamente la copia della fattura in modalità digitale accedendo
+          direttamente online nell’Area Clienti e da app TIM BUSINESS.<br />
+          <span
+            class="tm-tooltip__label"
+            style="color: #122ac2; font-size: 12px; font-weight: bold"
+            >INFO</span
+          >
+          <span class="tm-tooltip__wrapper -fixed-width">
+            <span class="tm-tooltip__balloon-wrapper"
+              ><span class="tm-tooltip__balloon-paragraph"
+                >AREA CLIENTI/LINEE E SERVIZI/LINEE FISSO/GESTISCI
+                DOMICILIAZIONE</span
+              ></span
+            >
+            <span class="tm-tooltip__icon-peak-wrapper"
+              ><span class="tm-tooltip__icon"
+                ><svg class="ta-icon-svg ta-icon-svg__help" viewBox="0 0 14 14">
+                  <use xlink:href="#help"></use></svg></span
+            ></span>
+          </span>
+        </p>
+        <br />
+
+        <p class="ta-paragraph ta-paragraph--body">
+          <b>Durata</b><br />
+          TIM FWA 5G ha una durata iniziale pari a 24 mesi e in assenza di
+          disdetta, con almeno 30 giorni di anticipo rispetto alla data di
+          scadenza, il Contratto si intenderà rinnovato automaticamente a tempo
+          indeterminato, alle medesime condizioni economiche e contrattuali in
+          vigore al momento della sottoscrizione.
+        </p>
+        <br />
+
+        <p class="ta-paragraph ta-paragraph--body">
+          <b>Recesso</b><br />
+          È possibile recedere in qualsiasi momento dall&#39;offerta. In caso di
+          recesso dall’Offerta entro il periodo di durata iniziale, il Cliente
+          sarà tenuto a corrispondere i costi di cessazione per un importo pari
+          a 5€ i.e. per ogni singolo collegamento in caso di cessazione della
+          linea.<br />
+          Inoltre il Cliente sarà tenuto a corrispondere a TIM le eventuali rate
+          residue del Contributo di attivazione dell’Offerta, mantenendo attiva
+          la rateizzazione prevista, fino alla scadenza del 24° mese, salvo che
+          il Cliente abbia richiesto, nella comunicazione di recesso o in un
+          momento successivo, di pagare tali rate residue in un’unica
+          soluzione.<br />
+          Infine in caso di cessazione dell’Offerta per qualsiasi motivo, il
+          Cliente sarà tenuto a restituire a TIM l’Apparato Router FWA e la
+          Carta SIM dati, entro 30 giorni dalla data di comunicazione di recesso
+          o cessazione. In alternativa, il Cliente può esercitare l’opzione
+          d’acquisto dell’Apparato Router FWA.
+        </p>
+        <br />
+
+        <p class="ta-paragraph ta-paragraph--body">
+          <a
+            class="ta-link -blue"
+            href="/assistenza/infoconsumatori/trasparenza-tariffaria/fisso"
+            target="_self"
+            title="Consulta la Trasparenza Tariffaria"
+            >Consulta la Trasparenza Tariffaria</a
+          ><br />
+        </p>
+        <br />
+
+        <p class="ta-paragraph ta-paragraph--body">
+          <a
+            class="ta-link -blue"
+            href="/content/dam/flybu/documenti/prospetto-sintetico/fisso/2024/Modello_Sintetico-TIM_FWA_5G.pdf"
+            target="_self"
+            title="Consulta il Prospetto Sintetico"
+            >Consulta il Prospetto Sintetico</a
+          >
+        </p>
+        <p class="ta-paragraph ta-paragraph--body">&nbsp;</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .to-dettaglioofferta {
+    padding: 16px;
+  }
+  .note {
+    font-style: normal;
+    color: #122ac2;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 23px;
+  }
+
+  .margin-top {
+    margin-top: 16px;
+  }
+
+  .flex-container {
+    display: flex;
+    flex-direction: column;
+  }
+  .messageBar {
+    display: none;
+  }
+  @media (min-width: 1024px) {
+    .margin-top {
+      margin-top: 0px;
+    }
+    .flex-container {
+      display: flex;
+      flex-direction: row;
+      gap: 4px;
+    }
+    .to-dettaglioofferta {
+      padding: 0 8.3333vw 5.55554vw 8.3333vw;
+    }
+  }
+</style>

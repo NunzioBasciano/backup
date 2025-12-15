@@ -1,0 +1,570 @@
+<style>
+  /* Overlay modale */
+
+  #modale-retargeting {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* Bottone chiusura a destra */
+  #close-modal-retargeting {
+    width: 34px;
+    height: 34px;
+    position: absolute;
+    top: -31px;
+    right: -0;
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+  }
+
+  #close-modal-retargeting svg {
+    width: 24px;
+    height: 24px;
+    fill: white;
+  }
+
+  #modale-retargeting .tm-modal-overlay__container {
+    background-color: transparent;
+    width: calc(411px + 34px);
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0;
+    position: relative;
+    left: auto;
+    top: auto;
+    height: auto;
+    transform: none;
+  }
+
+  #modale-retargeting .modal-content-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 411px;
+    position: relative;
+  }
+
+  #modale-retargeting .tm-modal-overlay__close-button {
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+  }
+
+  #modale-retargeting .tm-modal-overlay__close-button:hover {
+    opacity: 0.7;
+  }
+
+  /* Header nero */
+  #modale-retargeting .top-section {
+    width: 411px;
+    padding: 16px 30px 16px 40px;
+    background: #000;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 8px;
+    position: relative;
+  }
+
+  #modale-retargeting .tag-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  #modale-retargeting .tag-promo {
+    padding: 3px 4px;
+    background: #dbf11e;
+    border-radius: 4px;
+    color: #122ac2;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 18px;
+    word-wrap: break-word;
+  }
+
+  #modale-retargeting .top-section-text {
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 26px;
+    word-wrap: break-word;
+    margin: 0;
+  }
+
+  /* Sezione contenuto bianca con outline */
+  #modale-retargeting .white-content-wrapper {
+    width: 411px;
+    background: white;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    outline: 1px #d0d4f3 solid;
+    outline-offset: -1px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* Sezione contenuto */
+  #modale-retargeting .content-section {
+    width: 411px;
+    padding: 32px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  #modale-retargeting .content-section-item {
+    align-self: stretch;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #modale-retargeting .offer-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  #modale-retargeting .offer-header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  #modale-retargeting .icon-container {
+    width: 35px;
+    height: 35px;
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+
+  #modale-retargeting .icon-phone,
+  #modale-retargeting .icon-smartphone {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+  }
+
+  #modale-retargeting .offer-title-container {
+    flex: 1 1 0;
+    position: relative;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 4px;
+  }
+
+  #modale-retargeting .offer-title {
+    color: #122ac2;
+    font-size: 24px;
+    font-weight: 900;
+    line-height: 31px;
+    word-wrap: break-word;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+
+  #modale-retargeting .fibre-badge {
+    display: inline-flex;
+    align-items: center;
+    margin: 0 4px;
+  }
+
+  #modale-retargeting .fibre-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  #modale-retargeting .offer-description {
+    width: 100%;
+    font-size: 16px;
+    line-height: 20px;
+    word-wrap: break-word;
+    margin-top: 8px;
+  }
+
+  #modale-retargeting .text-bold {
+    color: black;
+    font-weight: 700;
+  }
+
+  #modale-retargeting .text-normal {
+    color: black;
+    font-weight: 300;
+  }
+
+  #modale-retargeting .offer-separator {
+    width: 100%;
+    height: 0;
+    margin: 0;
+    border: none;
+  }
+
+  #modale-retargeting .samsung-section-wrapper {
+    align-self: stretch;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #modale-retargeting .samsung-section {
+    align-self: stretch;
+    padding: 32px;
+    border-top: 1px #d0d4f3 solid;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  /* Footer con CTA */
+  #modale-retargeting .footer-section {
+    align-self: stretch;
+    padding: 32px;
+    background: #f6f6fd;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+  }
+
+  #modale-retargeting .button-module {
+    width: 339px;
+    height: 48px;
+    padding: 16px 32px;
+    background: #122ac2;
+    border-radius: 14px;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s ease;
+  }
+
+  #modale-retargeting .button-module.-blue:hover {
+    background-color: #081677;
+  }
+
+  #modale-retargeting .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+  }
+
+  /* Responsive */
+  @media (max-width: 767px) {
+    #modale-retargeting .tm-modal-overlay__container {
+      width: 90%;
+      max-width: 360px;
+      flex-direction: column;
+      margin: 0 auto;
+      align-items: stretch;
+    }
+
+    #modale-retargeting .modal-content-wrapper,
+    #modale-retargeting .top-section,
+    #modale-retargeting .white-content-wrapper,
+    #modale-retargeting .content-section {
+      width: 100%;
+    }
+
+    #modale-retargeting .top-section {
+      padding: 24px;
+      border-top-left-radius: 24px;
+      border-top-right-radius: 24px;
+      gap: 8px;
+    }
+
+    #modale-retargeting .top-section-text {
+      font-size: 18px;
+      line-height: 23px;
+      font-weight: 700;
+      max-width: 220px;
+    }
+
+    #modale-retargeting .content-section,
+    #modale-retargeting .samsung-section {
+      padding: 24px;
+    }
+
+    #modale-retargeting .offer-title {
+      font-size: 18px;
+      line-height: 23px;
+      font-weight: 900;
+    }
+
+    #modale-retargeting .offer-description {
+      font-size: 16px;
+      line-height: 20px;
+    }
+
+    #modale-retargeting .footer-section {
+      padding: 24px;
+      border-bottom-left-radius: 24px;
+      border-bottom-right-radius: 24px;
+    }
+
+    #modale-retargeting .button-module {
+      width: 100%;
+      max-width: none;
+      height: 48px;
+      padding: 16px 32px;
+    }
+
+    #modale-retargeting .offer-separator {
+      margin: 16px 0;
+    }
+  }
+
+  @media (min-width: 768px) {
+    #modale-retargeting .tm-modal-overlay__container {
+      width: 411px;
+    }
+
+    #modale-retargeting .modal-content-wrapper {
+      width: 411px;
+    }
+
+    #modale-retargeting .top-section {
+      width: 411px;
+    }
+
+    #modale-retargeting .white-content-wrapper {
+      width: 411px;
+    }
+
+    #modale-retargeting .content-section {
+      width: 411px;
+    }
+    #close-modal-retargeting {
+      width: 34px;
+      height: 34px;
+      position: absolute;
+      top: -6px;
+      right: -32px;
+      background: transparent;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 10;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    /* Mantieni le stesse dimensioni */
+  }
+</style>
+
+<svg style="display: none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="close-big" viewBox="0 0 24 24">
+    <path
+      d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+      fill="currentColor"
+    />
+  </symbol>
+</svg>
+
+<!-- Modale -->
+<div
+  id="modale-retargeting"
+  class="tm-modal-overlay__overlay tm-modal-overlay--singletile -opened"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="modale-title"
+  aria-describedby="modale-desc"
+  js-modal-overlay-trigger-close
+>
+  <div class="tm-modal-overlay__container">
+    <div class="modal-content-wrapper">
+      <!-- Header nero -->
+      <div class="top-section">
+        <div class="tag-container">
+          <span class="tag-promo">PROMO BLACK FRIDAY</span>
+        </div>
+        <p class="top-section-text">
+          Offerte imperdibili<br />
+          fino al 12 Dicembre
+        </p>
+      </div>
+
+      <!-- Sezione contenuto bianca con outline -->
+      <div class="white-content-wrapper">
+        <!-- Sezione FIBRA -->
+        <div class="content-section-item">
+          <div class="content-section">
+            <div class="offer-item">
+              <div class="offer-header">
+                <div class="icon-container">
+                  <img
+                    src="/content/dam/flybu/modali/linea-telefonica.svg"
+                    alt="Icona linea telefonica"
+                    class="icon-phone"
+                  />
+                </div>
+                <div class="offer-title-container">
+                  <h2 id="modale-title" class="offer-title">
+                    FIBRA
+                    <span class="fibre-badge">
+                      <img
+                        src="/content/dam/flybu/img/icone/technology/icon-fibra.svg"
+                        alt="Icona Fibra FTTH"
+                        width="24px"
+                        height="24px"
+                      />
+                    </span>
+                    FINO A 2,5 GIGA
+                  </h2>
+                </div>
+              </div>
+              <div class="offer-description">
+                <span class="text-bold">GRATIS per i primi 3 mesi </span>
+                <span class="text-normal"
+                  >con chiamate nazionali illimitate incluse.</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sezione SAMSUNG -->
+        <div class="samsung-section-wrapper">
+          <div class="samsung-section">
+            <div class="offer-item">
+              <div class="offer-header">
+                <div class="icon-container">
+                  <img
+                    src="/content/dam/flybu/modali/smartphone.svg"
+                    alt="Icona smartphone"
+                    class="icon-smartphone"
+                  />
+                </div>
+                <div class="offer-title-container">
+                  <h3 class="offer-title">FUORI TUTTO SAMSUNG</h3>
+                </div>
+              </div>
+              <div class="offer-description">
+                <span class="text-normal">Noleggio Operativo da </span>
+                <span class="text-bold">6€/mese</span>
+                <span class="text-normal"> con </span>
+                <span class="text-bold">Protezione Kasko sempre inclusa.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer con CTA -->
+        <div class="footer-section">
+          <section aria-labelledby="cta-heading">
+            <h2 id="cta-heading" class="sr-only">Call to Action</h2>
+            <a
+              class="button-module -blue"
+              omniturecta="home:modale_retargeting:promo_black_friday:approfitta_ora"
+              href="https://timbusiness.tim.it/black-friday"
+              target="_blank"
+              rel="noopener"
+              aria-label="Scopri offerta – si apre in scheda nuova"
+              aria-labelledby="cta-heading"
+            >
+              approfitta ora
+            </a>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottone chiusura posizionato assoluto -->
+    <button
+      id="close-modal-retargeting"
+      role="button"
+      class="tm-modal-overlay__close-button"
+      js-modal-overlay-trigger-close
+      omniturecta="click_scopri_offerta"
+      aria-label="Close modal"
+      onclick="document.getElementById('modale-retargeting').style.display='none';"
+    >
+      <svg
+        class="ta-icon-svg ta-icon-svg__close-big"
+        viewBox="0 0 24 24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <use xlink:href="#close-big"></use>
+      </svg>
+    </button>
+  </div>
+</div>
+
+<script>
+  // Funzionalità base per la chiusura della modale
+  document.addEventListener("DOMContentLoaded", function () {
+    const modal = document.getElementById("modale-retargeting");
+    const closeButton = document.getElementById("close-modal-retargeting");
+
+    // Chiusura al click sul bottone
+    if (closeButton) {
+      closeButton.addEventListener("click", function (e) {
+        e.preventDefault();
+        modal.style.display = "none";
+      });
+    }
+
+    // Chiusura al click sull'overlay (opzionale)
+    modal.addEventListener("click", function (e) {
+      if (e.target === modal) {
+        modal.style.display = "none";
+      }
+    });
+
+    // Chiusura con ESC (opzionale)
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && modal.classList.contains("-opened")) {
+        modal.style.display = "none";
+      }
+    });
+  });
+</script>

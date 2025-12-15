@@ -1,0 +1,599 @@
+<!-- <div id="overflow" style="overflow-x: auto">
+  <table
+    style="
+      border-collapse: collapse;
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 18px;
+    "
+  >
+    <thead>
+      <tr>
+        <th
+          style="border: 1px solid white; padding: 10px 20px; text-align: left"
+        >
+          Garanzia
+        </th>
+        <th
+          style="border: 1px solid white; padding: 10px 20p; text-align: leftx"
+        >
+          Franchigia
+        </th>
+        <th
+          style="border: 1px solid white; padding: 10px 20px; text-align: left"
+        >
+          Scoperto
+        </th>
+        <th
+          style="border: 1px solid white; padding: 10px 20px; text-align: left"
+        >
+          Limite di indennizzo
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="border: 1px solid white; padding: 10px 20px">Terremoto</td>
+        <td style="border: 1px solid white; padding: 10px 20px">-</td>
+        <td style="border: 1px solid white; padding: 10px 20px">15%</td>
+        <td style="border: 1px solid white; padding: 10px 20px">
+          100% Capitale assicurato
+        </td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid white; padding: 10px 20px">
+          Alluvione -esondazione - Inondazione
+        </td>
+        <td style="border: 1px solid white; padding: 10px 20px">-</td>
+        <td style="border: 1px solid white; padding: 10px 20px">15%</td>
+        <td style="border: 1px solid white; padding: 10px 20px">
+          100% Capitale assicurato
+        </td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid white; padding: 10px 20px">Frana</td>
+        <td style="border: 1px solid white; padding: 10px 20px">-</td>
+        <td style="border: 1px solid white; padding: 10px 20px">15%</td>
+        <td style="border: 1px solid white; padding: 10px 20px">
+          100% Capitale assicurato
+        </td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid white; padding: 10px 20px">
+          Danni indiretti
+        </td>
+        <td style="border: 1px solid white; padding: 10px 20px">3 giorni</td>
+        <td style="border: 1px solid white; padding: 10px 20px">-</td>
+        <td style="border: 1px solid white; padding: 10px 20px">
+          90 giorni per sinistro e per anno
+        </td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid white; padding: 10px 20px">
+          Anticipo indennizzo
+        </td>
+        <td style="border: 1px solid white; padding: 10px 20px">-</td>
+        <td style="border: 1px solid white; padding: 10px 20px">-</td>
+        <td style="border: 1px solid white; padding: 10px 20px">
+          30% importo indennizabile
+        </td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid white; padding: 10px 20px">
+          Spese demolizione e sgombero
+        </td>
+        <td style="border: 1px solid white; padding: 10px 20px">-</td>
+        <td style="border: 1px solid white; padding: 10px 20px">-</td>
+        <td style="border: 1px solid white; padding: 10px 20px">
+          10% dell’indennizzo pagato sui danni diretti
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<script>
+  const overflowEl = document.getElementById("overflow");
+  console.log("overflowEl", overflowEl);
+  overflowEl.style.overflowX = "auto";
+</script>
+ -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body style="background-color: #f0f0f0">
+    <div
+      id="overflow"
+      style="
+        overflow-x: auto;
+        border-radius: 20px;
+        overflow: hidden;
+        border: 1px solid white;
+        max-width: fit-content;
+        margin: 20px;
+      "
+    >
+      <table
+        style="
+          border-collapse: separate;
+          font-size: 14px;
+          font-weight: 300;
+          line-height: 18px;
+          width: 100%;
+          border-spacing: 0;
+        "
+      >
+        <thead>
+          <tr>
+            <th
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              Garanzia
+            </th>
+            <th
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              Franchigia
+            </th>
+            <th
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              Scoperto
+            </th>
+            <th
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              Limite di indennizzo
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              Terremoto
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              -
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              15%
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              100% Capitale assicurato
+            </td>
+          </tr>
+          <tr>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              Alluvione -esondazione - Inondazione
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              -
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              15%
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              100% Capitale assicurato
+            </td>
+          </tr>
+          <tr>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              Frana
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              -
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              15%
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              100% Capitale assicurato
+            </td>
+          </tr>
+          <tr>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              Danni indiretti
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              3 giorni
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              -
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              90 giorni per sinistro e per anno
+            </td>
+          </tr>
+          <tr>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              Anticipo indennizzo
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              -
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              -
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+                border-bottom: 1px solid white;
+              "
+            >
+              30% importo indennizabile
+            </td>
+          </tr>
+          <tr>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+              "
+            >
+              Spese demolizione e sgombero
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+              "
+            >
+              -
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+              "
+            >
+              -
+            </td>
+            <td
+              style="
+                padding: 10px 20px;
+                text-align: left;
+                border-right: 1px solid white;
+              "
+            >
+              10% dell’indennizzo pagato sui danni diretti
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>
+
+<style>
+  .tm-tab-navigation {
+    overflow-x: auto;
+  }
+  .tm-tab-navigation__item {
+    width: max-content;
+  }
+</style>
+<script>
+  const overflowEl = document.getElementById("overflow");
+  overflowEl.style.overflowX = "auto";
+  overflowEl.style.borderRadius = "14px";
+</script>
+
+<div
+  class="tm-tab-navigation swiper-container tm-tab-navigation--vertical swiper-container-initialized swiper-container-horizontal swiper-container-free-mode swiper-container-ios"
+  js-tab-navigation=""
+>
+  <div class="faq-detail swiper-wrapper">
+    <div class="faqDetail parbase">
+      <div class="swiper-slide">
+        <div
+          class="tm-tab-navigation__item tm-tab-navigation__item--active"
+          js-tab-item=""
+        >
+          <a
+            href="#Informazioni_utili"
+            title="Informazioni utili"
+            class="tm-tab-navigation__link"
+            js-tab-trigger=""
+            >Informazioni utili</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <div class="faqDetail parbase">
+      <div class="swiper-slide">
+        <div class="tm-tab-navigation__item" js-tab-item="">
+          <a
+            href="#Domandi_frequenti"
+            title="Domandi frequenti"
+            class="tm-tab-navigation__link"
+            js-tab-trigger=""
+            >Domandi frequenti</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <div class="faqDetail parbase">
+      <div class="swiper-slide">
+        <div class="tm-tab-navigation__item" js-tab-item="">
+          <a
+            href="#Garanzie_TIM_Polizza_Catastrofale"
+            title="Garanzie TIM Polizza Catastrofale"
+            class="tm-tab-navigation__link"
+            js-tab-trigger=""
+            >Garanzie TIM Polizza Catastrofale</a
+          >
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="tm-tab-navigation__arrows">
+    <div class="ta-carousel-arrows">
+      <div
+        class="ta-carousel-arrows__arrow-prev swiper-button-disabled swiper-button-lock"
+        js-carousel-arrow-prev=""
+        tabindex="0"
+        role="button"
+        aria-label="Previous slide"
+        aria-disabled="true"
+      >
+        <svg class="ta-icon-svg ta-icon-svg__arrow_left" viewBox="0 0 35 35">
+          <use xlink:href="#arrow_left"></use>
+        </svg>
+      </div>
+      <div
+        class="ta-carousel-arrows__arrow-next swiper-button-disabled swiper-button-lock"
+        js-carousel-arrow-next=""
+        tabindex="0"
+        role="button"
+        aria-label="Next slide"
+        aria-disabled="true"
+      >
+        <svg class="ta-icon-svg ta-icon-svg__arrow_right" viewBox="0 0 35 35">
+          <use xlink:href="#arrow_right"></use>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <span
+    class="swiper-notification"
+    aria-live="assertive"
+    aria-atomic="true"
+  ></span>
+</div>
+
+<!-- tm-tab-navigation swiper-container tm-tab-navigation--vertical swiper-container-initialized swiper-container-horizontal swiper-container-free-mode
+overflow-x auto
+
+
+tm-tab-navigation__item
+width: max-content
+
+-->
+
+<style>
+  .tm-tab-navigation {
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+  }
+
+  .faq-detail.swiper-wrapper {
+    display: flex !important;
+    white-space: nowrap !important;
+    width: fit-content !important;
+
+    -webkit-overflow-scrolling: touch !important;
+  }
+
+  .swiper-slide {
+    flex-shrink: 0 !important;
+    width: auto !important;
+  }
+</style>
+
+<section id="message-section">
+  <sub>
+    Tutte le polizze assicurative sono intermediate da TIM myBroker srl. TIM MY
+    BROKER S.r.l., P. IVA 15808721003, è iscritta al Registro Unico degli
+    Intermediari assicurativi e riassicurativi,
+    <a
+      href="https://servizi.ivass.it/RuirPubblica"
+      rel="nofollow"
+      target="_blank"
+      >https://servizi.ivass.it/RuirPubblica</a
+    >
+    con il codice B000663181 e soggetta al controllo dell’IVASS. TIM MY BROKER
+    S.r.l è una società del gruppo TIM spa. © 2020 TIM MY BROKER S.r.l - Via di
+    Val Cannuta 182, 00166 Roma+39 0636881, P. IVA 15808721003 PEC
+    timmybroker@timpec.it
+  </sub>
+</section>
+<style>
+  .messageBar {
+    display: none;
+  }
+  #message-section {
+    padding: 32px 16px;
+  }
+  #message-section sub {
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 15px;
+  }
+
+  @media (min-width: 1024px) {
+    #message-section {
+      padding: 40px 8.3333vw;
+    }
+  }
+</style>
+
+<script>
+  const overflowEl = document.getElementById("overflow");
+  overflowEl.style.overflowX = "auto";
+  overflowEl.style.borderRadius = "14px";
+</script>

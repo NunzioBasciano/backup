@@ -1,0 +1,175 @@
+<section id="modulo-assistenza" role="region">
+  <div class="card-assistenza d-flex">
+    <div class="card-content">
+      <h2>Hai bisogno di aiuto?</h2>
+      <p class="mb-4">
+        Il nostro team di esperti è pronto ad assisterti in ogni momento
+      </p>
+      <a
+        class="button-module -white-blue"
+        href="https://supporto.digitalstore.tim.it"
+        target="_blank"
+      >
+        CONTATTACI ORA
+      </a>
+    </div>
+
+    <div class="img-wrapper">
+      <img
+        src="/content/dam/flybu/soluzioni-digitali/assistenza.webp"
+        alt="Giovane donna con cuffie che lavora come operatore telefonico del supporto TIM Business per le soluzioni digitali"
+      />
+    </div>
+  </div>
+</section>
+<style>
+  #modulo-assistenza {
+    padding: 9rem calc(1 / 12 * 100vw);
+    background-color: #fff;
+  }
+
+  #modulo-assistenza .card-assistenza {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  #modulo-assistenza .img-wrapper {
+    width: 584px;
+    height: 262px;
+    border-radius: 4rem;
+    overflow: hidden;
+  }
+
+  #modulo-assistenza .img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right;
+  }
+
+  #modulo-assistenza h2 {
+    font-size: 2.8rem;
+    line-height: 3.1rem;
+    font-style: normal;
+    font-weight: 500;
+    margin-bottom: 8px;
+  }
+
+  #modulo-assistenza p {
+    font-size: 1.6rem;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 2rem;
+  }
+
+  #modulo-assistenza .card-assistenza {
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+  }
+
+  #modulo-assistenza .button-module {
+    isolation: isolate;
+    /*        all: unset; */
+    display: inline-block;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20px; /* 125% */
+    text-transform: uppercase;
+    border-radius: 14px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 24px;
+  }
+  #modulo-assistenza .-white-blue {
+    padding: 12px 32px;
+    background-color: white;
+    color: #122ac2;
+    border: 2px solid #122ac2;
+  }
+  #modulo-assistenza .-white-blue:hover {
+    background-color: #d0d4f3;
+  }
+  #modulo-assistenza .-white-blue:focus-visible {
+    color: #081677;
+    border: 2px solid #081677;
+    outline: 0px;
+    outline-offset: 0px;
+  }
+
+  @media (max-width: 767px) {
+    #modulo-assistenza .button-module {
+      width: 100%;
+    }
+  }
+
+  /*   @media (max-width: 1200px) {
+    #modulo-assistenza .card-assistenza {
+      flex-direction: column;
+      gap: 0;
+    }
+
+    #modulo-assistenza .card-content {
+      padding: 3.2rem 1.6rem 1.6rem;
+    }
+  }
+ */
+  @media (max-width: 768px) {
+    #modulo-assistenza {
+      padding: 3.2rem 1.6rem;
+    }
+
+    #modulo-assistenza .card-content {
+      padding: 0;
+      padding-bottom: 1.6rem;
+    }
+
+    #modulo-assistenza .img-wrapper {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+    }
+
+    #modulo-assistenza .img-wrapper img {
+      object-position: 90%;
+    }
+
+    #modulo-assistenza .card-content {
+      width: 100%;
+    }
+  }
+
+  @media (min-width: 768px) {
+    #modulo-assistenza .card-content {
+      max-width: 483px;
+    }
+    #modulo-assistenza .img-wrapper img {
+      max-width: 584px;
+    }
+    #modulo-assistenza {
+      background-color: #f6f6fd;
+    }
+
+    #modulo-assistenza .card-assistenza {
+      background-color: #f6f6fd;
+      flex-direction: row;
+    }
+    #modulo-assistenza h2 {
+      font-size: 3.2rem;
+      line-height: 3.6rem;
+    }
+    #modulo-assistenza p {
+      font-size: 1.8rem;
+      line-height: 2.1rem;
+    }
+    #modulo-assistenza .button-module {
+      margin-top: 40px;
+    }
+  }
+</style>

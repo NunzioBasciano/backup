@@ -1,0 +1,494 @@
+<!--   js-modal-overlay-trigger-close    id="modale-retargeting"-->
+<div
+  class="tm-modal-overlay__overlay tm-modal-overlay--singletile -opened"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="modale-title"
+  aria-describedby="modale-desc"
+>
+  <div class="tm-modal-overlay__container">
+    <div class="tm-modal-overlay__content">
+      <div class="top-section">
+        <div class="tag-container">
+          <div class="ta-tag ta-tag--editoriale">
+            <span class="tag-style"> RISPARMI 300€ </span>
+          </div>
+        </div>
+        <p class="top-section-text">
+          Solo per te
+          <strong>se acquisti subito</strong>
+        </p>
+      </div>
+      <div class="content-section">
+        <div style="max-width: 313px">
+          <h2 id="modale-title">TIM Full Fibra</h2>
+          <section class="price-module" aria-labelledby="price-description">
+            <div class="price-module-container" aria-describedby="details">
+              <div id="price-description" class="sr-only">
+                Offerta tariffaria: 24,90 euro al mese per 12 mesi, prezzi IVA
+                esclusa.
+              </div>
+              <!-- aria-hidden true nasconde il div agli screen reader -->
+              <div aria-hidden="true" style="color: #fff">
+                <div class="price-line-through" style="margin-bottom: 4px">
+                  34,90€ AL MESE
+                </div>
+                <div class="price-center">
+                  <strong class="price-center-left">24</strong>
+                  <div class="price-center-right">
+                    <strong class="price-center-right-cents">,90€</strong>
+                    <div class="price-center-right-bottom">
+                      /mese per 12 mesi
+                    </div>
+                  </div>
+                </div>
+                <div class="price-bottom">
+                  <div class="price-bottom-second-line">
+                    CON DOMICILIAZIONE E SCONTO ITM. POI 29,90€/MESE
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <section class="margin-top" aria-labelledby="cta-heading">
+          <h2 id="cta-heading" class="sr-only">Call to Action</h2>
+          <a
+            class="button-module -white-blue"
+            omniturecta="click_scopri_offerta"
+            href="https://timbusiness.tim.it/fisso/internet/fibra-promo"
+            target="_blank"
+            aria-label="Scopri l'offerta, si apre in una nuova scheda"
+            aria-labelledby="cta-heading"
+          >
+            approfitta ora
+          </a>
+        </section>
+      </div>
+      <div class="floating-box">
+        <span>MODEM WIFI INCLUSO + SCONTO TIM</span>
+        <span class="second-line">PROMO SOLO ONLINE</span>
+      </div>
+    </div>
+    <a
+      id="close-button"
+      role="button"
+      style="background-color: transparent; position: relative"
+      class="tm-modal-overlay__close-button"
+      js-modal-overlay-trigger-close
+      omniturecta="cart:full-fibra:pop-up:close"
+      aria-label="Close modal"
+    >
+      <svg class="ta-icon-svg ta-icon-svg__close-big" viewBox="0 0 24 24">
+        <use xlink:href="#close-big"></use>
+      </svg>
+    </a>
+  </div>
+</div>
+
+<style>
+  .price-module {
+    isolation: isolate;
+  }
+  .price-module-container {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .note-top {
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    color: #000;
+    text-transform: uppercase;
+  }
+  .price-line-through {
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 12px;
+    text-decoration-line: line-through;
+  }
+  .price-center {
+    display: flex;
+    align-items: center;
+  }
+
+  .price-center-left {
+    font-size: 35px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 35px;
+  }
+
+  .price-center-right {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .price-center-right-cents {
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px;
+    align-self: stretch;
+  }
+  .price-center-right-bottom {
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 10px;
+    text-transform: uppercase;
+    align-self: stretch;
+    margin-bottom: 4px;
+  }
+  .price-bottom {
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 15px;
+    margin-top: 8px;
+  }
+  .price-bottom-first-line {
+    color: #122ac2;
+  }
+  .price-bottom-second-line {
+    text-transform: uppercase;
+  }
+  .sr-only {
+    position: absolute;
+    border: 0;
+    padding: 0;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+  }
+  #modale-retargeting .tm-modal-overlay__container {
+    background-color: transparent;
+
+    width: unset;
+    width: 516px;
+    padding: 0;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  #modale-retargeting .tm-modal-overlay__close-button:hover {
+    cursor: pointer;
+  }
+
+  #modale-retargeting .top-section {
+    padding: 16px 40px;
+    border-radius: 40px 40px 0 0;
+    background: linear-gradient(180deg, #dbf11e 0%, #50e3c2 150.78%);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  #modale-retargeting .top-section-text,
+  #modale-retargeting .top-section-text strong {
+    color: #000;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 20px;
+  }
+
+  #modale-retargeting .top-section-text strong {
+    font-weight: 500;
+  }
+
+  #modale-retargeting .tag-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  #modale-retargeting .ta-tag--editoriale {
+    color: #122ac2;
+    padding: 4px;
+    margin-right: 0;
+    background-color: white;
+    border: 1px solid #122ac2;
+  }
+  #modale-retargeting .tag-container span {
+    color: white;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 18px;
+    color: #122ac2;
+  }
+
+  #modale-retargeting .tag-container strong {
+    font-weight: 500;
+  }
+  #modale-retargeting .content-section {
+    padding: 40px;
+    border-radius: 0 0 40px 40px;
+    background-color: #122ac2;
+  }
+
+  #modale-retargeting h2 {
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 36px;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+
+  #modale-retargeting p {
+    color: #000;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 23px;
+  }
+
+  #modale-retargeting.tm-modal-overlay--singletile
+    .to-herobanner__content.tl-col-12 {
+    border-radius: 40px;
+    border: none;
+    background-color: #d0d4f3;
+    min-height: unset;
+  }
+
+  #modale-retargeting .overlay-form__table-container {
+    position: relative;
+  }
+
+  #modale-retargeting.tm-modal-overlay--singletile .tm-modal-overlay__content {
+    overflow: visible;
+    justify-content: center;
+    width: 448px !important;
+  }
+
+  #modale-retargeting .floating-box {
+    max-width: 140px;
+    border-radius: 14px;
+    background-color: #0164f2;
+    color: #fff;
+    position: absolute;
+
+    text-transform: uppercase;
+    font-size: 13px;
+    line-height: 1.2;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    text-align: center;
+  }
+
+  #modale-retargeting .ta-do-heading {
+    font-size: 1.4rem;
+  }
+
+  #modale-retargeting .ta-do-heading.-offerta span {
+    font-size: 1.4rem;
+    padding: 0 0.5rem;
+  }
+
+  #modale-retargeting .ta-price {
+    margin-bottom: 2rem;
+  }
+
+  #modale-retargeting .ta-price--left-aligned.ta-price--small .ta-price__top {
+    font-size: 16px;
+    font-weight: 300;
+    margin: 0.4rem 0;
+  }
+
+  #modale-retargeting .margin-top {
+    margin-top: 40px;
+  }
+
+  #modale-retargeting .ta-button {
+    display: flex;
+  }
+
+  #modale-retargeting .tm-modal-overlay__close-button {
+    fill: white;
+    top: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 23px;
+    height: 23px;
+    margin: 6px 6px 5px 5px;
+  }
+
+  .tm-modal-overlay__container {
+    height: auto;
+    max-height: calc(100vh - 4.8rem * 2);
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  .button-module {
+    isolation: isolate;
+    /*        all: unset; */
+    display: inline-block;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20px; /* 125% */
+    text-transform: uppercase;
+    border-radius: 14px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    width: 100%;
+  }
+  .-white-blue {
+    padding: 12px 32px;
+    background-color: white;
+    color: #122ac2;
+    border: 2px solid white;
+  }
+  .-white-blue:hover {
+    background-color: #d0d4f3;
+    border: 2px solid #d0d4f3;
+  }
+
+  .-white-blue:focus-visible {
+    color: #081677;
+    border: 2px solid #081677;
+    outline: 0px;
+    outline-offset: 0px;
+  }
+  #modale-retargeting .floating-box span {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 18px;
+  }
+
+  #modale-retargeting .second-line {
+    font-size: 16px !important;
+    font-style: normal !important;
+    font-weight: 700 !important;
+    line-height: 20px !important;
+    color: #dbf11e !important ;
+  }
+
+  @media (min-width: 768px) {
+    #modale-retargeting .tm-modal-overlay__container {
+      min-width: 368px;
+    }
+    #modale-retargeting .tm-modal-overlay__container {
+      transform: translate(calc(-50% + 17px), -50%);
+    }
+    #modale-retargeting .top-section-text,
+    #modale-retargeting .top-section-text strong {
+      font-size: 18px;
+      line-height: 23px;
+    }
+    #modale-retargeting .floating-box {
+      top: 50%; /* verticale (centro rispetto al contenitore) */
+      right: -50% !important;
+      transform: translate(calc(-110%), -50%);
+    }
+  }
+
+  @media (max-width: 767px) {
+    #modale-retargeting .tag-container span {
+      font-size: 10px;
+      line-height: 13px;
+      color: #122ac2;
+    }
+    .price-bottom-second-line {
+      padding-right: 100px;
+    }
+    #modale-retargeting .top-section {
+      padding: 8px 16px;
+      border-radius: 20px 20px 0 0;
+    }
+    #modale-retargeting .content-section {
+      border-radius: 0 0 20px 20px;
+    }
+    #modale-retargeting .content-section {
+      padding: 16px;
+    }
+    #modale-retargeting .price-center-left {
+      font-size: 32px;
+      line-height: 32px;
+    }
+    #modale-retargeting .price-center-right-cents {
+      font-size: 16px;
+      line-height: 16px;
+    }
+    #modale-retargeting .price-center-right-bottom {
+      font-size: 8px;
+    }
+    #modale-retargeting .price-bottom {
+      font-size: 8px;
+      line-height: normal;
+      margin-top: 4px;
+    }
+    #modale-retargeting .margin-top {
+      margin-top: 24px;
+    }
+    #modale-retargeting.tm-modal-overlay--singletile
+      .tm-modal-overlay__content {
+      width: unset !important;
+    }
+    #modale-retargeting .tm-modal-overlay__container {
+      width: 90%;
+      flex-direction: column-reverse;
+    }
+
+    #modale-retargeting .tm-modal-overlay__close-button {
+      align-self: end;
+    }
+    #modale-retargeting h2 {
+      font-size: 18px;
+      font-weight: 900;
+      line-height: 20.25px;
+    }
+    #modale-retargeting .floating-box span {
+      font-size: 10px;
+      line-height: 13px;
+    }
+    #modale-retargeting .second-line {
+      font-size: 10px !important;
+      font-style: normal !important;
+      font-weight: 900 !important;
+      line-height: 13px !important;
+    }
+    #modale-retargeting .floating-box {
+      max-width: 96px;
+      right: -10px;
+    }
+  }
+  @media (min-width: 79.99em) {
+    #modale-retargeting .floating-box {
+      right: -50px;
+    }
+  }
+
+  @media (min-width: 80em) {
+    .tm-modal-overlay__close-button {
+      padding: unset;
+    }
+  }
+</style>

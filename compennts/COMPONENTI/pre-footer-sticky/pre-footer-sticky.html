@@ -1,0 +1,201 @@
+<nav
+  id="banner-footer"
+  class="is-hidden"
+  aria-label="Menu rapido in fondo alla pagina"
+  style="z-index: 10000"
+>
+  <ul>
+    <li style="width: 22%">
+      <!-- 
+      
+      onclick="return window.adf&&adf.ClickTrack(this,AdFormPmCode,'it:footer:bottom:Scarica_l’app_TIM_BUSINESS',{});"
+
+      -->
+      <a
+        href="https://b.tim.it/app-business"
+        rel="alternate"
+        target="_self"
+        omniturecta="home:sticky_mobile:Scarica_l’app_TIM_BUSINESS"
+      >
+        <img
+          src="/content/dam/flybu/elements/tim-icon-footer.svg"
+          alt="icona tim app"
+          width="32"
+          height="32"
+        />
+        <span class="item">App <br />TIM BUSINESS</span>
+      </a>
+    </li>
+    <li style="width: 22%">
+      <a
+        onclick="closeModal()"
+        js-modal-overlay-trigger-open
+        href="#modale-web-call-back"
+        omniturecta="home:sticky_mobile:parla_con_operatore"
+      >
+        <img
+          src="/content/dam/flybu/elements/Tecnologia-linee.svg"
+          alt="icona telefono"
+          width="32"
+          height="32"
+        />
+        <span class="item"
+          >Passa a<br />
+          TIM BUSINESS</span
+        ></a
+      >
+    </li>
+    <li style="width: 22%">
+      <a
+        href="javascript:void(0)"
+        onclick="apriAngie();closeModal()"
+        omniturecta="home:sticky_mobile:Angie"
+      >
+        <img
+          src="/content/dam/flybu/elements/Angie.svg"
+          alt="icona assistena Angie"
+          width="32"
+          height="32"
+        />
+        <span class="item"
+          >Assistenza<br />
+          Angie</span
+        >
+      </a>
+    </li>
+    <li style="width: 22%">
+      <a
+        omniturecta="home:sticky_mobile:verifica_copertura"
+        onclick="return window.adf&amp;adf.ClickTrack(this,AdFormPmCode,'home-new.html:verifica-copertura_primary_button',{});"
+        href="/fisso/verifica-copertura-fibra-adsl"
+        target="_self"
+        el="alternate"
+      >
+        <img
+          src="/content/dam/flybu/elements/ver-copertura-blue.svg"
+          alt="icon casa"
+          width="32"
+          height="32"
+        />
+        <span class="item"
+          >Verifica<br />
+          Copertura</span
+        ></a
+      >
+    </li>
+  </ul>
+</nav>
+<style>
+  @keyframes slideUp {
+    from {
+      transform: translateY(100%);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes slideDown {
+    from {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    to {
+      transform: translateY(100%);
+      opacity: 0;
+    }
+  }
+
+  #banner-footer {
+    font-family: "TIMSans", sans-serif;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    background-color: white;
+    /* padding: 2.222vw 6.111vw 2.222vw 5vw; */
+    padding: 8px 20px;
+
+    width: 100%;
+    box-shadow: 0 -2px 12px 0 rgba(0, 17, 54, 0.6);
+    animation: slideDown 0.35s ease-out;
+  }
+
+  #banner-footer ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  #banner-footer a {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    align-items: center;
+    text-decoration: none;
+  }
+
+  #banner-footer .item {
+    color: var(--Primary-Ultrablu, #122ac2);
+    text-align: center;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 13px;
+  }
+
+  #banner-footer.is-hidden {
+    animation: slideDown 0.35s ease forwards;
+    pointer-events: none;
+  }
+
+  #banner-footer.is-visible {
+    animation: slideUp 0.45s ease forwards;
+    pointer-events: auto;
+  }
+
+  @media (min-width: 768px) {
+    #banner-footer {
+      display: none;
+    }
+  }
+</style>
+
+<script>
+  function closeModal() {
+    const modalOverlay = document.getElementById("modale-retargeting");
+    modalOverlay.style.setProperty("display", "none", "important");
+  }
+  window.addEventListener("load", function () {
+    document.body.style.setProperty("padding-bottom", "0px", "important");
+  });
+  const observer = new MutationObserver(() => {
+    document.body.style.setProperty("padding-bottom", "0px", "important");
+  });
+
+  observer.observe(document.body, {
+    attributes: true,
+    attributeFilter: ["style"],
+  });
+  const banner = document.getElementById("banner-footer");
+  const isVisibleClass = "is-visible";
+  const isHiddenClass = "is-hidden";
+  let hideTimeout;
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 0) {
+      banner.classList.remove(isHiddenClass);
+      banner.classList.add(isVisibleClass);
+
+      clearTimeout(hideTimeout);
+      hideTimeout = setTimeout(() => {
+        banner.classList.remove(isVisibleClass);
+        banner.classList.add(isHiddenClass);
+      }, 5000);
+    } else {
+      banner.classList.remove(isVisibleClass);
+      banner.classList.add(isHiddenClass);
+      clearTimeout(hideTimeout);
+    }
+  });
+</script>

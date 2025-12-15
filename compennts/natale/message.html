@@ -1,0 +1,212 @@
+<div
+  id="christmas-message"
+  role="region"
+  aria-labelledby="promo-announcement-heading"
+  style="position: relative"
+>
+  <div class="container-flex">
+    <h2 id="promo-announcement-heading" class="visually-hidden">
+      Annuncio Promozione natale 2025
+    </h2>
+
+    <div class="tag" aria-hidden="true"><span>promo Natale</span></div>
+
+    <span class="message desktop" id="promo-message-desktop">
+      <strong>FUORI TUTTO SAMSUNG</strong> a partire da 6€/mese
+    </span>
+
+    <a
+      href="https://timbusiness.tim.it/fisso/internet/fibra-provincia"
+      target="_self"
+      aria-describedby="promo-message-desktop promo-message-mobile"
+      omniturecta="home:message:promo_natale_2025:lascia_il_tuo_numero"
+      class="cta-link"
+      href="#modale-web-call-back"
+      rel="noopener noreferrer"
+      js-modal-overlay-trigger-open=""
+    >
+      <span class="cta-text-desktop">LASCIA IL TUO NUMERO</span>
+      <div class="arrow-container" aria-hidden="true">
+        <img src="/content/dam/flybu/elements/right-blue.svg" alt="" />
+      </div>
+    </a>
+  </div>
+</div>
+
+<style>
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+  }
+
+  @media (max-width: 768px) {
+    #christmas-message .container-flex {
+      flex-direction: column;
+      gap: 8px;
+      align-items: center;
+      justify-content: flex-start;
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+    }
+
+    #christmas-message {
+      background-position-y: 37% !important;
+    }
+
+    /*    #christmas-message .message.desktop {
+        display: none !important;x
+      } */
+
+    #christmas-message .message.mobile {
+      display: block !important;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 23px;
+      text-align: center;
+      width: 100%;
+      max-width: 342px;
+      color: #ffffff !important;
+      word-wrap: break-word;
+    }
+
+    #christmas-message .tag {
+      width: 50%;
+      max-width: 100%;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+    }
+
+    #christmas-message a {
+      width: 100%;
+      max-width: 100%;
+      display: inline-flex !important;
+      justify-content: center;
+      align-items: center;
+      min-height: 24px;
+      border-radius: 14px;
+      color: #ffffff !important;
+      box-sizing: border-box;
+    }
+  }
+
+  @media screen and (min-width: 769px) {
+    #christmas-message .message.mobile {
+      display: none !important;
+    }
+
+    #christmas-message .message.desktop {
+      display: inline !important;
+    }
+  }
+  #christmas-message {
+    display: flex;
+    justify-content: center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-family: "TIMSans", sans-serif;
+    background: #ea0026;
+    background-image: url(/content/dam/flybu/background/estrusione-transparent.webp);
+    background-position: 10%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* background-blend-mode: multiply; */
+    background-position-y: 57%;
+    background-position-x: 46%;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+  }
+
+  #christmas-message .container-flex {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  #christmas-message .tag {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 18px;
+    color: #122ac2;
+    background-color: #dbf11e;
+    padding: 3px 4px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    width: fit-content;
+    display: inline;
+  }
+
+  #christmas-message .message {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 23px;
+    color: #fff;
+  }
+  #christmas-message .message strong {
+    font-weight: 700;
+  }
+  #christmas-message a {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20px;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  #christmas-message .cta-text-mobile {
+    display: none;
+  }
+  #christmas-message .arrow-container {
+    background-color: #dbf11e;
+    padding: 5px;
+    border-radius: 50px;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease-in-out;
+  }
+  #christmas-message .arrow-container:hover {
+    transform: scale(1.2);
+  }
+  #christmas-message:hover {
+    cursor: pointer;
+  }
+  @media (min-width: 768px) {
+    #christmas-message {
+      padding-top: 6px;
+      padding-bottom: 6px;
+    }
+    #christmas-message .container-flex {
+      gap: 16px;
+      height: 48px;
+    }
+    #christmas-message .message {
+      font-size: 18px;
+      line-height: 23px;
+    }
+  }
+</style>
+<script>
+  document.getElementById("christmas-message").addEventListener("click", () => {
+    window.location.href =
+      "https://timbusiness.tim.it/fisso/internet/fibra-provincia";
+  });
+</script>

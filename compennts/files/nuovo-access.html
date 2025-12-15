@@ -1,0 +1,494 @@
+<!-- Campo HTML condiviso in tutto il sito solo in publish -->
+<!-- Aggiungo classe ot-sdk-show-settings alla seconda voce del footer che corrisponde a "Preferenze Cookie" -->
+<script>
+  document.addEventListener(
+    "DOMContentLoaded",
+    function () {
+      try {
+        const link_preferenze = document.querySelector(
+          "div.to-footer__bottom__links>a:nth-child(2)"
+        );
+        link_preferenze.className += " ot-sdk-show-settings";
+      } catch (e) {
+        console.warn("'Preferenze Cookie' non presente all'interno del footer");
+      }
+    },
+    false
+  );
+</script>
+
+<!-- Nascondo float preferenze cookie policy -->
+<style>
+  div#ot-sdk-btn-floating {
+    display: none;
+  }
+</style>
+
+<!-- OneTrust Cookies Consent Notice start for tim.it -->
+<script
+  type="text/javascript"
+  src="https://cdn.cookielaw.org/consent/19592410-edaf-48e3-8faa-9053afe70fee/OtAutoBlock.js"
+></script>
+<script
+  src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"
+  data-language="it"
+  type="text/javascript"
+  charset="UTF-8"
+  data-domain-script="19592410-edaf-48e3-8faa-9053afe70fee"
+></script>
+<script type="text/javascript">
+  function OptanonWrapper() {}
+</script>
+<!-- OneTrust Cookies Consent Notice end for tim.it -->
+<!-- Script tracciamento Adobe -->
+<script>
+  //Script tracciamento Adobe
+</script>
+<script
+  src="//assets.adobedtm.com/1eecba5bc341/de159831b208/launch-2bdae640361d.min.js"
+  async
+></script>
+<!-- start sticky -->
+<script>
+  function dynamicPositioning() {
+    console.log("[AccessiWay] dynamicPositioning avviato");
+
+    // 1️⃣ Crea lo script di AccessiWay
+    const s = document.createElement("script");
+    s.src = "https://eu.acsbapp.com/apps/app/dist/js/app.js";
+    s.async = true;
+
+    const e = document.body || document.querySelector("head");
+    const bannerFooter = document.getElementById("banner-footer");
+    const bannerMyFooter = document.getElementById("my-footer");
+
+    const bannerProducts = document.getElementsByClassName(
+      "tm-bannersticky--text-btts"
+    )[0];
+    const bannerTest = document.querySelector(
+      ".tm-bannersticky.tm-bannersticky--multi-button"
+    );
+
+    const computedBottom = bannerTest
+      ? window.getComputedStyle(bannerTest).getPropertyValue("bottom")
+      : null;
+    console.log("[AccessiWay] computedBottom:", computedBottom);
+
+    // Helper per inizializzare il widget solo quando acsbJS è pronto
+    const waitAndInit = (initFn) => {
+      const checkAcsb = setInterval(() => {
+        if (window.acsbJS && typeof window.acsbJS.init === "function") {
+          clearInterval(checkAcsb);
+          console.log("[AccessiWay] acsbJS pronto → inizializzo widget");
+          initFn();
+        }
+      }, 100);
+    };
+
+    // ---------------------------------------------------------------
+    // CASO 1️⃣ — Banner Footer presente
+    // ---------------------------------------------------------------
+    if (bannerMyFooter) {
+      console.log("[AccessiWay] caso: bannerFooter — posizione statica");
+      console.log("posizionamento statico");
+
+      s.onload = function () {
+        waitAndInit(() => {
+          acsbJS.init({
+            statementLink: "",
+            footerHtml:
+              '<a href="https://www.accessiway.com/it/home/" target="_blank">AccessiWay. The Web Accessibility Solution</a>',
+            hideMobile: false,
+            hideTrigger: false,
+            language: "it",
+            position: "left",
+            leadColor: "#122ac2",
+            triggerColor: "#122ac2",
+            triggerRadius: "50%",
+            triggerPositionX: "left",
+            triggerPositionY: "bottom",
+            triggerIcon: "people",
+            triggerSize: "medium",
+            triggerOffsetX: 20,
+            triggerOffsetY: 20,
+            mobile: {
+              triggerSize: "medium",
+              triggerPositionX: "right",
+              triggerPositionY: "bottom",
+              triggerOffsetX: 10,
+              triggerOffsetY: 80,
+              triggerRadius: "50%",
+            },
+          });
+        });
+
+        const initialStyling = setInterval(() => {
+          const accessTag = document.getElementsByTagName("access-widget-ui");
+          if (accessTag.length) {
+            clearInterval(initialStyling);
+            Array.from(accessTag).forEach((tag) => {
+              const accButton = tag.shadowRoot?.querySelector(
+                'button[part="acsb-trigger"]'
+              );
+              if (accButton) {
+                accButton.style.border = "1px solid #fff";
+                accButton.style.setProperty(
+                  "border-color",
+                  "#fff",
+                  "important"
+                );
+              }
+            });
+          }
+        }, 200);
+      };
+
+      document.body.appendChild(s);
+    } else if (bannerFooter) {
+      console.log("[AccessiWay] caso: bannerFooter");
+
+      const initAccessibilityWidget = (isFooterVisible) => {
+        const footerHeight = bannerFooter.offsetHeight + 10;
+        const triggerOffsetYValue = isFooterVisible ? footerHeight : 20;
+
+        acsbJS.init({
+          statementLink: "",
+          footerHtml:
+            '<a href="https://www.accessiway.com/it/home/" target="_blank">AccessiWay. The Web Accessibility Solution</a>',
+          hideMobile: false,
+          hideTrigger: false,
+          language: "it",
+          position: "left",
+          leadColor: "#122ac2",
+          triggerColor: "#122ac2",
+          triggerRadius: "50%",
+          triggerPositionX: "left",
+          triggerPositionY: "bottom",
+          triggerIcon: "people",
+          triggerSize: "medium",
+          triggerOffsetX: 20,
+          triggerOffsetY: triggerOffsetYValue,
+          mobile: {
+            triggerSize: "medium",
+            triggerPositionX: "right",
+            triggerPositionY: "bottom",
+            triggerOffsetX: 10,
+            triggerOffsetY: triggerOffsetYValue,
+            triggerRadius: "50%",
+          },
+        });
+      };
+
+      s.onload = function () {
+        waitAndInit(() =>
+          initAccessibilityWidget(!bannerFooter.classList.contains("is-hidden"))
+        );
+
+        const initialStyling = setInterval(() => {
+          const accessTag = document.getElementsByTagName("access-widget-ui");
+          if (accessTag.length) {
+            clearInterval(initialStyling);
+            Array.from(accessTag).forEach((tag) => {
+              const accButton = tag.shadowRoot?.querySelector(
+                'button[part="acsb-trigger"]'
+              );
+              if (accButton) {
+                accButton.style.border = "1px solid #fff";
+                accButton.style.setProperty(
+                  "border-color",
+                  "#fff",
+                  "important"
+                );
+              }
+            });
+          }
+        }, 200);
+
+        // osserva cambi di stato del footer
+        const observer = new MutationObserver(() => {
+          const isFooterVisible = !bannerFooter.classList.contains("is-hidden");
+          const footerHeight = bannerFooter.offsetHeight + 10;
+          const newOffsetValue = isFooterVisible ? footerHeight : 20;
+
+          const findAndAccessButton = setInterval(() => {
+            const accessTag = document.getElementsByTagName("access-widget-ui");
+            if (accessTag.length) {
+              clearInterval(findAndAccessButton);
+              Array.from(accessTag).forEach((tag) => {
+                const accButton = tag.shadowRoot?.querySelector(
+                  'button[part="acsb-trigger"]'
+                );
+                if (accButton) {
+                  accButton.style.bottom = `${newOffsetValue}px`;
+                  accButton.style.border = "1px solid #fff";
+                  accButton.style.setProperty(
+                    "border-color",
+                    "#fff",
+                    "important"
+                  );
+                }
+              });
+            }
+          }, 100);
+        });
+        observer.observe(bannerFooter, { attributes: true });
+      };
+
+      e.appendChild(s);
+    }
+
+    // ---------------------------------------------------------------
+    // CASO 2️⃣ — Banner Prodotti presente
+    // ---------------------------------------------------------------
+    else if (bannerProducts) {
+      console.log("[AccessiWay] caso: bannerProducts");
+
+      const initAccessibilityWidget = () => {
+        const footerHeight = bannerProducts.offsetHeight + 10;
+
+        acsbJS.init({
+          statementLink: "",
+          footerHtml:
+            '<a href="https://www.accessiway.com/it/home/" target="_blank">AccessiWay. The Web Accessibility Solution</a>',
+          hideMobile: false,
+          hideTrigger: false,
+          language: "it",
+          position: "left",
+          leadColor: "#122ac2",
+          triggerColor: "#122ac2",
+          triggerRadius: "50%",
+          triggerPositionX: "left",
+          triggerPositionY: "bottom",
+          triggerIcon: "people",
+          triggerSize: "medium",
+          triggerOffsetX: 20,
+          triggerOffsetY: footerHeight,
+          mobile: {
+            triggerSize: "medium",
+            triggerPositionX: "right",
+            triggerPositionY: "bottom",
+            triggerOffsetX: 10,
+            triggerOffsetY: footerHeight,
+            triggerRadius: "50%",
+          },
+        });
+      };
+
+      s.onload = function () {
+        waitAndInit(initAccessibilityWidget);
+
+        const initialStyling = setInterval(() => {
+          const accessTag = document.getElementsByTagName("access-widget-ui");
+          if (accessTag.length) {
+            clearInterval(initialStyling);
+            Array.from(accessTag).forEach((tag) => {
+              const accButton = tag.shadowRoot?.querySelector(
+                'button[part="acsb-trigger"]'
+              );
+              if (accButton) {
+                accButton.style.border = "1px solid #fff";
+                accButton.style.setProperty(
+                  "border-color",
+                  "#fff",
+                  "important"
+                );
+              }
+            });
+          }
+        }, 200);
+      };
+
+      window.addEventListener("resize", () => {
+        const newOffset = bannerProducts.offsetHeight + 10;
+        const accessTag = document.getElementsByTagName("access-widget-ui");
+        Array.from(accessTag).forEach((tag) => {
+          const accButton = tag.shadowRoot?.querySelector(
+            'button[part="acsb-trigger"]'
+          );
+          if (accButton) {
+            accButton.style.bottom = `${newOffset}px`;
+          }
+        });
+      });
+
+      e.appendChild(s);
+    }
+
+    // ---------------------------------------------------------------
+    // CASO 3️⃣ — Banner sticky con bottom = 0px
+    // ---------------------------------------------------------------
+    else if (computedBottom === "0px") {
+      console.log("[AccessiWay] caso: bannerTest con bottom=0px");
+
+      const initAccessibilityWidget = () => {
+        const footerHeight = bannerTest.offsetHeight + 10;
+        acsbJS.init({
+          statementLink: "",
+          footerHtml:
+            '<a href="https://www.accessiway.com/it/home/" target="_blank">AccessiWay. The Web Accessibility Solution</a>',
+          hideMobile: false,
+          hideTrigger: false,
+          language: "it",
+          position: "left",
+          leadColor: "#122ac2",
+          triggerColor: "#122ac2",
+          triggerRadius: "50%",
+          triggerPositionX: "left",
+          triggerPositionY: "bottom",
+          triggerIcon: "people",
+          triggerSize: "medium",
+          triggerOffsetX: 20,
+          triggerOffsetY: footerHeight,
+          mobile: {
+            triggerSize: "medium",
+            triggerPositionX: "right",
+            triggerPositionY: "bottom",
+            triggerOffsetX: 10,
+            triggerOffsetY: footerHeight,
+            triggerRadius: "50%",
+          },
+        });
+      };
+
+      s.onload = function () {
+        waitAndInit(initAccessibilityWidget);
+
+        const initialStyling = setInterval(() => {
+          const accessTag = document.getElementsByTagName("access-widget-ui");
+          if (accessTag.length) {
+            clearInterval(initialStyling);
+            Array.from(accessTag).forEach((tag) => {
+              const accButton = tag.shadowRoot?.querySelector(
+                'button[part="acsb-trigger"]'
+              );
+              if (accButton) {
+                accButton.style.border = "1px solid #fff";
+                accButton.style.setProperty(
+                  "border-color",
+                  "#fff",
+                  "important"
+                );
+              }
+            });
+          }
+        }, 200);
+      };
+
+      window.addEventListener("resize", () => {
+        const newOffset = bannerTest.offsetHeight + 10;
+        const accessTag = document.getElementsByTagName("access-widget-ui");
+        Array.from(accessTag).forEach((tag) => {
+          const accButton = tag.shadowRoot?.querySelector(
+            'button[part="acsb-trigger"]'
+          );
+          if (accButton) {
+            accButton.style.bottom = `${newOffset}px`;
+          }
+        });
+      });
+
+      e.appendChild(s);
+    }
+
+    // ---------------------------------------------------------------
+    // CASO 4️⃣ — Nessun banner trovato → fallback generico
+    // ---------------------------------------------------------------
+    else {
+      console.log("[AccessiWay] caso: fallback (nessun banner)");
+
+      s.onload = function () {
+        waitAndInit(() => {
+          acsbJS.init({
+            statementLink: "",
+            footerHtml:
+              '<a href="https://www.accessiway.com/it/home/" target="_blank">AccessiWay. The Web Accessibility Solution</a>',
+            hideMobile: false,
+            hideTrigger: false,
+            language: "it",
+            position: "left",
+            leadColor: "#122ac2",
+            triggerColor: "#122ac2",
+            triggerRadius: "50%",
+            triggerPositionX: "left",
+            triggerPositionY: "bottom",
+            triggerIcon: "people",
+            triggerSize: "medium",
+            triggerOffsetX: 20,
+            triggerOffsetY: 20,
+            mobile: {
+              triggerSize: "medium",
+              triggerPositionX: "right",
+              triggerPositionY: "bottom",
+              triggerOffsetX: 10,
+              triggerOffsetY: 30,
+              triggerRadius: "50%",
+            },
+          });
+        });
+
+        const initialStyling = setInterval(() => {
+          const accessTag = document.getElementsByTagName("access-widget-ui");
+          if (accessTag.length) {
+            clearInterval(initialStyling);
+            Array.from(accessTag).forEach((tag) => {
+              const accButton = tag.shadowRoot?.querySelector(
+                'button[part="acsb-trigger"]'
+              );
+              if (accButton) {
+                accButton.style.border = "1px solid #fff";
+                accButton.style.setProperty(
+                  "border-color",
+                  "#fff",
+                  "important"
+                );
+              }
+            });
+          }
+        }, 200);
+      };
+
+      e.appendChild(s);
+    }
+  }
+
+  // Garantiamo l'esecuzione sicura dopo caricamento completo
+  if (document.readyState === "complete") {
+    dynamicPositioning();
+  } else {
+    window.addEventListener("load", dynamicPositioning);
+  }
+</script>
+
+<!-- <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    // Set the date we're counting down to
+    var countDownDate = new Date("Nov 10, 2025 00:01:00").getTime();
+
+    // Update the count down every 1 second
+    var x = setInterval(function () {
+      // Get today's date and time
+      var now = new Date().getTime();
+
+      // Find the distance between now and the count down date
+      var distance = countDownDate - now;
+      const buyButtons = document.getElementsByClassName("hide-cta-ds");
+      const buttons = Object.values(buyButtons);
+      // If the count down is over, write some text
+      if (distance < 0) {
+        clearInterval(x);
+        buttons.forEach((button) => {
+          button.style.display = "none";
+        });
+      } else {
+        buttons.forEach((button) => {
+          button.style.display = "flex";
+        });
+      }
+    }, 1000);
+  });
+</script> -->
+<style>
+  .hide-cta-ds {
+    display: block;
+  }
+</style>

@@ -1,0 +1,152 @@
+<div
+  id="message-noleggio"
+  role="region"
+  aria-labelledby="promo-announcement-heading"
+>
+  <div class="container-flex">
+    <h2 id="promo-announcement-heading" class="visually-hidden">
+      Annuncio Promozione black friday
+    </h2>
+
+    <div>
+      <span class="tag" aria-hidden="true" style="color: #122ac2"
+        >PROMO BLACK FRIDAY</span
+      >
+      <span class="message mobile" style="margin-left: 8px">
+        SAMSUNG da 6€/mese
+      </span>
+    </div>
+    <span class="message desktop">
+      <strong class="" style="font-weight: 700">FUORI TUTTO SAMSUNG</strong>
+      a partire da 6€/mese
+    </span>
+
+    <a
+      href="#modale-web-call-back"
+      target="_self"
+      js-modal-overlay-trigger-open
+      target="_self"
+      aria-describedby="promo-message"
+      omniturecta="noleggio_operativo:promo_black_friday:lascia_il_tuo_numero"
+    >
+      LASCIA IL TUO NUMERO
+      <div class="arrow-container" aria-hidden="true">
+        <img src="/content/dam/flybu/elements/right-blue.svg" alt="" />
+      </div>
+    </a>
+  </div>
+</div>
+
+<style>
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+  }
+
+  #message-noleggio .desktop {
+    display: none;
+  }
+
+  @media screen and (max-width: 768px) {
+    #message-noleggio .container-flex {
+      flex-direction: column;
+    }
+  }
+  #message-noleggio {
+    background: #000;
+    display: flex;
+    justify-content: center;
+    padding-top: 0px;
+    padding-bottom: 0px;
+  }
+  #message-noleggio .container-flex {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  @media (min-width: 767px) {
+    #message-noleggio .container-flex {
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+    #message-noleggio {
+      padding-top: 5px;
+      padding-bottom: 5px;
+    }
+    #message-noleggio .mobile {
+      display: none;
+    }
+    #message-noleggio .desktop {
+      display: block;
+    }
+  }
+
+  #message-noleggio .tag {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 18px;
+    color: #fff;
+    background-color: #dbf11e;
+    padding: 3px 4px;
+    border-radius: 4px;
+    color: #000;
+  }
+
+  #message-noleggio .message {
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 23px;
+    color: #fff;
+  }
+  #message-noleggio a {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20px;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  #message-noleggio .arrow-container {
+    background-color: #dbf11e;
+    padding: 5px;
+    border-radius: 50px;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease-in-out;
+  }
+  #message-noleggio .arrow-container:hover {
+    transform: scale(1.2);
+  }
+  @media (max-width: 767px) {
+    #message-noleggio .container-flex {
+      flex-direction: column;
+    }
+    #message-noleggio .message {
+      font-size: 16px;
+    }
+  }
+  @media (min-width: 768px) {
+    #message-noleggio .message {
+      font-size: 18px;
+    }
+  }
+</style>

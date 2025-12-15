@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <section id="card-container">
+      <h3>Il tuo smartphone sarà al riparo da:</h3>
+      <div class="card-wrapper">
+        <article class="single-card">
+          <img
+            src="/content/dam/flybu/landing/protezione-kasko-all-risk/danni_accidentali_kasko.jpg"
+            alt="Smartphone con lo schermo rotto e liquido versato accanto, simbolo di danno accidentale."
+            class="card-image"
+          />
+
+          <h4 id="card-1-title">DANNI ACCIDENTALI</h4>
+        </article>
+        <article class="single-card">
+          <img
+            src="/content/dam/flybu/landing/protezione-kasko-all-risk/furto_kasko.jpg"
+            alt="Finestrino d’auto rotto, segno evidente di furto del dispositivo."
+            class="card-image"
+          />
+          <h4 id="card-2-title">FURTO</h4>
+        </article>
+        <article class="single-card">
+          <img
+            src="/content/dam/flybu/landing/protezione-kasko-all-risk/smarrimento_kasko.jpg"
+            alt="Smartphone abbandonato su un tavolo all’aperto, rappresenta la perdita del dispositivo."
+            class="card-image"
+          />
+          <h4 id="card-3-title">SMARRIMENTO</h4>
+        </article>
+      </div>
+    </section>
+    <style>
+      #card-container {
+        background-color: #122ac2;
+        isolation: isolate;
+        padding: 24px 32px;
+      }
+
+      #card-container h3 {
+        font-size: 32px;
+        font-weight: 700;
+        line-height: 36px;
+        font-style: normal;
+        color: white;
+        margin-bottom: 30px;
+        text-align: center;
+      }
+
+      #card-container .card-wrapper {
+        width: 100%;
+      }
+
+      #card-container .single-card {
+        border: 1px solid #d0d4f3;
+        border-radius: 20px;
+        padding: 32px;
+        height: 380px;
+        margin: 24px;
+        position: relative;
+        z-index: 0;
+      }
+
+      #card-container .single-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(
+          0,
+          0,
+          0,
+          0.4
+        ); /* semitrasparente per aumentare il contrasto */
+        z-index: 0;
+        border-radius: 20px;
+      }
+
+      #card-container .single-card h4 {
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 31px;
+        color: white;
+        text-align: center;
+        position: relative;
+        z-index: 2;
+      }
+      #card-container .single-card img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        object-fit: cover;
+        height: 100%;
+        border-radius: 19px;
+        z-index: 0;
+      }
+
+      @media (min-width: 1024px) {
+        #card-container {
+          padding: 2.222vw 9.055vw 3.333vw 9.055vw;
+        }
+        #card-container h3 {
+          margin-bottom: 48px;
+        }
+        #card-container .card-wrapper {
+          width: 100%;
+          display: flex;
+          flex-direction: row;
+          justify-content: center;
+          flex-wrap: wrap;
+        }
+        #card-container .single-card {
+          width: 33%;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          padding: 32px;
+          flex: 1 0 0;
+          max-width: 300px;
+          height: 380px;
+          border-radius: 16px;
+          overflow: hidden;
+        }
+        #card-container .single-card img {
+          border-radius: unset;
+        }
+      }
+    </style>
+  </body>
+</html>

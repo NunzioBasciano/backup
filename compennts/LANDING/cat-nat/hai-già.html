@@ -1,0 +1,125 @@
+<section
+  id="tim-action-block"
+  style="
+    background: url(/content/dam/flybu/background/bg_dark_sx.webp) #ffffff 0px
+      0px / 100% 194.833% no-repeat;
+    color: white;
+  "
+>
+  <div class="tim-action-block-top">
+    <h2>Hai già una polizza attiva?</h2>
+    <p>Accedi alla tua area riservata e gestisci la tua polizza.</p>
+  </div>
+  <section aria-labelledby="cta-heading" style="margin-top: 10px">
+    <h2 id="cta-heading" class="sr-only">Call to Action</h2>
+    <!-- 
+            _blank	Opens the linked document in a new window or tab... aggiungere rel="noopener" per sicurezza
+            _self	    Opens the linked document in the same frame as it was clicked (this is default)
+            _parent	Opens the linked document in the parent frame
+            _top	    Opens the linked document in the full body of the window
+            framename	Opens the linked document in the named iframe 
+         -->
+    <a
+      class="button-module -white-blue"
+      omniturecta="tim_catastrofi_naturali:accedi_area_riservata"
+      href=""
+      target="_blank"
+      aria-label="Accedi all'area riservata – si apre in scheda nuova"
+      aria-labelledby="cta-heading"
+    >
+      accedi all'area riservata
+    </a>
+  </section>
+</section>
+<style>
+  #tim-action-block {
+    padding: 32px 16px;
+  }
+  #tim-action-block h2 {
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 36px;
+    margin-bottom: 32px;
+  }
+  #tim-action-block p {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 18px;
+    margin-bottom: 32px;
+  }
+
+  #tim-action-block .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  #tim-action-block .button-module {
+    isolation: isolate;
+    /*        all: unset; */
+    display: inline-block;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20px; /* 125% */
+    text-transform: uppercase;
+    border-radius: 14px;
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+  }
+
+  #tim-action-block .-white-blue {
+    padding: 12px 32px;
+    background-color: white;
+    color: #122ac2;
+    border: 2px solid white;
+  }
+
+  #tim-action-block .-white-blue:hover {
+    /*       color: #081677;
+        border: 2px solid #081677; */
+    background-color: #d0d4f3;
+    border: 2px solid #d0d4f3;
+  }
+  #tim-action-block .-white-blue:focus-visible {
+    color: #081677;
+    border: 2px solid #081677;
+    outline: 0px;
+    outline-offset: 0px;
+  }
+
+  @media (min-width: 768px) {
+    #tim-action-block {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 2.77777vw 8.3333vw;
+    }
+
+    #tim-action-block .button-module {
+      min-width: 221px;
+    }
+    #tim-action-block h2 {
+      font-size: 48px;
+      font-weight: 500;
+      line-height: 45px;
+      margin-bottom: 8px;
+    }
+    #tim-action-block p {
+      font-size: 18px;
+      line-height: 23px;
+      margin-bottom: 0;
+    }
+  }
+</style>

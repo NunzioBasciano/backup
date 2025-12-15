@@ -1,0 +1,25 @@
+.tm-receipt {
+  width: 61%;
+  min-width: unset;
+}
+.riepilogo-summary-box {
+  width: 30%;
+  gap: 0px;
+}
+.receipt-content {
+  gap: 93px;
+  padding: 0;
+}
+.riepilogo-summary-price-cents {
+  width: max-content;
+}
+/* 1173 */
+.riepilogo-summary-price-vat {
+  font-size: 6.429px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 8px;
+}
+.riepilogo-btn-secondary {
+  display: none;
+}
