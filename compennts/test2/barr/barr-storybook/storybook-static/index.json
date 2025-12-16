@@ -1,0 +1,77 @@
+{
+  "v": 5,
+  "entries": {
+    "configure-your-project--docs": {
+      "id": "configure-your-project--docs",
+      "title": "Configure your project",
+      "name": "Docs",
+      "importPath": "./stories/Configure.mdx",
+      "storiesImports": [],
+      "type": "docs",
+      "tags": ["dev", "test", "unattached-mdx"]
+    },
+    "atoms-button--docs": {
+      "id": "atoms-button--docs",
+      "title": "Atoms/Button",
+      "name": "Docs",
+      "importPath": "./stories/Button.stories.ts",
+      "type": "docs",
+      "tags": ["dev", "test", "autodocs"],
+      "storiesImports": []
+    },
+    "atoms-button--contained": {
+      "type": "story",
+      "id": "atoms-button--contained",
+      "name": "Contained",
+      "title": "Atoms/Button",
+      "importPath": "./stories/Button.stories.ts",
+      "componentPath": "./stories/Button.tsx",
+      "tags": ["dev", "test", "autodocs"]
+    },
+    "atoms-button--outlined": {
+      "type": "story",
+      "id": "atoms-button--outlined",
+      "name": "Outlined",
+      "title": "Atoms/Button",
+      "importPath": "./stories/Button.stories.ts",
+      "componentPath": "./stories/Button.tsx",
+      "tags": ["dev", "test", "autodocs"]
+    },
+    "atoms-button--text": {
+      "type": "story",
+      "id": "atoms-button--text",
+      "name": "Text",
+      "title": "Atoms/Button",
+      "importPath": "./stories/Button.stories.ts",
+      "componentPath": "./stories/Button.tsx",
+      "tags": ["dev", "test", "autodocs"]
+    },
+    "atoms-button--link": {
+      "type": "story",
+      "id": "atoms-button--link",
+      "name": "Link",
+      "title": "Atoms/Button",
+      "importPath": "./stories/Button.stories.ts",
+      "componentPath": "./stories/Button.tsx",
+      "tags": ["dev", "test", "autodocs"]
+    },
+    "atoms-button--large": {
+      "type": "story",
+      "id": "atoms-button--large",
+      "name": "Large",
+      "title": "Atoms/Button",
+      "importPath": "./stories/Button.stories.ts",
+      "componentPath": "./stories/Button.tsx",
+      "tags": ["dev", "test", "autodocs"]
+    },
+    "atoms-button--small": {
+      "type": "story",
+      "id": "atoms-button--small",
+      "name": "Small",
+      "title": "Atoms/Button",
+      "importPath": "./stories/Button.stories.ts",
+      "componentPath": "./stories/Button.tsx",
+      "tags": ["dev", "test", "autodocs"]
+    }
+  }
+}

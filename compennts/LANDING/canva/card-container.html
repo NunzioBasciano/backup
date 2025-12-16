@@ -1,0 +1,43 @@
+<section
+  id="card-container"
+  style="
+    height: 610px;
+    background-image: url(/image\ 13.png);
+    background-repeat: no-repeat;
+    background-position-y: bottom;
+    background-position-x: right;
+  "
+></section>
+<style>
+  #card-container {
+    /*     padding: 5.55554vw 8.3333vw; */
+  }
+</style>
+
+<script>
+  function isInt(value) {
+    var x;
+    return isNaN(value) ? !1 : ((x = parseFloat(value)), (0 | x) === x);
+  }
+
+  const countDecimals = function (value) {
+    if (Math.floor(value) !== value)
+      return value.toString().split(".")[1].length || 0;
+    return 0;
+  };
+
+  const calculateVw = (numberPx) => {
+    const result = (numberPx * 6.94442) / 100;
+    if (isInt(result)) {
+      return result;
+    } else {
+      if (countDecimals(result) < 5) {
+        return result;
+      } else {
+        return result.toFixed(5);
+      }
+    }
+  };
+
+  console.log(calculateVw(80));
+</script>

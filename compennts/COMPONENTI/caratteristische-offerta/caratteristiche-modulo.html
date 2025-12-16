@@ -1,0 +1,282 @@
+<div
+  id="caratteristiche-offerta-module"
+  class="offerte-riservate-container"
+  role="region"
+  aria-label="Caratteristiche offerta"
+>
+  <div>
+    <div class="to-hero-tabs to-hero-tabs--theme-light">
+      <div class="to-hero-tabs__top-wrapper">
+        <div class="to-hero-tabs__top">
+          <div class="to-hero-tabs__text">
+            <div class="to-hero-tabs__text">
+              <h2>Caratteristiche dell'offerta</h2>
+            </div>
+
+            <div class="to-hero-tabs__tabs">
+              <div
+                class="tm-tab-navigation swiper-container tm-tab-navigation--theme-dark-giallo"
+                js-tab-navigation
+                role="tablist"
+              >
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <div
+                      class="tm-tab-navigation__item tm-tab-navigation__item--active"
+                      js-tab-item
+                    >
+                      <a
+                        id="tab-condizioni"
+                        href="#condizioni-economiche"
+                        class="tm-tab-navigation__link"
+                        js-tab-trigger
+                        aria-selected="true"
+                        aria-controls="condizioni-economiche"
+                        role="tab"
+                        >Condizioni economiche
+                      </a>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="tm-tab-navigation__item" js-tab-item>
+                      <a
+                        id="tab-modalita"
+                        href="#modalita-attivazione"
+                        class="tm-tab-navigation__link"
+                        js-tab-trigger
+                        aria-selected="false"
+                        aria-controls="modalita-attivazione"
+                        role="tab"
+                        >Modalità di attivazione
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="to-hero-tabs__content-wrapper">
+          <div class="to-hero-tabs__content" js-tabs>
+            <div
+              id="condizioni-economiche"
+              role="tabpanel"
+              aria-labelledby="tab-condizioni"
+              class="to-hero-tabs__tab-content to-tabs__tab--active"
+              js-tab-target
+            >
+              <div class="to-articoli-letti__wrap">
+                <p>
+                  I pagamenti avvengono su base mensile e l'offerta è valida per
+                  un minimo di 12 mesi dalla data di attivazione, intesa come il
+                  momento in cui ricevi la "Welcome Letter" da Telsy con le
+                  indicazioni utili all'avvio del servizio. Al termine
+                  dell'offerta, il rinnovo è automatico. Riceverai una notifica
+                  con 60 giorni di preavviso per informarti della prossima
+                  scadenza e del relativo rinnovo automatico.
+                </p>
+              </div>
+            </div>
+
+            <div
+              id="modalita-attivazione"
+              role="tabpanel"
+              aria-labelledby="tab-modalita"
+              class="to-hero-tabs__tab-content to-tabs__tab"
+              js-tab-target
+              hidden
+            >
+              <div class="to-articoli-letti__wrap">
+                <ul role="list" class="bullets-module">
+                  <li>
+                    <img
+                      src="/content/dam/flybu/elements/check-mark-blue.svg"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                    <span
+                      ><strong>Attivazione: </strong>creazione del workspace
+                      dedicato al cliente da parte di Telsy sulla base del
+                      numero di licenze acquistate.
+                    </span>
+                  </li>
+                  <li>
+                    <img
+                      src="/content/dam/flybu/elements/check-mark-blue.svg"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                    <span
+                      ><strong>Configurazione: </strong>il cliente riceverà una
+                      welcome mail, con le istruzioni operative necessarie per:
+                    </span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<style>
+  #caratteristiche-offerta-module {
+    background-image: url("/content/dam/flybu/modulo-m/blue-bg-new.png");
+    background-size: cover;
+    padding: 24px 0;
+  }
+
+  #caratteristiche-offerta-module .to-hero-tabs__top {
+    padding: 0;
+  }
+
+  #caratteristiche-offerta-module h2 {
+    padding: 0 16px;
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 31px;
+    color: #fff;
+  }
+
+  #caratteristiche-offerta-module .to-hero-tabs__tabs {
+    margin: 16px 0 0 0;
+  }
+
+  #caratteristiche-offerta-module .tm-tab-navigation {
+    padding: 20px 0 0 20px;
+  }
+
+  #caratteristiche-offerta-module .tm-tab-navigation__item {
+    padding-bottom: 14px;
+  }
+  #caratteristiche-offerta-module .tm-tab-navigation__link {
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 23px;
+  }
+
+  #caratteristiche-offerta-module .to-hero-tabs__top-wrapper,
+  #caratteristiche-offerta-module .to-hero-tabs__content,
+  #caratteristiche-offerta-module .to-hero-tabs__top {
+    background-color: transparent;
+  }
+
+  #caratteristiche-offerta-module .to-hero-tabs__content-wrapper {
+    border: 1px solid #d0d4f3;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #fff;
+    color: black;
+    margin: 0 16px;
+  }
+
+  #caratteristiche-offerta-module .to-articoli-letti__wrap {
+    display: block;
+    padding: 24px;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 20px;
+  }
+
+  #caratteristiche-offerta-module .swiper-slide {
+    margin-left: 16px;
+  }
+  #caratteristiche-offerta-module .swiper-slide:last-child {
+    margin-left: 0;
+  }
+
+  #caratteristiche-offerta-module .bullets-module {
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  #caratteristiche-offerta-module .bullets-module img {
+    width: 15.2px;
+    height: 11.2px;
+  }
+  #caratteristiche-offerta-module .bullets-module li {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-left: 8px;
+    list-style-type: none;
+  }
+  #caratteristiche-offerta-module .bullets-module span {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 20px;
+    color: #000;
+  }
+
+  #caratteristiche-offerta-module .bullets-module strong {
+    font-weight: 500;
+  }
+
+  #caratteristiche-offerta-module .tm-tab-navigation {
+    flex-direction: row;
+    padding-left: 4rem;
+  }
+
+  .tm-tab-navigation__item--active:after {
+    background-color: #dbf11e;
+  }
+
+  .tm-feature-list {
+    margin-bottom: 2rem;
+  }
+
+  @media (min-width: 768px) {
+    #caratteristiche-offerta-module {
+      padding: 3.889vw 8.333vw;
+    }
+    #caratteristiche-offerta-module h2 {
+      padding: 0;
+    }
+    #caratteristiche-offerta-module .to-hero-tabs__content-wrapper {
+      margin: 0;
+    }
+    .to-hero-tabs__content {
+      padding: 0;
+    }
+    #caratteristiche-offerta-module .swiper-slide {
+      margin-left: 0;
+    }
+
+    #caratteristiche-offerta-module .tm-tab-navigation {
+      padding: 20px 0 0 40px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    #caratteristiche-offerta-module .tm-tab-navigation {
+      padding-left: 20px !important;
+    }
+
+    .to-hero-tabs__content {
+      padding: 0;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    #caratteristiche-offerta-module h2 {
+      font-size: 40px;
+      line-height: 45px;
+    }
+    #caratteristiche-offerta-module .to-hero-tabs__tabs {
+      margin: 32px 0 0 0;
+    }
+    #caratteristiche-offerta-module .to-hero-tabs__content-wrapper {
+      border-radius: 40px;
+    }
+    #caratteristiche-offerta-module .to-articoli-letti__wrap {
+      padding: 48px;
+    }
+  }
+</style>

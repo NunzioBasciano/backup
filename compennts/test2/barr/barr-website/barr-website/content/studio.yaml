@@ -1,0 +1,122 @@
+seo:
+  title: "Studio — BARR — Agile digital partner"
+  description: "Siamo un agile digital partner che supporta le aziende nel loro percorso verso l'innovazione, attraverso prodotti digitali di impatto."
+hero:
+  title: "Agile digital partner"
+  description: "Siamo un partner strategico per aziende e startup tecnologiche che vogliono avere un vantaggio competitivo rispetto alla concorrenza. Le supportiamo nella crescita attraverso la progettazione e lo sviluppo di software web e mobile."
+image: "/barr-digital-studio.jpg"
+team:
+  title: "Siamo un team con competenze trasversali"
+  grid:
+    - 
+      titleSection: "1. Ascoltiamo. Sempre."
+      description: "Siamo attenti alle tue esigenze e ai tuoi obiettivi per comprendere appieno la tua vision."
+    - 
+      titleSection: "2. Analizziamo. In profondità."
+      description: "Attraverso la UX research, individuiamo trend e opportunità per favorire un’esperienza utente ottimale e massimizzare l'impatto del tuo progetto."
+    - 
+      titleSection: "3. Creiamo con dedizione."
+      description: "Progettiamo soluzioni digitali personalizzate a accessibili, curate nei dettagli e perfettamente in linea con la tua identità e con le tue aspettative."
+    - 
+      titleSection: "4. Siamo Agili."
+      description: "Nel processo di sviluppo, adottiamo l’approccio Agile per rispondere velocemente ai cambiamenti e ottimizzare i processi in tempo reale, garantendo flessibilità e adattabilità."
+    - 
+      titleSection: "5. Restiamo al tuo fianco."
+      description: "Collaboriamo con te in ogni fase del progetto, dalla ideazione alla realizzazione, offrendo un supporto continuativo nel tempo."
+  team:
+    title: "Il nostro team"
+    grid:
+      - { name: 'Francesco Fonte', profile: '/profile/profile-franz.jpg', role: 'Founder, CEO' }
+      - { name: 'Antonio Merenda', profile: '/profile/profile-antonio.jpg', role: 'Founder, Impact Manager' }
+      - { name: 'Concita Sanzaro', profile: '/profile/profile-concita.jpg', role: 'Office Manager' }
+      - { name: 'Vincenzo La Rosa', profile: '/profile/profile-vincenzo.jpg', role: 'Front-end developer' }
+      - { name: 'Luca Gennaro', profile: '/profile/profile-luca.jpg', role: 'Front-end developer' }
+      - { name: 'Giada Petriglieri', profile: '/profile/profile-giada.jpg', role: 'Communication Specialist' }
+services:
+  title: "Servizi"
+  description: "Adottiamo un approccio al design centrato sull’utente, facendo attenzione alla qualità dei nostri prodotti e creando soluzioni altamente personalizzate."
+  grid:
+    -
+      title: "Strategia"
+      description: "Attraverso la strategia avviamo un processo di ricerca volto ad individuare il bisogno dell’utente."
+      lists:
+        - 
+          titleList: "Discover"
+          list:
+            - UX Research
+            - Data Analysis
+            - Targetizzazione utente
+            - Analisi competitor
+            - MVP
+            - KPI
+    -
+      title: "Design"
+      description: "Semplifichiamo la User Experience progettando sulla base dei dati ottenuti nella fase di strategia."
+      lists:
+        -
+          titleList: "Prodotto"
+          list:
+            - Information architecture
+            - Wireframe
+            - User Flow
+            - UX Design
+            - Interaction Design
+            - UI Design
+            - Design System
+            - User Testing
+    -
+      title: "Sviluppo"
+      description: "Creiamo prodotti di qualità ed accessibili in modo iterativo seguendo il framework Agile."
+      lists: 
+        - 
+          titleList: "Front-end"
+          list:
+            - React
+            - NextJS
+            - Vue
+            - Nuxt
+            - Flutter
+            - Ionic
+        -
+          titleList: "Back-end"
+          list:
+            - CMS Headless
+            - PHP
+            - MySQL
+            - Node
+            - NestJS
+deriverables:
+  title: "Deliverables"
+  grid:
+    - titleSection: "Web application"
+      description: "Soluzioni digitali personalizzate per la tua attività."
+    - titleSection: "Mobile App"
+      description: "App per i tuoi dispositivi mobili, iOS e Android."
+    - titleSection: "Website"
+      description: "Un sito per la tua attività o per i nuovi bisogni legati al tuo business."
+values:
+  title: "Missione e Valori"
+  grid:
+    - 
+      titleSection: "Trasparenza, Responsabilità, Qualità e Benessere. Sempre."
+      description: "Ci impegniamo per un cambiamento trasformativo e duraturo.
+                    <br /><br />
+                    Siamo una Società Benefit e mettiamo in pratica le nostre capacità e competenze per creare prodotti e servizi digitali orientati al futuro in modo responsabile, sostenibile e trasparente nei confronti di persone, territorio e ambiente.
+                    <br /><br />
+                    Per questo motivo siamo convinti che, integrare la responsabilità sociale d’impresa nel proprio modello di business e operare in modo trasparente, sostenibile e inclusivo, sia la chiave per arrivare a progettare un prodotto digitale di qualità e di successo, garantendo un benessere per tutti, incluso l’ecosistema in cui tutto ciò avviene.
+                    <br /><br />
+                    In un mondo sempre più connesso, crediamo che la responsabilità si estenda anche al digitale. Il nostro obiettivo è ridurre l’impatto ambientale dei prodotti che creiamo, ottimizzandone le performance."
+    -
+      titleSection: "Raccontiamo il nostro impegno e il nostro approccio aziendale. Per un futuro più equo e sostenibile."
+      description: "Per scoprire come sta andando il nostro impegno e il nostro progresso, vi invitiamo a leggere la nostra Relazione di Impatto.<br /><br />
+                    <a href='/impact/2023/BARR — Relazione Impatto 2023.pdf' target='_blank' class='box-image'><img src='/impact/2023/cover.jpg' /></a>"
+  photos:
+    - 
+      images: ['/team/1.jpg']
+      sizes: ['680px']
+    - 
+      images: ['/team/2.jpg']
+      sizes: ['680px']
+    - 
+      images: ['/team/3.jpg']
+      sizes: ['680px']

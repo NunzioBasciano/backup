@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <section
+      role="region"
+      id="my-broker-service"
+      class="article-module"
+      aria-labelledby="my-broker-title"
+    >
+      <h2 id="my-broker-title">Servizi Assicurativi TIM myBroker</h2>
+      <p>
+        <strong>TIM myBroker</strong> fornisce alle aziende soluzioni ottimali e
+        <strong>assicurazioni</strong> per la prevenzione, la gestione e il
+        trasferimento del rischio. Proteggi il tuo business.
+      </p>
+    </section>
+    <style>
+      #my-broker-service {
+        isolation: isolate;
+        padding: 16px;
+        background-color: #122ac2;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      #my-broker-service h2 {
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 31px;
+      }
+      #my-broker-service p {
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 300;
+        line-height: 20px;
+      }
+      #my-broker-service strong {
+        font-weight: 500;
+      }
+
+      @media (min-width: 1024px) {
+        #my-broker-service {
+          padding: 4.166vw 8.333vw 2.777vw 8.333vw;
+        }
+        #my-broker-service h2 {
+          font-size: 40px;
+          line-height: 45px;
+        }
+        #my-broker-service p {
+          font-size: 18px;
+          line-height: 23px;
+        }
+      }
+    </style>
+  </body>
+</html>

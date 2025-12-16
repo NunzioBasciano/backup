@@ -1,0 +1,2718 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="icon" type="image/x-icon" href="/file.svg" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Passions+Conflict&display=swap");
+      @import url("https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap");
+      @import url("https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap");
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #fff3dd;
+        background-color: #fff9eb;
+
+        --color2: #ab7657;
+        --color3: #717e54;
+        --color4: #efa68b;
+        --color5: #bccaa6;
+        --color6: #f5cb9e;
+        --color7: #fcf7ed;
+        /*
+        --color2: #9dcec2;
+        --color3: #fe8b76;
+        --color4: #adbf54;
+        --color5: #2f5c58;
+        --color6: #fff9eb; */
+      }
+
+      header {
+        background-color: rgb(109, 76, 65);
+        /* background-color: #2f5c58; */
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 8px 16px;
+        /* box-shadow: rgba(0, 0, 0, 0.35) 0px -20px 36px -28px inset; */
+        /* box-shadow: 0 5px 16px rgb(109, 76, 65, 0.56); */
+        position: sticky;
+        top: 0px;
+        left: 0px;
+        z-index: 1000000; /* ✅ porta l’header sopra l’immagine e overlay */
+      }
+      .container-log-title {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .container-logo {
+        background-color: #fff3dd;
+
+        border-radius: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      /*    header {
+                      background-color: #fff3dd;
+                      display: flex;
+                      justify-content: space-between;
+                      align-items: center;
+                      padding: 10px 8.3333vw;
+                      box-shadow: 0 5px 16px rgba(113, 126, 84, 0.1);
+                    } */
+      h1,
+      .hero-title {
+        color: #fff3dd;
+        font-size: 32px;
+        font-family: Josefin Sans;
+        text-shadow: 0.5px 0.5px 1px #ab7657;
+        font-weight: 500;
+        letter-spacing: 1.2px;
+        z-index: 10000;
+      }
+      .container-title {
+        display: none;
+      }
+      h2 {
+        color: #fff3dd;
+        font-size: 14px;
+        font-family: Josefin Sans;
+        text-shadow: 0.5px 0.5px 1px #ab7657;
+        font-weight: 300;
+        letter-spacing: 1px;
+      }
+
+      button {
+        padding: 14px 32px;
+        border: none;
+        background-color: #fff3dd;
+        color: #5c3f2f;
+        cursor: pointer;
+        border-radius: 10px;
+        /*         box-shadow: rgba(0, 0, 0, 0.25) 0px 0.0625em 0.0625em,
+          rgba(0, 0, 0, 0.25) 0px 0.125em 0.5em,
+          rgba(255, 255, 255, 0.1) 0px 0px 0px 1px inset; */
+        width: 100%;
+        font-size: 16px;
+        font-weight: 600;
+        text-transform: uppercase;
+        min-width: 231px;
+      }
+      .desktop {
+        display: none;
+      }
+      .hero-section {
+        background-image: url(/1.jpeg);
+        position: relative;
+        height: calc(100dvh - 96px);
+        background-size: cover;
+        background-position: center;
+        z-index: 0;
+        display: flex;
+      }
+      .right {
+        flex-direction: row-reverse;
+      }
+
+      .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgb(86, 86, 86);
+        opacity: 0.4;
+        z-index: 0;
+      }
+
+      .hero-content {
+        margin: 0px 16px;
+
+        position: relative;
+        z-index: 2;
+        display: flex;
+        gap: 2rem;
+        flex-direction: column;
+        justify-content: center;
+        align-items: baseline;
+        text-align: center;
+        width: 55%;
+      }
+      .hero-content h2 {
+        text-shadow: 3px 4px 2px #5c3f2f;
+        color: #fcf7ed;
+        font-size: 96px;
+        text-align: left;
+        font-weight: 500;
+      }
+      .hero-content p {
+        text-align: left;
+        font-size: 26px;
+      }
+      .topnav {
+        overflow: hidden;
+        background-color: #333;
+        position: relative;
+      }
+
+      /* Hide the links inside the navigation menu (except for logo/home) */
+      .topnav #myLinks {
+        display: none;
+      }
+
+      /* Style navigation menu links */
+      .topnav a {
+        color: white;
+        padding: 14px 16px;
+        text-decoration: none;
+        font-size: 17px;
+        display: block;
+      }
+
+      /* Style the hamburger menu */
+      .topnav a.icon {
+        background: black;
+        display: block;
+        position: absolute;
+        right: 0;
+        top: 0;
+      }
+
+      /* Add a grey background color on mouse-over */
+      .topnav a:hover {
+        background-color: #ddd;
+        color: black;
+      }
+
+      /* Style the active link (or home/logo) */
+      .active {
+        background-color: #04aa6d;
+        color: white;
+      }
+
+      .feature {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        text-align: center;
+        margin: 16px auto;
+        border-radius: 4px;
+        box-shadow: rgba(0, 0, 0, 0.09) 0px 3px 12px;
+        width: 90%;
+        background-color: #fff3dd;
+      }
+
+      .feature h2 {
+        text-align: center;
+        color: #717e54;
+        font-size: 24px;
+        padding-inline: 40px;
+      }
+      .feature p {
+        text-align: center;
+        color: #5c3f2f;
+        font-size: 16px;
+        padding: 0 40px 40px 40px;
+      }
+
+      .section-form {
+        padding: 24px 16px;
+        background-color: #fff3dd;
+      }
+      .text-form,
+      form {
+        background-color: #fff3dd;
+        border-radius: 8px;
+      }
+      .text-form h3 {
+        color: #717e54;
+        font-size: 24px;
+
+        font-family: Josefin Sans;
+        text-shadow: 0.5px 0.5px 1px #ab7657;
+      }
+
+      /*     .mobile {
+        display: none;
+      } */
+      @media (min-width: 1024px) {
+        .servizi {
+          padding: 60px 40px 60px 120px;
+          padding: 60px 120px 60px 120px;
+        }
+        h1,
+        h2,
+        .hero-title {
+          display: block;
+        }
+        h1 {
+          font-size: 80px;
+        }
+        .hero-title {
+          font-size: 76px;
+        }
+
+        .container-title {
+          display: flex;
+          flex-direction: column;
+          align-items: anchor-center;
+        }
+
+        header {
+          padding: 20px 120px;
+        }
+        ul {
+          display: flex;
+          list-style: none;
+          gap: 2.4rem;
+          color: #fff3dd;
+        }
+        #menuToggle {
+          display: none !important;
+        }
+        .desktop {
+          display: block;
+        }
+        .hero-section {
+          background-image: url(/1.jpeg);
+
+          height: calc(100dvh - 114px) !important;
+        }
+        .hero-content {
+          margin: 0px 8.3333vw;
+        }
+        button {
+          width: fit-content;
+        }
+        .mobile {
+          display: none;
+        }
+
+        .feautures-section {
+          display: flex;
+          justify-content: space-between;
+          padding: 60px 8.3333vw;
+          gap: 2rem;
+          background-color: #717e54;
+        }
+        .section-form {
+          display: flex;
+          padding: 60px 8.3333vw;
+        }
+        .text-form {
+          width: 50%;
+          display: flex;
+          flex-direction: column;
+          font-size: 16px;
+          background-color: #fff3dd;
+        }
+        .text-form h3 {
+          padding: 40px;
+          color: #5c3f2f;
+          font-size: 32px;
+          padding-bottom: 0;
+        }
+        .text-form p {
+          padding-bottom: 0;
+          color: #5c3f2f;
+          font-size: 16px;
+          line-height: 23px;
+          border-radius: 8px 0 0 8px;
+        }
+        .feature {
+          padding: 0;
+        }
+        form {
+          background-color: #fff3dd;
+          border-radius: 0 8px 8px 0;
+
+          display: flex;
+          flex-direction: column;
+          gap: 24px;
+        }
+        form input {
+          padding: 12px 16px;
+          border: 1px solid #ccc;
+          border-radius: 4px;
+          font-size: 16px;
+        }
+        form div {
+          display: flex;
+          flex-direction: column;
+          gap: 6px;
+        }
+      }
+
+      * {
+        scroll-behavior: smooth;
+      }
+
+      /* Menu code starts here */
+
+      #menuToggle {
+        display: block;
+        /* You can also use relative/absolute here if you want to stay on the top */
+        position: fixed;
+        top: 36px;
+
+        right: 16px;
+
+        z-index: 1;
+
+        -webkit-user-select: none;
+        user-select: none;
+      }
+
+      #menuToggle a {
+        text-decoration: none;
+        /* qui */
+        color: #717e54;
+
+        transition: color 0.3s ease;
+      }
+
+      #menuToggle a:hover {
+        color: tomato;
+      }
+
+      #menuToggle input {
+        display: block;
+        width: 40px;
+        height: 32px;
+        position: absolute;
+        top: -7px;
+        left: -5px;
+
+        cursor: pointer;
+
+        opacity: 0; /* hide this */
+        z-index: 2; /* and place it over the hamburger */
+
+        -webkit-touch-callout: none;
+      }
+
+      /*
+      * Just a quick hamburger
+      */
+      #menuToggle span {
+        display: block;
+        width: 33px;
+        height: 4px;
+        margin-bottom: 5px;
+        position: relative;
+
+        background: #cdcdcd;
+        border-radius: 3px;
+
+        z-index: 1;
+
+        transform-origin: 4px 0px;
+
+        transition: transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1),
+          background 0.5s cubic-bezier(0.77, 0.2, 0.05, 1), opacity 0.55s ease;
+      }
+
+      #menuToggle span:first-child {
+        transform-origin: 0% 0%;
+      }
+
+      #menuToggle span:nth-last-child(2) {
+        transform-origin: 0% 100%;
+      }
+
+      /*
+      * Transform all the slices of hamburger
+      * into a crossmark.
+      */
+      #menuToggle input:checked ~ span {
+        opacity: 1;
+        transform: rotate(45deg) translate(-2px, -1px);
+        background: #232323;
+      }
+
+      /*
+      * But let's hide the middle one.
+      */
+      #menuToggle input:checked ~ span:nth-last-child(3) {
+        opacity: 0;
+        transform: rotate(0deg) scale(0.2, 0.2);
+      }
+
+      /*
+      * Ohyeah and the last one should go the other direction
+      */
+      #menuToggle input:checked ~ span:nth-last-child(2) {
+        transform: rotate(-45deg) translate(0, -1px);
+      }
+
+      /*
+      * Make this absolute positioned
+      * at the top left of the screen
+      */
+      #menu {
+        position: absolute;
+
+        width: 100vw;
+        height: 100vh;
+        /*         margin: 0 -100px -50px 0; */
+        padding: 50px;
+        padding-top: 125px;
+        box-sizing: border-box;
+        overflow-y: auto;
+        background: #fff3dd;
+        list-style-type: none;
+        -webkit-font-smoothing: antialiased;
+        /* to stop flickering of text in safari */
+
+        transform-origin: 0% 0%;
+        transform: translate(100%, 0);
+
+        transition: transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1);
+        top: 52px;
+        right: -15px;
+      }
+
+      #menu li {
+        padding: 10px 0;
+        font-size: 22px;
+      }
+
+      #menu li label {
+        cursor: pointer;
+      }
+
+      /*
+      * And let's slide it in from the left
+      */
+      #menuToggle input:checked ~ ul {
+        transform: none;
+      }
+      #advantages-box {
+        background: linear-gradient(
+            180deg,
+            #122ac2 0%,
+            rgba(18, 42, 194, 0) 36.88%
+          ),
+          linear-gradient(
+            251deg,
+            rgba(51, 75, 255, 0.6) 0.66%,
+            rgba(18, 42, 194, 0.6) 35.99%,
+            rgba(8, 22, 119, 0.6) 55.35%,
+            rgba(51, 75, 255, 0.6) 75.49%,
+            rgba(45, 187, 255, 0.6) 96.6%
+          ),
+          #0030a2;
+
+        isolation: isolate;
+        padding: 16px 16px 24px 16px;
+        color: #000;
+      }
+      #advantages-box .advantages-container {
+        background-color: white;
+        border-radius: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      #advantages-box .advantages-top {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      #advantages-box .advantages-top h3 {
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 31px;
+      }
+      #advantages-box .advantages-top p,
+      #advantages-box .bullet-bottom {
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 300;
+        line-height: 20px;
+      }
+      #advantages-box .bullet-bottom {
+        color: #333;
+        padding-left: 23px;
+      }
+      #advantages-box .advantages-top strong {
+        font-weight: 500;
+      }
+      #advantages-box .bullets-module {
+        isolation: isolate;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      #advantages-box .bullets-module img {
+        width: 15px;
+        height: 11px;
+      }
+      #advantages-box .bullets-module li {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        list-style-type: none;
+        padding: 24px 16px;
+        border-bottom: 1px solid #d0d4f3;
+      }
+      #advantages-box .bullets-module .bullet-top {
+        display: flex;
+        align-items: baseline;
+        gap: 8px;
+      }
+      #advantages-box .bullets-module li:last-child {
+        border-bottom: none;
+      }
+      #advantages-box .bullets-module span {
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 23px;
+      }
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+      @media (min-width: 1024px) {
+        #advantages-box {
+          isolation: isolate;
+          padding: 2.777vw 8.333vw 5.556vw 8.333vw;
+        }
+        #advantages-box .advantages-container {
+          border-radius: 40px;
+          padding: 40px;
+          gap: 24px;
+        }
+        #advantages-box .advantages-top h3 {
+          font-size: 32px;
+          line-height: 36px;
+        }
+        #advantages-box .advantages-top p {
+          font-size: 18px;
+          line-height: 23px;
+        }
+        #advantages-box .bullets-module {
+          flex-direction: row;
+          gap: 0px;
+        }
+        #advantages-box .bullets-module li {
+          border-bottom: none;
+          border-right: 1px solid #d0d4f3;
+        }
+        #advantages-box .bullets-module li:last-child {
+          border-right: none;
+        }
+        #advantages-box .bullets-module li {
+          padding: 24px;
+          width: 25%;
+        }
+      }
+      .container-log-title {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+      .container-logo {
+        background-color: #fff3dd;
+
+        border-radius: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      h1,
+      .hero-title {
+        color: #fff3dd;
+        font-size: 42px;
+        font-family: Playfair Display;
+        text-shadow: 0.5px 0.5px 1px #ab7657;
+        font-weight: 500;
+
+        z-index: 10000;
+
+        font-family: Great Vibes;
+      }
+      h2 {
+        color: #fff3dd;
+        font-size: 45px;
+        font-family: Josefin Sans;
+        text-shadow: 0.5px 0.5px 1px #ab7657;
+        font-weight: 300;
+        letter-spacing: 0.5px;
+      }
+      h4 {
+        font-size: 25px;
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+      .servizi p {
+        text-align: left;
+        font-size: 14px;
+        line-height: 24px;
+      }
+      .servizio {
+        display: flex;
+        gap: 16px;
+
+        padding: 24px 12px;
+        border-radius: 8px;
+      }
+      .servizio img {
+        width: 32px;
+        height: 32px;
+      }
+      .parent {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 24px;
+      }
+      .serv-cont {
+        padding: 0 16px;
+      }
+
+      .parents {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(5, 1fr);
+        gap: 32px;
+      }
+
+      .div2 {
+        grid-column: span 2 / span 2;
+        grid-row: span 5 / span 5;
+      }
+
+      .div3 {
+        grid-column: span 2 / span 2;
+        grid-column-start: 3;
+      }
+
+      .div5 {
+        grid-column: span 2 / span 2;
+        grid-row: span 4 / span 4;
+        grid-column-start: 3;
+        grid-row-start: 2;
+      }
+      .bullets-module {
+        isolation: isolate;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .bullets-module img {
+        width: 15.2px;
+        height: 11.2px;
+      }
+      .bullets-module li {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-left: 8px;
+        list-style-type: none;
+      }
+      .bullets-module span {
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 300;
+        line-height: 20px;
+        color: #5c3f2f;
+      }
+    </style>
+  </head>
+  <body style="position: relative">
+    <header>
+      <div class="container-log-title">
+        <div class="container-logo">
+          <img
+            src="/file.svg"
+            alt=""
+            width="72px"
+            height="72px"
+            style="
+              border-radius: 50px;
+              box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            "
+          />
+        </div>
+        <div class="container-title">
+          <h1 style="font-style: oblique">
+            <b style="color: #f5cb9e">T</b>arta<b style="color: #f5cb9e">R</b
+            >igo
+          </h1>
+          <div
+            style="
+              height: 1px;
+
+              background-color: #f5cb9e;
+              margin-top: 3px;
+              margin-bottom: 4px;
+              width: -webkit-fill-available;
+              margin-left: 40px;
+              margin-right: 40px;
+            "
+          ></div>
+          <h2 style="font-size: 12px; font-family: Roboto">B&B Bologna</h2>
+        </div>
+      </div>
+      <nav class="desktop">
+        <ul>
+          <li>Il Diario del B&B</li>
+          <li>Struttura</li>
+          <li>Servizi</li>
+          <li>Tariffe</li>
+          <li>Recensioni</li>
+          <li>Contatti</li>
+        </ul>
+      </nav>
+      <button href="\login.html" class="desktop">prenota ora</button>
+
+      <nav class="mobile" role="navigation" style="position: relative">
+        <div id="menuToggle">
+          <!--
+    A fake / hidden checkbox is used as click reciever,
+    so you can use the :checked selector on it.
+    -->
+          <input type="checkbox" id="menuCheckbox" />
+
+          <!--
+    Some spans to act as a hamburger.
+    
+    They are acting like a real hamburger,
+    not that McDonalds stuff.
+    -->
+          <span></span>
+          <span></span>
+          <span></span>
+
+          <!--
+    Too bad the menu has to be inside of the button
+    but hey, it's pure CSS magic.
+    -->
+          <ul id="menu">
+            <!-- 
+      We can use a label here to close upon click (when doing same page navigation), this
+      does require a slight bit of JS.
+      -->
+            <li>
+              <a href="#">
+                <label for="menuCheckbox" onclick="this.parentNode.click();"
+                  >Il Diario del B&B</label
+                >
+              </a>
+            </li>
+            <li>
+              <a href="#about">
+                <label for="menuCheckbox" onclick="this.parentNode.click();"
+                  >Struttura</label
+                >
+              </a>
+            </li>
+
+            <!-- These just close the menu -->
+            <li>
+              <label for="menuCheckbox"><a>Servizi</a></label>
+            </li>
+            <li>
+              <label for="menuCheckbox"><a>Tariffe</a></label>
+            </li>
+
+            <!-- Or just use regular URLs -->
+            <li>
+              <a href="https://erikterwan.com/" target="_blank">Recensioni</a>
+            </li>
+            <li>
+              <a href="https://erikterwan.com/" target="_blank">Contatti</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="overlay"></div>
+        <div class="hero-content" style="position: relative">
+          <!--        <div
+            style="
+              background-color: #fff3dd;
+              border-radius: 50%;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              width: 100px;
+              height: 100px;
+            "
+          >
+            <img
+              src="/file.svg"
+              alt=""
+              width="100px"
+              height="100px"
+              style="border-radius: 50px"
+            />
+          </div> -->
+          <h2 class="hero-title" style="opacity: 1">
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+          </h2>
+          <p style="color: #fcf7ed; line-height: 35px">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nemo nulla
+            sit vero sapiente consequuntur consectetur recusandae reprehenderit
+            commodi magni illum!
+          </p>
+          <button>Lorem</button>
+        </div>
+
+        <!-- right -->
+        <!--      <div class="hero-content" style="position: relative">
+          <div
+            style="
+              background-color: #fff3dd;
+              border-radius: 50%;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              width: 100px;
+              height: 100px;
+            "
+          >
+            <img
+              src="/file.svg"
+              alt=""
+              width="100px"
+              height="100px"
+              style="border-radius: 50px"
+            />
+          </div>
+          <h2 class="hero-title" style="opacity: 1">
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+          </h2>
+          <p style="color: #fcf7ed; line-height: 35px">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nemo nulla
+            sit vero sapiente consequuntur consectetur recusandae reprehenderit
+            commodi magni illum!
+          </p>
+          <button>Lorem</button>
+        </div> -->
+      </section>
+
+      <!-- ÅSTRUTTURAA -->
+      <div style="display: flex">
+        <section class="servizi" style="width: 75%">
+          <h2
+            style="
+              text-align: center;
+              color: #5c3f2f;
+              font-family: Poppins;
+              letter-spacing: 8px;
+              font-size: 16px;
+              margin-bottom: 16px;
+            "
+          >
+            STRUTTURA
+          </h2>
+          <h2
+            style="
+              text-align: center;
+              color: #5c3f2f;
+              font-family: Poppins;
+              font-weight: 700;
+              letter-spacing: normal;
+              font-size: 60px;
+              margin-bottom: 40px;
+            "
+          >
+            Le Nostre Camere
+          </h2>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(4, 1fr);
+              grid-template-rows: repeat(5, 1fr);
+              margin-bottom: 80px;
+              gap: 32px;
+            "
+          >
+            <div
+              style="grid-column: span 2 / span 2; grid-row: span 3 / span 3"
+            >
+              <img
+                src="/test.jpeg"
+                alt="Foto della Suite Lavanda"
+                style="height: auto; width: 100%; border-radius: 10px"
+              />
+            </div>
+
+            <div
+              style="
+                grid-row: span 2 / span 2;
+                grid-column-start: 1;
+                grid-row-start: 4;
+              "
+            >
+              <img
+                src="/test.jpeg"
+                alt="Foto della Suite Lavanda"
+                style="height: auto; width: 100%; border-radius: 10px"
+              />
+            </div>
+            <div
+              style="
+                grid-row: span 2 / span 2;
+                grid-column-start: 2;
+                grid-row-start: 4;
+              "
+            >
+              <img
+                src="/test.jpeg"
+                alt="Foto della Suite Lavanda"
+                style="height: auto; width: 100%; border-radius: 10px"
+              />
+            </div>
+
+            <div
+              style="
+                grid-column: span 2 / span 2;
+                grid-row: span 5 / span 5;
+                grid-column-start: 3;
+                grid-row-start: 1;
+                padding: 40px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                padding-top: 24px;
+                gap: 24px;
+                padding-bottom: 0;
+              "
+            >
+              <h2
+                class="hero-title"
+                style="opacity: 1; color: #5c3f2f; font-size: 48px"
+              >
+                Lorem ipsum dolor sit
+              </h2>
+              <p
+                style="
+                  font-family: Poppins;
+                  letter-spacing: normal;
+                  font-size: 20px;
+                  margin: 0 auto;
+                  font-weight: 500;
+                  color: #5c3f2f;
+                  line-height: 150%;
+                "
+              >
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Earum
+                similique molestias veniam non nobis voluptatibus quasi autem
+                magnam magni voluptate eveniet aut explicabo porro, praesentium
+                laborum eum, laboriosam debitis! Nobis.
+              </p>
+              <ul role="list" class="bullets-module" style="margin-top: 24px">
+                <li>
+                  <img src="" alt="" aria-hidden="true" />
+                  <span>45 mq</span>
+                </li>
+                <li>
+                  <img src="" alt="" aria-hidden="true" />
+                  <span>Letto King Size</span>
+                </li>
+                <li>
+                  <img src="" alt="" aria-hidden="true" />
+                  <span>Balcone privato</span>
+                </li>
+                <li>
+                  <img src="" alt="" aria-hidden="true" />
+                  <span>Smart TV 55"</span>
+                </li>
+                <li>
+                  <img src="" alt="" aria-hidden="true" />
+                  <span>Bagno con doccia cromoterapica</span>
+                </li>
+              </ul>
+
+              <button
+                href="#contact"
+                class="btn-prenota"
+                style="
+                  width: 100%;
+                  margin-top: 15px;
+                  background-color: #5c3f2f;
+                  color: #fff3dd;
+                "
+              >
+                Dettagli e Prezzi
+              </button>
+            </div>
+          </div>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(4, 1fr);
+              grid-template-rows: repeat(5, 1fr);
+
+              margin-bottom: 80px;
+              gap: 32px;
+            "
+          >
+            <!-- art -->
+            <div
+              style="
+                grid-column: span 2 / span 2;
+                grid-row: span 5 / span 5;
+                grid-column-start: 1;
+                grid-row-start: 1;
+                padding: 40px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                padding-top: 24px;
+                gap: 24px;
+                padding-bottom: 0;
+              "
+            >
+              <h2
+                class="hero-title"
+                style="opacity: 1; color: #5c3f2f; font-size: 48px"
+              >
+                Lorem ipsum dolor sit
+              </h2>
+              <p
+                style="
+                  font-family: Poppins;
+                  letter-spacing: normal;
+                  font-size: 20px;
+                  margin: 0 auto;
+                  font-weight: 500;
+                  color: #5c3f2f;
+                  line-height: 150%;
+                "
+              >
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Earum
+                similique molestias veniam non nobis voluptatibus quasi autem
+                magnam magni voluptate eveniet aut explicabo porro, praesentium
+                laborum eum, laboriosam debitis! Nobis.
+              </p>
+              <ul role="list" class="bullets-module" style="margin-top: 24px">
+                <li>
+                  <img src="" alt="" aria-hidden="true" />
+                  <span>45 mq</span>
+                </li>
+                <li>
+                  <img src="" alt="" aria-hidden="true" />
+                  <span>Letto King Size</span>
+                </li>
+                <li>
+                  <img src="" alt="" aria-hidden="true" />
+                  <span>Balcone privato</span>
+                </li>
+                <li>
+                  <img src="" alt="" aria-hidden="true" />
+                  <span>Smart TV 55"</span>
+                </li>
+                <li>
+                  <img src="" alt="" aria-hidden="true" />
+                  <span>Bagno con doccia cromoterapica</span>
+                </li>
+              </ul>
+
+              <button
+                href="#contact"
+                class="btn-prenota"
+                style="
+                  width: 100%;
+                  margin-top: 15px;
+                  background-color: #5c3f2f;
+                  color: #fff3dd;
+                "
+              >
+                Dettagli e Prezzi
+              </button>
+            </div>
+
+            <!-- IMG -->
+            <div
+              style="
+                grid-column: span 2 / span 2;
+                grid-row: span 3 / span 3;
+                grid-column-start: 3;
+                grid-row-start: 1;
+              "
+            >
+              <img
+                src="/test.jpeg"
+                alt="Foto della Suite Lavanda"
+                style="height: auto; width: 100%; border-radius: 10px"
+              />
+            </div>
+
+            <div
+              style="
+                grid-row: span 2 / span 2;
+                grid-column-start: 3;
+                grid-row-start: 4;
+              "
+            >
+              <img
+                src="/test.jpeg"
+                alt="Foto della Suite Lavanda"
+                style="height: auto; width: 100%; border-radius: 10px"
+              />
+            </div>
+
+            <div
+              style="
+                grid-row: span 2 / span 2;
+                grid-column-start: 4;
+                grid-row-start: 4;
+              "
+            >
+              <img
+                src="/test.jpeg"
+                alt="Foto della Suite Lavanda"
+                style="height: auto; width: 100%; border-radius: 10px"
+              />
+            </div>
+          </div>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(4, 1fr);
+              grid-template-rows: repeat(5, 1fr);
+              margin-bottom: 80px;
+              gap: 32px;
+            "
+          >
+            <div
+              style="grid-column: span 2 / span 2; grid-row: span 3 / span 3"
+            >
+              <img
+                src="/test.jpeg"
+                alt="Foto della Suite Lavanda"
+                style="height: auto; width: 100%; border-radius: 10px"
+              />
+            </div>
+
+            <div
+              style="
+                grid-row: span 2 / span 2;
+                grid-column-start: 1;
+                grid-row-start: 4;
+              "
+            >
+              <img
+                src="/test.jpeg"
+                alt="Foto della Suite Lavanda"
+                style="height: auto; width: 100%; border-radius: 10px"
+              />
+            </div>
+            <div
+              style="
+                grid-row: span 2 / span 2;
+                grid-column-start: 2;
+                grid-row-start: 4;
+              "
+            >
+              <img
+                src="/test.jpeg"
+                alt="Foto della Suite Lavanda"
+                style="height: auto; width: 100%; border-radius: 10px"
+              />
+            </div>
+
+            <div
+              style="
+                grid-column: span 2 / span 2;
+                grid-row: span 5 / span 5;
+                grid-column-start: 3;
+                grid-row-start: 1;
+                padding: 40px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                padding-top: 24px;
+                gap: 24px;
+                padding-bottom: 0;
+              "
+            >
+              <h2
+                class="hero-title"
+                style="opacity: 1; color: #5c3f2f; font-size: 48px"
+              >
+                Lorem ipsum dolor sit
+              </h2>
+              <p
+                style="
+                  font-family: Poppins;
+                  letter-spacing: normal;
+                  font-size: 20px;
+                  margin: 0 auto;
+                  font-weight: 500;
+                  color: #5c3f2f;
+                  line-height: 150%;
+                "
+              >
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Earum
+                similique molestias veniam non nobis voluptatibus quasi autem
+                magnam magni voluptate eveniet aut explicabo porro, praesentium
+                laborum eum, laboriosam debitis! Nobis.
+              </p>
+              <ul role="list" class="bullets-module" style="margin-top: 24px">
+                <li>
+                  <img src="" alt="" aria-hidden="true" />
+                  <span>45 mq</span>
+                </li>
+                <li>
+                  <img src="" alt="" aria-hidden="true" />
+                  <span>Letto King Size</span>
+                </li>
+                <li>
+                  <img src="" alt="" aria-hidden="true" />
+                  <span>Balcone privato</span>
+                </li>
+                <li>
+                  <img src="" alt="" aria-hidden="true" />
+                  <span>Smart TV 55"</span>
+                </li>
+                <li>
+                  <img src="" alt="" aria-hidden="true" />
+                  <span>Bagno con doccia cromoterapica</span>
+                </li>
+              </ul>
+
+              <button
+                href="#contact"
+                class="btn-prenota"
+                style="
+                  width: 100%;
+                  margin-top: 15px;
+                  background-color: #5c3f2f;
+                  color: #fff3dd;
+                "
+              >
+                Dettagli e Prezzi
+              </button>
+            </div>
+          </div>
+        </section>
+        <div
+          class="aside"
+          style="width: 25%; background-color: #ab7657; padding: 60px 40px"
+        >
+          <h2
+            style="
+              text-align: center;
+              color: #fff3dd;
+              font-family: Poppins;
+              letter-spacing: 8px;
+              font-size: 16px;
+              margin-bottom: 24px;
+            "
+          >
+            Dal Diario del B&B
+          </h2>
+          <hr style="color: #fff3dd; margin-bottom: 24px" />
+          <div style="margin-block: 32px">
+            <h3
+              style="
+                color: #fff3dd;
+                font-family: Poppins;
+                font-weight: 700;
+                letter-spacing: normal;
+                font-size: 24px;
+                margin-bottom: 24px;
+              "
+            >
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nostrum,
+              neque?
+            </h3>
+            <img
+              src="/test.jpeg"
+              alt="Foto della Suite Lavanda"
+              alt=""
+              style="
+                width: 100%;
+                height: auto;
+                border-radius: 10px;
+                margin-bottom: 20px;
+              "
+            />
+            <p
+              style="
+                color: #fff3dd;
+                font-family: Poppins;
+                font-size: 16px;
+                line-height: 150%;
+              "
+            >
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Tempora
+              harum et ad aliquid reiciendis. Consectetur dicta adipisci
+              distinctio quisquam corrupti nesciunt voluptatum architecto sint
+              hic unde. Autem modi sequi sunt?
+            </p>
+          </div>
+          <hr style="color: #fff3dd; margin-bottom: 24px" />
+          <div style="margin-block: 32px">
+            <h3
+              style="
+                color: #fff3dd;
+                font-family: Poppins;
+                font-weight: 700;
+                letter-spacing: normal;
+                font-size: 24px;
+                margin-bottom: 24px;
+              "
+            >
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nostrum,
+              neque?
+            </h3>
+            <img
+              src="/test.jpeg"
+              alt="Foto della Suite Lavanda"
+              alt=""
+              style="
+                width: 100%;
+                height: auto;
+                border-radius: 10px;
+                margin-bottom: 20px;
+              "
+            />
+            <p
+              style="
+                color: #fff3dd;
+                font-family: Poppins;
+                font-size: 16px;
+                line-height: 150%;
+              "
+            >
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Tempora
+              harum et ad aliquid reiciendis. Consectetur dicta adipisci
+              distinctio quisquam corrupti nesciunt voluptatum architecto sint
+              hic unde. Autem modi sequi sunt?
+            </p>
+          </div>
+          <hr style="color: #fff3dd; margin-bottom: 24px" />
+          <div style="margin-block: 32px">
+            <h3
+              style="
+                color: #fff3dd;
+                font-family: Poppins;
+                font-weight: 700;
+                letter-spacing: normal;
+                font-size: 24px;
+                margin-bottom: 24px;
+              "
+            >
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nostrum,
+              neque?
+            </h3>
+            <img
+              src="/test.jpeg"
+              alt="Foto della Suite Lavanda"
+              alt=""
+              style="
+                width: 100%;
+                height: auto;
+                border-radius: 10px;
+                margin-bottom: 20px;
+              "
+            />
+            <p
+              style="
+                color: #fff3dd;
+                font-family: Poppins;
+                font-size: 16px;
+                line-height: 150%;
+              "
+            >
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Tempora
+              harum et ad aliquid reiciendis. Consectetur dicta adipisci
+              distinctio quisquam corrupti nesciunt voluptatum architecto sint
+              hic unde. Autem modi sequi sunt?
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- DISPONIBILIT -->
+      <div style="position: relative; background-image: url(/1.jpeg)">
+        <div class="overlay"></div>
+        <section
+          class="servizi"
+          style="text-align: center; z-index: 10000; position: relative"
+        >
+          <h2
+            style="
+              text-align: center;
+              color: #fff;
+              font-family: Poppins;
+              letter-spacing: 8px;
+              font-size: 16px;
+              margin-bottom: 16px;
+              text-transform: uppercase;
+              z-index: 2;
+            "
+          >
+            Disponibilità
+          </h2>
+          <h2
+            style="
+              text-align: center;
+              color: #fff;
+              font-family: Poppins;
+              font-weight: 700;
+              letter-spacing: normal;
+              font-size: 60px;
+              margin-bottom: 40px;
+            "
+          >
+            Verifica Disponibilità
+          </h2>
+          <div
+            style="
+              text-align: center;
+              color: #fff;
+              font-family: Poppins;
+              letter-spacing: normal;
+              font-size: 20px;
+              text-align: center;
+              margin: 0 auto;
+              font-weight: 500;
+            "
+          >
+            Scegli la data e l’ora di arrivo, controlla la disponibilità e
+            <br />
+            goditi le tue vacanze in Puglia!
+          </div>
+
+          <button style="margin-top: 40px">PRENOTA SUBITO</button>
+        </section>
+      </div>
+      <div style="display: flex">
+        <section class="servizi" style="width: 75%">
+          <h2
+            style="
+              text-align: center;
+              color: #5c3f2f;
+              font-family: Poppins;
+              letter-spacing: 8px;
+              font-size: 16px;
+              margin-bottom: 16px;
+            "
+          >
+            SERVIZI
+          </h2>
+          <h2
+            style="
+              text-align: center;
+              color: #5c3f2f;
+              font-family: Poppins;
+              font-weight: 700;
+              letter-spacing: normal;
+              font-size: 60px;
+              margin-bottom: 40px;
+            "
+          >
+            I Nostri Servizi
+          </h2>
+          <div class="parent">
+            <div class="div1 servizio">
+              <img src="/wifi.svg" alt="" />
+              <div class="serv-cont">
+                <h4>Lorem, ipsum.</h4>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Atque cumque reiciendis accusamus illo, ipsum dicta nobis
+                  blanditiis ipsa. Nesciunt voluptas temporibus, possimus
+                  voluptates odio delectus tenetur dolorum!
+                </p>
+              </div>
+            </div>
+            <div class="div1 servizio">
+              <img src="/wifi.svg" alt="" />
+              <div class="serv-cont">
+                <h4>Lorem, ipsum.</h4>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Atque cumque reiciendis accusamus illo, ipsum dicta nobis
+                  blanditiis ipsa. Nesciunt voluptas temporibus, possimus
+                  voluptates odio delectus tenetur dolorum!
+                </p>
+              </div>
+            </div>
+            <div class="div1 servizio">
+              <img src="/wifi.svg" alt="" />
+              <div class="serv-cont">
+                <h4>Lorem, ipsum.</h4>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Atque cumque reiciendis accusamus illo, ipsum dicta nobis
+                  blanditiis ipsa. Nesciunt voluptas temporibus, possimus
+                  voluptates odio delectus tenetur dolorum!
+                </p>
+              </div>
+            </div>
+            <div class="div1 servizio">
+              <img src="/wifi.svg" alt="" />
+              <div class="serv-cont">
+                <h4>Lorem, ipsum.</h4>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Atque cumque reiciendis accusamus illo, ipsum dicta nobis
+                  blanditiis ipsa. Nesciunt voluptas temporibus, possimus
+                  voluptates odio delectus tenetur dolorum!
+                </p>
+              </div>
+            </div>
+            <div class="div1 servizio">
+              <img src="/wifi.svg" alt="" />
+              <div class="serv-cont">
+                <h4>Lorem, ipsum.</h4>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Atque cumque reiciendis accusamus illo, ipsum dicta nobis
+                  blanditiis ipsa. Nesciunt voluptas temporibus, possimus
+                  voluptates odio delectus tenetur dolorum!
+                </p>
+              </div>
+            </div>
+            <div class="div1 servizio">
+              <img src="/wifi.svg" alt="" />
+              <div class="serv-cont">
+                <h4>Lorem, ipsum.</h4>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Atque cumque reiciendis accusamus illo, ipsum dicta nobis
+                  blanditiis ipsa. Nesciunt voluptas temporibus, possimus
+                  voluptates odio delectus tenetur dolorum!
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div
+          class="aside"
+          style="width: 25%; background-color: #ab7657; padding: 60px 40px"
+        >
+          <h2
+            style="
+              text-align: center;
+              color: #fff3dd;
+              font-family: Poppins;
+              letter-spacing: 8px;
+              font-size: 16px;
+              margin-bottom: 24px;
+            "
+          >
+            Recensioni
+          </h2>
+          <hr style="color: #fff3dd; margin-bottom: 24px" />
+          <div style="margin-block: 32px">
+            <h3
+              style="
+                color: #fff3dd;
+                font-family: Poppins;
+                font-weight: 500;
+                letter-spacing: normal;
+                font-size: 18px;
+                margin-bottom: 24px;
+              "
+            >
+              "Un posto meraviglioso, curato nei minimi dettagli. La colazione è
+              stata eccezionale e l'accoglienza calorosa. Torneremo
+              sicuramente!"
+            </h3>
+            <h4
+              style="
+                color: #fff3dd;
+                font-family: Poppins;
+                font-weight: 500;
+                letter-spacing: normal;
+                font-size: 18px;
+                margin-bottom: 24px;
+              "
+            >
+              Pippo P.
+            </h4>
+          </div>
+          <hr style="color: #fff3dd; margin-bottom: 24px" />
+          <h3
+            style="
+              color: #fff3dd;
+              font-family: Poppins;
+              font-weight: 500;
+              letter-spacing: normal;
+              font-size: 18px;
+              margin-bottom: 24px;
+            "
+          >
+            "Un posto meraviglioso, curato nei minimi dettagli. La colazione è
+            stata eccezionale e l'accoglienza calorosa. Torneremo sicuramente!"
+          </h3>
+          <h4
+            style="
+              color: #fff3dd;
+              font-family: Poppins;
+              font-weight: 500;
+              letter-spacing: normal;
+              font-size: 18px;
+              margin-bottom: 24px;
+            "
+          >
+            Pippo P.
+          </h4>
+          <hr style="color: #fff3dd; margin-bottom: 24px" />
+          <h3
+            style="
+              color: #fff3dd;
+              font-family: Poppins;
+              font-weight: 500;
+              letter-spacing: normal;
+              font-size: 18px;
+              margin-bottom: 24px;
+            "
+          >
+            "Un posto meraviglioso, curato nei minimi dettagli. La colazione è
+            stata eccezionale e l'accoglienza calorosa. Torneremo sicuramente!"
+          </h3>
+          <h4
+            style="
+              color: #fff3dd;
+              font-family: Poppins;
+              font-weight: 500;
+              letter-spacing: normal;
+              font-size: 18px;
+              margin-bottom: 24px;
+            "
+          >
+            Pippo P.
+          </h4>
+        </div>
+      </div>
+
+      <section class="servizi">
+        <h2
+          style="
+            text-align: center;
+            color: #5c3f2f;
+            font-family: Poppins;
+            letter-spacing: 8px;
+            font-size: 16px;
+            margin-bottom: 16px;
+          "
+        >
+          TARIFFE
+        </h2>
+        <h2
+          style="
+            text-align: center;
+            color: #5c3f2f;
+            font-family: Poppins;
+            font-weight: 700;
+            letter-spacing: normal;
+            font-size: 60px;
+            margin-bottom: 40px;
+          "
+        >
+          Scopri le Sostre Tariffe
+        </h2>
+        <div
+          style="display: flex; justify-content: center; align-items: center"
+        >
+          <div style="display: flex; width: 100%">
+            <div
+              style="
+                width: 50%;
+                display: flex;
+                flex-direction: column;
+                gap: 24px;
+                align-items: center;
+              "
+            >
+              <img src="/calendar.svg" width="98px" height="98px" alt="" />
+              <h5 style="font-size: 28px">Bassa Stagione</h5>
+              <div>
+                <p style="font-size: 18px; margin-bottom: 8px">
+                  Dal 19/04/2025 al 06/06/2025
+                </p>
+                <p style="font-size: 18px">Dall’8/09/2025 al 03/11/2025</p>
+              </div>
+              <span
+                style="
+                  font-size: 24px;
+                  color: #5c3f2f;
+                  font-weight: 700;
+                  margin-top: 10px;
+                "
+                >€ 70</span
+              >
+            </div>
+            <div
+              style="
+                width: 50%;
+                display: flex;
+                flex-direction: column;
+                gap: 24px;
+                align-items: center;
+              "
+            >
+              <img src="/calendar.svg" width="98px" height="98px" alt="" />
+              <h5 style="font-size: 28px">Bassa Stagione</h5>
+              <div>
+                <p style="font-size: 18px; margin-bottom: 8px">
+                  Dal 19/04/2025 al 06/06/2025
+                </p>
+                <p style="font-size: 18px">Dall’8/09/2025 al 03/11/2025</p>
+              </div>
+              <span
+                style="
+                  font-size: 24px;
+                  color: #5c3f2f;
+                  font-weight: 700;
+                  margin-top: 10px;
+                "
+                >€ 70</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="servizi" style="padding-top: 0">
+        <div style="text-align: center; font-size: 16px; line-height: 24px">
+          I prezzi si intendono per DUE persone, compresa la prima colazione; i
+          bambini da 0 a 3 anni non pagano;<br />
+          i bambini da 3 a 6 anni pagano €15 ciascuno; ogni adulto in più paga
+          €25; il cambio biancheria viene effettuato 1 volta a settimana; il
+          cambio giornaliero della <br />
+          biancheria, se richiesto, comporta il pagamento di €10; non si
+          accettano animali.
+        </div>
+      </section>
+
+      <section class="servizi">
+        <h2
+          style="
+            text-align: center;
+            color: #5c3f2f;
+            font-family: Poppins;
+            letter-spacing: 8px;
+            font-size: 16px;
+            margin-bottom: 16px;
+            border: 1px solid black;
+          "
+        >
+          RECENSIONI
+        </h2>
+        <h2
+          style="
+            text-align: center;
+            color: #5c3f2f;
+            font-family: Poppins;
+            font-weight: 700;
+            letter-spacing: normal;
+            font-size: 60px;
+            margin-bottom: 40px;
+          "
+        >
+          Scopri cosa dicono di noi
+        </h2>
+        <div
+          style="
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(1, 1fr);
+            gap: 32px;
+          "
+        >
+          <div
+            class="serv-cont"
+            style="
+              text-align: center;
+              padding: 40px;
+              border-radius: 8px;
+              box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+            "
+          >
+            <div style="display: flex; flex-direction: column; gap: 24px">
+              <p style="text-align: center; font-size: 16px">
+                "Un posto meraviglioso, curato nei minimi dettagli. La colazione
+                è stata eccezionale e l'accoglienza calorosa. Torneremo
+                sicuramente!"
+              </p>
+              <div style="font-size: 24px">- Pippo P.</div>
+            </div>
+          </div>
+          <div
+            class="serv-cont"
+            style="
+              text-align: center;
+              padding: 40px;
+              border-radius: 8px;
+              box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+            "
+          >
+            <div style="display: flex; flex-direction: column; gap: 24px">
+              <p style="text-align: center; font-size: 16px">
+                "Un posto meraviglioso, curato nei minimi dettagli. La colazione
+                è stata eccezionale e l'accoglienza calorosa. Torneremo
+                sicuramente!"
+              </p>
+              <div style="font-size: 24px">- Pippo P.</div>
+            </div>
+          </div>
+          <div
+            class="serv-cont"
+            style="
+              text-align: center;
+              padding: 40px;
+              border-radius: 8px;
+              box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+            "
+          >
+            <div style="display: flex; flex-direction: column; gap: 24px">
+              <p style="text-align: center; font-size: 16px">
+                "Un posto meraviglioso, curato nei minimi dettagli. La colazione
+                è stata eccezionale e l'accoglienza calorosa. Torneremo
+                sicuramente!"
+              </p>
+              <div style="font-size: 24px">- Pippo P.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="servizi"
+        style="padding-top: 0; padding-right: 0; padding-bottom: 0"
+      >
+        <div style="display: flex">
+          <div
+            class="div2"
+            style="
+              width: 75%;
+              padding: 40px;
+              padding-top: 60px;
+              padding-bottom: 60px;
+
+              padding-left: 0;
+              padding-right: 120px;
+            "
+          >
+            <h2
+              style="
+                text-align: center;
+                color: #5c3f2f;
+                font-family: Poppins;
+                letter-spacing: 8px;
+                font-size: 16px;
+                margin-bottom: 16px;
+              "
+            >
+              CONTATTI
+            </h2>
+            <h2
+              style="
+                text-align: center;
+                color: #5c3f2f;
+                font-family: Poppins;
+                font-weight: 700;
+                letter-spacing: normal;
+                font-size: 60px;
+                margin-bottom: 40px;
+              "
+            >
+              Contatti e richieste
+            </h2>
+            <section class="contact-form-section">
+              <div class="form-container">
+                <!--  <h2
+                  style="
+                    color: #5c3f2f;
+                    font-family: Poppins;
+                    font-weight: 700;
+                    letter-spacing: normal;
+                    font-size: 36px;
+                    margin-bottom: 40px;
+                  "
+                >
+                  Compila il form
+                </h2> -->
+
+                <div
+                  style="
+                    display: flex;
+                    flex-direction: column;
+                    /*  gap: 16px;
+                    font-size: 16px;
+                    margin-bottom: 24px; */
+                  "
+                ></div>
+                <h2
+                  style="
+                    text-align: LEFT;
+                    color: #5c3f2f;
+                    font-family: Poppins;
+                    letter-spacing: 8px;
+                    font-size: 16px;
+                    margin-bottom: 24px;
+                    text-transform: uppercase;
+                  "
+                >
+                  VERIFICA DISPONIBILITà
+                </h2>
+                <p
+                  class="form-description"
+                  style="
+                    color: #5c3f2f;
+                    font-family: Poppins;
+                    font-weight: 500;
+                    letter-spacing: normal;
+                    font-size: 14px;
+                    margin-bottom: 24px;
+                  "
+                >
+                  Per maggiori informazioni o richiesta preventivi compila il
+                  modulo qui sotto con tutti i dati richiesti.
+                </p>
+
+                <form
+                  action="#"
+                  method="POST"
+                  class="contact-form"
+                  style="background-color: transparent"
+                >
+                  <div class="form-group-inline" style="width: 100%">
+                    <div
+                      style="display: flex; flex-direction: row; width: 100%"
+                    >
+                      <div class="form-group" style="width: 50%">
+                        <label for="nome" class="form-label">Nome *</label>
+                        <input
+                          type="text"
+                          id="nome"
+                          name="nome"
+                          required
+                          class="form-input"
+                          style="width: 100%"
+                        />
+                      </div>
+                      <div class="form-group" style="width: 50%">
+                        <label for="cognome" class="form-label"
+                          >Cognome *</label
+                        >
+                        <input
+                          type="text"
+                          id="cognome"
+                          name="cognome"
+                          required
+                          class="form-input"
+                          style="width: 100%"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <div class="form-group-inline" style="width: 100%">
+                    <div
+                      style="display: flex; flex-direction: row; width: 100%"
+                    >
+                      <div class="form-group" style="width: 50%">
+                        <label for="email" class="form-label">E-mail *</label>
+                        <input
+                          type="email"
+                          id="email"
+                          name="email"
+                          required
+                          class="form-input"
+                        />
+                      </div>
+                      <div class="form-group" style="width: 50%">
+                        <label for="telefono" class="form-label"
+                          >Numero di telefono</label
+                        >
+                        <input
+                          type="tel"
+                          id="telefono"
+                          name="telefono"
+                          class="form-input"
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="form-group-inline">
+                    <!--   <div class="form-group">
+                      <label for="email" class="form-label">E-mail *</label>
+                      <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required
+                        class="form-input"
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label for="telefono" class="form-label"
+                        >Numero di telefono</label
+                      >
+                      <input
+                        type="tel"
+                        id="telefono"
+                        name="telefono"
+                        class="form-input"
+                      />
+                    </div> -->
+                    <div class="form-group">
+                      <label for="start">Start date:</label>
+
+                      <div style="display: flex; flex-direction: row">
+                        <input
+                          type="date"
+                          id="start"
+                          name="trip-start"
+                          value="2018-07-22"
+                          min="2018-01-01"
+                          max="2018-12-31"
+                          style="width: 50%"
+                        />
+                        <input
+                          type="date"
+                          id="start"
+                          name="trip-start"
+                          value="2018-07-22"
+                          min="2018-01-01"
+                          max="2018-12-31"
+                          style="width: 50%"
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="form-group-message">
+                    <label for="messaggio" class="form-label"
+                      >Messaggio *</label
+                    >
+                    <textarea
+                      id="messaggio"
+                      name="messaggio"
+                      required
+                      rows="1"
+                      class="form-input-textarea"
+                      style="height: 150px"
+                    ></textarea>
+                  </div>
+
+                  <div class="checkbox-group">
+                    <div
+                      style="
+                        display: flex;
+                        flex-direction: row;
+                        align-items: baseline;
+                        gap: 16px;
+                      "
+                    >
+                      <input
+                        type="checkbox"
+                        id="privacy"
+                        name="privacy"
+                        required
+                      />
+                      <label for="privacy" class="privacy-label">
+                        Ho letto
+                        <a href="#" class="privacy-link">l'informativa</a> e
+                        autorizzo il trattamento dei miei dati personali per le
+                        finalità ivi indicate.
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="checkbox-group">
+                    <div
+                      style="
+                        display: flex;
+                        flex-direction: row;
+                        align-items: baseline;
+                        gap: 16px;
+                      "
+                    >
+                      <input type="checkbox" id="marketing" name="marketing" />
+                      <label for="marketing"
+                        >Ricevi offerte speciali e promozioni dedicate.</label
+                      >
+                    </div>
+                  </div>
+
+                  <button
+                    type="submit"
+                    class="submit-button"
+                    style="
+                      margin-top: 20px;
+                      background-color: rgb(109, 76, 65);
+                      color: #fff3dd;
+                    "
+                  >
+                    INVIA
+                  </button>
+                </form>
+              </div>
+            </section>
+          </div>
+
+          <!--        <div
+            class="aside"
+            style="width: 25%; background-color: #ab7657; padding: 60px 40px"
+          >
+            <h2
+              style="
+                text-align: center;
+                color: #fff3dd;
+                font-family: Poppins;
+                letter-spacing: 8px;
+                font-size: 16px;
+                margin-bottom: 24px;
+              "
+            >
+              Dal Diario del B&B
+            </h2>
+            <hr style="color: #fff3dd; margin-bottom: 24px" />
+            <div style="margin-block: 32px">
+              <h3
+                style="
+                  color: #fff3dd;
+                  font-family: Poppins;
+                  font-weight: 700;
+                  letter-spacing: normal;
+                  font-size: 24px;
+                  margin-bottom: 24px;
+                "
+              >
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                Nostrum, neque?
+              </h3>
+              <img
+                src="/test.jpeg"
+                alt="Foto della Suite Lavanda"
+                alt=""
+                style="
+                  width: 100%;
+                  height: auto;
+                  border-radius: 10px;
+                  margin-bottom: 20px;
+                "
+              />
+              <p
+                style="
+                  color: #fff3dd;
+                  font-family: Poppins;
+                  font-size: 16px;
+                  line-height: 150%;
+                "
+              >
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Tempora harum et ad aliquid reiciendis. Consectetur dicta
+                adipisci distinctio quisquam corrupti nesciunt voluptatum
+                architecto sint hic unde. Autem modi sequi sunt?
+              </p>
+            </div>
+            <hr style="color: #fff3dd; margin-bottom: 24px" />
+            <div style="margin-block: 32px">
+              <h3
+                style="
+                  color: #fff3dd;
+                  font-family: Poppins;
+                  font-weight: 700;
+                  letter-spacing: normal;
+                  font-size: 24px;
+                  margin-bottom: 24px;
+                "
+              >
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                Nostrum, neque?
+              </h3>
+              <img
+                src="/test.jpeg"
+                alt="Foto della Suite Lavanda"
+                alt=""
+                style="
+                  width: 100%;
+                  height: auto;
+                  border-radius: 10px;
+                  margin-bottom: 20px;
+                "
+              />
+              <p
+                style="
+                  color: #fff3dd;
+                  font-family: Poppins;
+                  font-size: 16px;
+                  line-height: 150%;
+                "
+              >
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Tempora harum et ad aliquid reiciendis. Consectetur dicta
+                adipisci distinctio quisquam corrupti nesciunt voluptatum
+                architecto sint hic unde. Autem modi sequi sunt?
+              </p>
+            </div>
+            <hr style="color: #fff3dd; margin-bottom: 24px" />
+            <div style="margin-block: 32px">
+              <h3
+                style="
+                  color: #fff3dd;
+                  font-family: Poppins;
+                  font-weight: 700;
+                  letter-spacing: normal;
+                  font-size: 24px;
+                  margin-bottom: 24px;
+                "
+              >
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                Nostrum, neque?
+              </h3>
+              <img
+                src="/test.jpeg"
+                alt="Foto della Suite Lavanda"
+                alt=""
+                style="
+                  width: 100%;
+                  height: auto;
+                  border-radius: 10px;
+                  margin-bottom: 20px;
+                "
+              />
+              <p
+                style="
+                  color: #fff3dd;
+                  font-family: Poppins;
+                  font-size: 16px;
+                  line-height: 150%;
+                "
+              >
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Tempora harum et ad aliquid reiciendis. Consectetur dicta
+                adipisci distinctio quisquam corrupti nesciunt voluptatum
+                architecto sint hic unde. Autem modi sequi sunt?
+              </p>
+            </div>
+          </div> -->
+
+          <div
+            class="div3"
+            style="
+              width: 25%;
+              background-color: #ab7657;
+              padding: 60px 40px;
+              color: #fff3dd;
+            "
+          >
+            <h2
+              style="
+                text-align: LEFT;
+                color: #fff3dd;
+                font-family: Poppins;
+                letter-spacing: 8px;
+                font-size: 16px;
+                margin-bottom: 24px;
+              "
+            >
+              INFORMAZIONI DI CONTATTO
+            </h2>
+
+            <div
+              style="
+                color: #fff3dd;
+                font-family: Poppins;
+                font-weight: 500;
+                letter-spacing: normal;
+                font-size: 18px;
+                margin-bottom: 24px;
+              "
+            >
+              <div
+                style="
+                  display: flex;
+                  gap: 8px;
+                  align-items: center;
+                  margin-bottom: 10px;
+                "
+              >
+                <div style="padding-right: 16px">
+                  <img src="/wifi.svg" alt="" width="24" height="24" style="" />
+                </div>
+                <div
+                  style="
+                    width: 1px;
+                    background-color: #fff3dd;
+                    height: -webkit-fill-available;
+                  "
+                ></div>
+                <p>B&B tartaRigo</p>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  gap: 8px;
+                  align-items: center;
+                  margin-bottom: 10px;
+                "
+              >
+                <div style="padding-right: 16px">
+                  <img src="/wifi.svg" alt="" width="24" height="24" style="" />
+                </div>
+                <div
+                  style="
+                    width: 1px;
+                    background-color: #fff3dd;
+                    height: -webkit-fill-available;
+                  "
+                ></div>
+                <p>333 90 30 272</p>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  gap: 8px;
+                  align-items: center;
+                  margin-bottom: 10px;
+                "
+              >
+                <div style="padding-right: 16px">
+                  <img src="/wifi.svg" alt="" width="24" height="24" style="" />
+                </div>
+                <div
+                  style="
+                    width: 1px;
+                    background-color: #fff3dd;
+                    height: -webkit-fill-available;
+                  "
+                ></div>
+                <p>via Arnmando Diaz, 19 - 00900 - Roma (RM)</p>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  gap: 8px;
+                  align-items: center;
+                  margin-bottom: 10px;
+                "
+              >
+                <div style="padding-right: 16px">
+                  <img src="/wifi.svg" alt="" width="24" height="24" style="" />
+                </div>
+                <div
+                  style="
+                    width: 1px;
+                    background-color: #5c3f2f;
+                    height: -webkit-fill-available;
+                  "
+                ></div>
+                <p>info@tartarigo.it</p>
+              </div>
+            </div>
+            <hr style="color: #fff3dd; margin-bottom: 24px" />
+            <h2
+              style="
+                text-align: LEFT;
+                color: #fff3dd;
+                font-family: Poppins;
+                letter-spacing: 8px;
+                font-size: 16px;
+                margin-bottom: 24px;
+              "
+            >
+              PRENOTAZIONE
+            </h2>
+
+            <div
+              style="
+                color: #fff3dd;
+                font-family: Poppins;
+                font-weight: 500;
+                letter-spacing: normal;
+                font-size: 18px;
+                margin-bottom: 24px;
+              "
+            >
+              <p>Chiama il numero <strong>3339030272</strong></p>
+              <p>Scrivi una mail a <strong>info@tartarigo.com</strong></p>
+              <p>O compila il form per verificare la disponibilità</p>
+            </div>
+            <hr style="color: #fff3dd; margin-bottom: 24px" />
+            <h2
+              style="
+                text-align: LEFT;
+                color: #fff3dd;
+                font-family: Poppins;
+                letter-spacing: 8px;
+                font-size: 16px;
+                margin-bottom: 24px;
+              "
+            >
+              ORARI D'APERTURA
+            </h2>
+            <div style="display: flex; gap: 40px">
+              <p
+                class="form-description"
+                style="
+                  color: #fff3dd;
+                  font-family: Poppins;
+                  font-weight: 500;
+                  letter-spacing: normal;
+                  letter-spacing: normal;
+                  font-size: 14px;
+                "
+              >
+                Lun - Dom
+              </p>
+              <p
+                class="form-description"
+                style="
+                  color: #fff3dd;
+                  font-family: Poppins;
+                  font-weight: 500;
+                  letter-spacing: normal;
+                  font-size: 14px;
+                "
+              >
+                08:00 - 20:00
+              </p>
+            </div>
+            <p
+              style="
+                color: #fff3dd;
+                font-family: Poppins;
+                font-weight: 500;
+                letter-spacing: normal;
+                letter-spacing: normal;
+                font-size: 14px;
+                margin-bottom: 24px;
+              "
+            >
+              **Siamo disponibili 24/7 per le emergenze.**
+            </p>
+            <hr style="color: #fff3dd; margin-bottom: 24px" />
+            <h2
+              style="
+                text-align: LEFT;
+                color: #fff3dd;
+                font-family: Poppins;
+                letter-spacing: 8px;
+                font-size: 16px;
+                margin-bottom: 24px;
+              "
+            >
+              INFO AGGIUNTIVE
+            </h2>
+
+            <div
+              style="
+                color: #fff3dd;
+                font-family: Poppins;
+                font-weight: 500;
+                letter-spacing: normal;
+                font-size: 18px;
+                margin-bottom: 24px;
+              "
+            >
+              <p>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nihil
+                dolores, eligendi aut sit mollitia architecto ex est tempore
+                esse cupiditate.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--  <div class="div5" style="padding: 40px; padding-top: 0"></div> -->
+      <div style="height: 50dvh">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4755.959028479826!2d12.504234641538691!3d38.01554227204258!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1319619807e42cbf%3A0x9b9d9c1f417c56b9!2sVia%20Nunzio%20Nasi%2C%2091100%20Trapani%20TP!5e1!3m2!1sen!2sit!4v1761143109332!5m2!1sen!2sit"
+          width="100%"
+          height="100%"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+
+      <section class="servizi">
+        <h2
+          style="
+            text-align: center;
+            color: #5c3f2f;
+            font-family: Poppins;
+            letter-spacing: 8px;
+            font-size: 16px;
+            margin-bottom: 16px;
+          "
+        >
+          TARIFFA
+        </h2>
+
+        <h2
+          style="
+            text-align: center;
+            color: #5c3f2f;
+            font-family: Poppins;
+            font-weight: 700;
+            letter-spacing: normal;
+            font-size: 60px;
+            margin-bottom: 40px;
+          "
+        >
+          CALCOLA TARIFFA
+        </h2>
+        <form
+          id="price-form"
+          aria-label="Seleziona il periodo di soggiorno"
+          style="
+            flex-direction: row;
+            padding: 40px;
+            border-radius: 10px;
+            justify-content: space-between;
+            gap: 5px;
+          "
+        >
+          <div>
+            <label for="checkin">Ospiti</label>
+            <input type="number" id="checkin" placeholder="1" required />
+          </div>
+          <div>
+            <label for="checkin">bamvini</label>
+            <input type="number" id="checkin" placeholder="1" required />
+          </div>
+          <div>
+            <label for="checkin">Check-in</label>
+            <input type="date" id="checkin" required />
+          </div>
+          <div>
+            <label for="checkout">Check-out</label>
+            <input type="date" id="checkout" required />
+          </div>
+          <button
+            style="margin-top: 24px; background-color: #5c3f2f; color: #fff3dd"
+          >
+            resetta
+          </button>
+          <button
+            style="margin-top: 24px; background-color: #5c3f2f; color: #fff3dd"
+          >
+            prenota ora
+          </button>
+        </form>
+        <table>
+          <thead>
+            <tr>
+              <th>Giorno</th>
+              <th>Data</th>
+              <th>Prezzo per notte</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- calendar -->
+            <!--     ${rows.join("")} -->
+          </tbody>
+          <tfoot>
+            <!--  <tr>
+              <td colspan="2"><strong>Totale soggiorno</strong></td>
+              <td class="price">€ ${total.toFixed(2)}</td>
+            </tr> -->
+          </tfoot>
+        </table>
+      </section>
+      <footer
+        style="
+          background-color: #5c3f2f;
+          padding: 80px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 32px;
+        "
+      >
+        <div class="container-log-title">
+          <div class="container-logo">
+            <img
+              src="/file.svg"
+              alt=""
+              width="96px"
+              height="96px"
+              style="
+                border-radius: 50px;
+                box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+              "
+            />
+          </div>
+          <div class="container-title">
+            <h1 style="font-style: oblique; font-size: 84px">
+              <b style="color: #f5cb9e">T</b>arta<b style="color: #f5cb9e">R</b
+              >igo
+            </h1>
+            <!--             <div
+              style="
+                height: 1px;
+
+                background-color: #f5cb9e;
+                margin-top: 3px;
+                margin-bottom: 4px;
+                width: -webkit-fill-available;
+                margin-left: 40px;
+                margin-right: 40px;
+              "
+            ></div>
+            <h2 style="font-size: 12px; font-family: Roboto">B&B Bologna</h2> -->
+          </div>
+        </div>
+        <div
+          style="
+            text-align: center;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            gap: 16px;
+            color: #fff3dd;
+            font-size: 18px;
+          "
+        >
+          <p>INDIRIZZO: via Pippo Diaz, 8, 91100, Trapani (TP)</p>
+          <p>E-MAIL: info@tartarigo_b&b.it | NR. CELLULARE: 338 123 4567</p>
+          <p>CIN: IT072036C100026381</p>
+          <button style="margin-top: 24px">prenota ora</button>
+        </div>
+      </footer>
+      <div style="background-color: #232323; padding: 20px 80px">
+        <p style="color: #fff; text-align: center">
+          ©2025 B&B Tartarigo - Tutti i diritti riservati - Powered by Nunzio
+          Basciano
+        </p>
+      </div>
+    </main>
+  </body>
+</html>

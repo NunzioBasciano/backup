@@ -1,0 +1,214 @@
+<div
+  class="marquee-footer"
+  role="complementary"
+  aria-labelledby="promo-announcement"
+  style="text-align: center"
+>
+  <div class="marquee">
+    <div class="marquee_text">
+      <a
+        alt="Promo solo online"
+        title="Promo solo online"
+        href="https://timbusiness.tim.it/fisso/internet/fibra-promo"
+        omniturecta="Home:message-bar-fibra:ict"
+      >
+        <ul class="marquee-content-primary">
+          <div>
+            <div class="to-messageBar__slide__text">
+              <div class="ta-tag ta-tag--editoriale ta-tag--bg-blue">
+                <span style="text-wrap: nowrap"> PROMO SOLO ONLINE </span>
+              </div>
+
+              <div
+                class="ta-paragraph ta-paragraph--body"
+                style="letter-spacing: 0"
+              >
+                <p>
+                  <strong>Fibra in sconto a 24,90€/mese: risparmi 300€</strong>
+                </p>
+              </div>
+
+              <div
+                class="ta-button -secondary at-element-click-tracking"
+                alt="Promo solo online"
+                title="Promo solo online"
+                href="https://timbusiness.tim.it/fisso/internet/fibra-promo"
+                target="_self"
+                omniturecta="HP:message-bar-fibra"
+              >
+                <span class="ta-button__txt">ACQUISTA ORA</span>
+
+                <span class="ta-button__icon">
+                  <svg
+                    class="ta-icon-svg ta-icon-svg__arrow_right_short"
+                    viewBox="0 0 35 35"
+                  >
+                    <use xlink:href="#arrow_right_short"></use>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </div>
+        </ul>
+      </a>
+    </div>
+  </div>
+</div>
+
+<style>
+  :root {
+    --marquee-padding: 0px;
+    --marquee-padding-negative: calc(var(--marquee-padding) * -1);
+  }
+
+  body {
+    margin: 0px;
+  }
+
+  .marquee {
+    white-space: nowrap;
+    overflow: hidden;
+    margin: 0 auto;
+    padding: 5px 0;
+  }
+
+  .marquee .marquee_text {
+    display: inline-block;
+    /* padding-left: 100%; */
+    /* animation: marquee 30s linear infinite; */
+    /*     animation: marquee_flip 210s linear infinite;
+    transform: translate3d(0, 0, 0) */
+  }
+
+  .marquee .marquee_text ul {
+    display: inline-flex;
+    font-size: 16px;
+    list-style-position: inside;
+    color: #122ac2;
+    cursor: pointer;
+  }
+
+  .marquee .ta-tag--bg-blue {
+    background-color: #122ac2;
+  }
+
+  .marquee .marquee_text ul.marquee-content-primary {
+    padding-left: 0px;
+  }
+
+  .marquee .marquee_text ul > li {
+    padding-inline: 7px;
+  }
+
+  .marquee-content-secondary {
+    position: absolute;
+    left: 0;
+    top: 0;
+    padding-left: var(--marquee-padding);
+  }
+
+  .marquee .to-messageBar__slide__text {
+    display: flex;
+    align-items: center;
+    margin: 0.5rem 0;
+    padding: 0 5rem;
+    gap: 1.6rem;
+  }
+
+  .marquee .to-messageBar__slide__text span {
+    display: block;
+  }
+
+  .marquee .to-messageBar__slide__text .ta-tag span {
+    color: #fff;
+  }
+
+  .marquee .ta-paragraph.ta-paragraph--body {
+    width: auto;
+  }
+
+  .marquee .to-messageBar__slide__text p strong {
+    font-size: 12px;
+  }
+
+  .marquee .ta-button.-secondary {
+    min-width: 0;
+    height: auto;
+    color: #122ac2 !important;
+    overflow: visible;
+  }
+
+  .marquee .ta-button.-secondary:after {
+    border: none !important;
+  }
+
+  .marquee .ta-button,
+  .marquee .ta-button__txt {
+    padding: 0;
+    font-size: 10px;
+  }
+
+  .marquee .ta-button__icon svg {
+    padding: 3px;
+    background: #122ac2;
+    border-radius: 50%;
+    fill: #fff;
+  }
+
+  @keyframes marquee_flip {
+    0% {
+      -webkit-transform: translate3d(0, 0, 0); /* Contenuto visibile subito */
+      transform: translate3d(0, 0, 0);
+    }
+    100% {
+      -webkit-transform: translate3d(
+        calc(-100% - var(--marquee-padding)),
+        0,
+        0
+      ); /* Contenuto esce a sinistra */
+      transform: translate3d(calc(-100% - var(--marquee-padding)), 0, 0);
+    }
+  }
+  @media (max-width: 768px) {
+    .marquee .to-messageBar__slide__text {
+      flex-direction: column;
+      gap: 8px;
+    }
+  }
+  @media (min-width: 48em) {
+    .marquee .to-messageBar__slide__text .ta-tag span {
+      font-size: 18px;
+    }
+
+    .marquee .to-messageBar__slide__text {
+      padding: 0 10rem;
+      margin: 1rem 0;
+    }
+
+    .marquee .to-messageBar__slide__text p strong {
+      font-size: 18px;
+    }
+
+    .marquee .ta-button__txt {
+      font-size: 18px;
+    }
+  }
+
+  @media (max-width: 47.99em) {
+    .ta-button__icon svg {
+      width: 1.6rem;
+      height: 1.6rem;
+    }
+  }
+</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+  $(document).ready(function () {
+    var marquee_width = $(".marquee-content-primary").width();
+    document.documentElement.style.setProperty(
+      "--marquee-padding",
+      marquee_width + "px"
+    );
+  });
+</script>

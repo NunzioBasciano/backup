@@ -1,0 +1,134 @@
+<div id="message-hp" role="region" aria-labelledby="promo-announcement-heading">
+  <div class="container-flex">
+    <h2 id="promo-announcement-heading" class="visually-hidden">
+      Annuncio Promozione black friday
+    </h2>
+
+    <div>
+      <span class="tag" aria-hidden="true">PROMO BLACK FRIDAY</span>
+      <span class="message mobile"> SAMSUNG da 6€/mese </span>
+    </div>
+
+    <span class="message desktop">
+      <strong class="" style="font-weight: 700">FUORI TUTTO SAMSUNG</strong>
+      a partire da 6€/mese
+    </span>
+
+    <a
+      href="https://timbusiness.tim.it/prodotti/smartphone/samsung"
+      target="_self"
+      omniturecta="home:promo_black_friday:scopri"
+    >
+      SCOPRI
+      <div class="arrow-container" aria-hidden="true">
+        <img src="/content/dam/flybu/elements/right-blue.svg" alt="" />
+      </div>
+    </a>
+  </div>
+</div>
+
+<style>
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+  }
+
+  #message-hp .mobile {
+    display: inline-flex;
+  }
+
+  #message-hp .desktop {
+    display: none;
+  }
+
+  @media (max-width: 767px) {
+    #message-hp .container-flex {
+      flex-direction: column;
+      align-items: center;
+    }
+    #message-hp .message {
+      font-size: 16px;
+    }
+  }
+  @media (min-width: 768px) {
+    #message-hp .desktop {
+      display: block;
+    }
+
+    #message-hp .mobile {
+      display: none;
+    }
+    #message-hp .message {
+      font-size: 18px;
+    }
+    #message-hp .container-flex {
+      align-items: baseline;
+    }
+  }
+  #message-hp {
+    background: #000;
+    display: flex;
+    justify-content: center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+
+  #message-hp .container-flex {
+    display: flex;
+    gap: 16px;
+    /*    align-items: center; */
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+  #message-hp .tag {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 18px;
+    color: #fff;
+    background-color: #dbf11e;
+    padding: 3px 4px;
+    border-radius: 4px;
+    color: #000;
+  }
+
+  #message-hp .message {
+    font-style: normal;
+    font-weight: 400;
+    line-height: 23px;
+    color: #fff;
+  }
+  #message-hp a {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20px;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  #message-hp .arrow-container {
+    background-color: #dbf11e;
+    padding: 5px;
+    border-radius: 50px;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease-in-out;
+  }
+  #message-hp .arrow-container:hover {
+    transform: scale(1.2);
+  }
+</style>

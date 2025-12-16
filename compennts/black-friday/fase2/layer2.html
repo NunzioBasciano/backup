@@ -1,0 +1,139 @@
+<script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // VerCop spacer
+    NodeList.prototype.forEach = Array.prototype.forEach;
+    var nodeList = document.querySelectorAll(
+      ".to-menu__level-2__lists ul li a"
+    );
+    nodeList.forEach(function (element) {
+      if (
+        element.textContent.toUpperCase().indexOf("VERIFICA COPERTURA") >= 0
+      ) {
+        element.style.marginTop = "3rem";
+      }
+      if (
+        element.textContent.toUpperCase().indexOf("SOLUZIONI SU MISURA") >= 0
+      ) {
+        console.log("colore");
+        element.style.color = "#DBF11E";
+      }
+    });
+  });
+  document.addEventListener("DOMContentLoaded", function () {
+    // VerCop spacer
+    const tagEl = document.getElementById("tag-black-friday");
+
+    tagEl.style.borderRadius = "4px";
+    tagEl.style.marginInline = "1px";
+  });
+</script>
+<script>
+  // Script per calcolo altezza header
+  document.addEventListener("readystatechange", (event) => {
+    if (document.readyState === "complete") {
+      const headerHeightNewStyles = document.createElement("style");
+
+      function setHeaderHeight() {
+        const header = document.querySelector(".to-header");
+        const headerHeight = header.offsetHeight;
+
+        document.head.prepend(headerHeightNewStyles);
+        headerHeightNewStyles.innerHTML =
+          ":root {" + "--headerHeight: " + headerHeight + "px;" + "}";
+      }
+
+      window.addEventListener("resize", setHeaderHeight);
+      setHeaderHeight();
+    }
+  });
+</script>
+<style>
+  .to-header.-scroll .to-header__pre-header,
+  .to-header-basic.-scroll .to-header__pre-header {
+    margin-top: calc(var(--preHearderHeight) * -1);
+  }
+
+  .tl-wrapper-rows {
+    padding-top: 10rem;
+    padding-top: var(--headerHeight);
+  }
+
+  @media (min-width: 48em) {
+    .tl-wrapper-rows {
+      padding-top: 10rem;
+      padding-top: var(--headerHeight);
+    }
+  }
+
+  @media (min-width: 80em) {
+    .tl-wrapper-rows {
+      padding-top: 12.8rem;
+      padding-top: var(--headerHeight);
+    }
+  }
+
+  .to-header.-scroll .to-header__pre-header,
+  .to-header-basic.-scroll .to-header__pre-header {
+    /* margin-top: -50px !important; */
+  }
+
+  @media (min-width: 80em) {
+    .to-herobanner .tm-bannersticky.-sticky:not(.snackbar) {
+      top: 115px !important;
+    }
+  }
+</style>
+
+<!-- Green Label Zero Emissioni -->
+<script>
+  document.addEventListener("DOMContentLoaded", (e) => {
+    const footElement = document.getElementsByClassName("to-footer__top")[0];
+    const labelEl = document.createElement("div");
+    labelEl.innerHTML = `
+                  <!-- Inizio Zero Emissioni -->
+                  <div class="messageBar parbase" role="main">
+                  <div
+                      class="to-messageBar"
+                      style="background-color: #fff; padding: 8px 0 8px 0"
+                  >
+                      <div class="to-messageBar__wrapper" style="">
+                      <div class="to-messageBar__body" style="margin: 0">
+                          <div class="swiper-container">
+                          <div class="swiper-wrapper" style="width: revert">
+                              <div
+                              class="swiper-slide to-messageBar__slide"
+                              style="
+                                  background-color: #fff;
+                                  color: #fff;
+                                  padding-left: calc(100vw / 36);
+                                  width: revert;
+                              "
+                              >
+                              <div
+                                  class="to-messageBar__slide__icon"
+                                  style="min-width: 120px; height: auto; aspect-ratio: 2.4 / 1; border: none"
+                              >
+                                  <a
+                                  href="https://www.reteclima.it/progetti/tim-carbon-neutrality-dei-siti-web-del-gruppo-tim-anno-2024/"
+                                  style="font-weight: 600"
+                                  rel="nofollow "
+                                  target="_blank"
+                                  alt="Decarbonizzazione ed emissioni zero TIMBusiness.it"
+                                  ><img
+                                      src="/content/dam/flybu/icone/SITO%20WEB_emissioni%20CO2e%20compensate_2024.png"
+                                      alt="Green Label Rete Clima - progetto di carbon off-setting in Brasile per neutralizzare le emissioni del sito TIM Business"
+                                  /></a>
+                              </div>
+                              </div>
+                          </div>
+                          </div>
+                          <div class="swiper-pagination"></div>
+                      </div>
+                      </div>
+                  </div>
+                  </div>
+                  <!-- Fine Zero Emissioni -->
+                  `;
+    footElement.insertAdjacentElement("beforebegin", labelEl);
+  });
+</script>

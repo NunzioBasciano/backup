@@ -1,0 +1,11 @@
+image: node:18
+
+stages:
+  - build
+
+build:
+  stage: build
+  script:
+    - node -v     # check versione
+    - npm ci
+    - npm run build

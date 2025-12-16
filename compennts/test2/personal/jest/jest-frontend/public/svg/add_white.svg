@@ -1,0 +1,13 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Add">
+<rect id="Rectangle 14" width="20" height="20" rx="10" fill="white"/>
+<g id="add">
+<mask id="mask0_238_7422" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="4" y="4" width="12" height="12">
+<rect id="Bounding box" x="4.11765" y="4.11816" width="11.7647" height="11.7647" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_238_7422)">
+<path id="add_2" d="M9.63235 10.3684H6.81372V9.63308H9.63235V6.81445H10.3676V9.63308H13.1862V10.3684H10.3676V13.187H9.63235V10.3684Z" fill="#212529"/>
+</g>
+</g>
+</g>
+</svg>

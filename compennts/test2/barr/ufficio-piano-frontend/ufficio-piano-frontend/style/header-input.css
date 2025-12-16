@@ -1,0 +1,35 @@
+header > .ant-input {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px !important;
+  letter-spacing: 0px;
+  line-height: 24px;
+  display: block;
+  padding: 0;
+  margin: 0;
+}
+.header > .anticon,
+.anticon-search {
+  width: 14px;
+  height: 14px;
+}
+.header > .ant-input-affix-wrapper {
+  width: 320px;
+}
+/* .header
+  > :where(.css-dev-only-do-not-override-1d4w9r2).ant-input-affix-wrapper
+  .ant-input-prefix {
+  margin-inline-end: 12.84px;
+} */
+
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-input {
+  line-height: 0;
+}
+
+.custom-password-input .ant-input-suffix {
+  margin-right: 0px;
+}
+header.ant-input-affix-wrapper span {
+  margin-right: 10px !important;
+}

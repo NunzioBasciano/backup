@@ -1,0 +1,27 @@
+.ant-modal-content {
+  padding: 30px !important;
+}
+
+.ant-modal-header {
+  margin-bottom: 30px !important;
+}
+
+.ant-modal-close {
+  display: none;
+}
+
+.ant-modal-title {
+  font-family: 'Space Grotesk';
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  line-height: 24px !important;
+  letter-spacing: -0.5px !important;
+  margin-bottom: 0px !important;
+  color: #22262e;
+}
+.ant-modal-footer {
+  display: none;
+}
+.ant-modal-footer > .ant-btn {
+  display: none;
+}

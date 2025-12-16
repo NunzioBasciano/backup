@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <section class="price-module" aria-labelledby="price-heading">
+      <div class="price-module-container" aria-describedby="details">
+        <h2 id="price-heading" class="sr-only">Offerta tariffaria</h2>
+        <!-- testo per gli screen reader -->
+        <div class="sr-only">
+          A partire da 45,00 euro al mese, una tantum 29 euro, prezzi IVA
+          esclusa.
+        </div>
+        <!-- aria-hidden true nasconde il div agli screen reader -->
+        <div aria-hidden="true">
+          <div class="note-top">a partire da</div>
+          <div class="price-line-through">39,90€ AL MESE</div>
+          <div class="price-center">
+            <strong class="price-center-left">45</strong>
+            <div class="price-center-right">
+              <strong class="price-center-right-cents">,00€</strong>
+              <div class="price-center-right-bottom">al mese</div>
+            </div>
+          </div>
+          <div class="price-bottom">
+            <div class="price-bottom-first-line">+ 29,00€ Una Tantum</div>
+
+            <div class="price-bottom-second-line">PREZZI IVA ESCLUSA</div>
+          </div>
+        </div>
+        <div class="sr-only" role="note" id="details">
+          Il prezzo indicato è da intendersi IVA esclusa.
+        </div>
+      </div>
+    </section>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      .price-module {
+        isolation: isolate;
+      }
+      .price-module-container {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+      .note-top {
+        font-size: 10px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        color: #000;
+        text-transform: uppercase;
+      }
+      .price-line-through {
+        font-size: 10px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 12px;
+        text-decoration-line: line-through;
+      }
+      .price-center {
+        display: flex;
+      }
+
+      .price-center-left {
+        font-size: 47px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 40px;
+      }
+
+      .price-center-right {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .price-center-right-cents {
+        font-size: 27px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 27px;
+        align-self: stretch;
+      }
+      .price-center-right-bottom {
+        font-size: 10px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 12px;
+        text-transform: uppercase;
+        align-self: stretch;
+      }
+      .price-bottom {
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 15px;
+      }
+      .price-bottom-first-line {
+        color: #122ac2;
+      }
+      .price-bottom-second-line {
+        text-transform: uppercase;
+      }
+      .sr-only {
+        position: absolute;
+        border: 0;
+        padding: 0;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        clip-path: inset(50%);
+      }
+    </style>
+  </body>
+</html>

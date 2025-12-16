@@ -1,0 +1,67 @@
+seo:
+  title: "Alcuni nostri progetti — BARR — Agile digital partner"
+  description: "Scopri alcuni progetti che abbiamo realizzato per i nostri clienti."
+hero:
+  title: "Alcuni nostri progetti"
+  description: "Scopri alcuni progetti che abbiamo realizzato per i nostri clienti."
+image: "/barr-digital-studio.jpg"
+projects:
+  grid:
+    - images: ["/projects/living-pantalica.jpg"]
+      sizes: ["680px"]
+      title: "Living Pantalica"
+      description: "Reimmaginare il patrimonio culturale attraverso una piattaforma accessibile e condivisa."
+      url: "/works/living-pantalica/"
+      event: "plausible-event-name=project-living-pantalica"
+    - images: ["/projects/foundasy.jpg"]
+      sizes: ["680px"]
+      title: "Foundasy"
+      description: "Reimmaginare la propria esperienza digitale attraverso un sito veloce e intuitivo."
+      url: "/works/foundasy/"
+      event: "plausible-event-name=project-foundasy"
+    - images: ["/projects/quvita.jpg"]
+      sizes: ["680px"]
+      title: "QuVita"
+      description: "Rivoluzionare il settore della salute con un’app dedicata."
+      url: "/works/quvita/"
+      event: "plausible-event-name=project-quvita"
+    - images: ["/projects/hoop.jpg"]
+      sizes: ["680px"]
+      title: "Hoop"
+      description: "Innovare il processo di avvio di un’impresa con un nuovo sito."
+      url: "/works/hoop/"
+      event: "plausible-event-name=project-hoop"
+    - images: ["/projects/privategpt.jpg"]
+      sizes: ["680px"]
+      title: "PrivateGPT"
+      description: "Un modello linguistico innovativo che interpreta i tuoi dati in modo sicuro."
+      url: "/works/privategpt/"
+      event: "plausible-event-name=project-privategpt"
+    - images: ["/projects/jest.jpg"]
+      sizes: ["680px"]
+      title: "Jest"
+      description: "Ripensare l’esperienza dei servizi con un nuovo prodotto digitale."
+      url: "/works/jest/"
+      event: "plausible-event-name=project-jest"
+    - images: ["/projects/farmaka.jpg"]
+      sizes: ["680px"]
+      title: "Farmaka"
+      description: "Migliorare l’esperienza utente per un’azienda farmaceutica che offre soluzioni innovative."
+      url: "/works/farmaka/"
+      event: "plausible-event-name=project-farmaka"
+    - images: ["/projects/despe.jpg"]
+      sizes: ["680px"]
+      title: "Despe"
+      description: "Un volto nuovo per un'azienda di consulenza ingegneristica, smantellamento e bonifica."
+      url: "/works/despe/"
+      event: "plausible-event-name=project-despe"
+cta:
+  grid:
+    - title: "Sei pronto a innovare il tuo prodotto?"
+      description: "Collaboriamo insieme per trovare la migliore soluzione digitale che si adatta alle tue esigenze."
+      cta:
+        - {
+            label: "Contattaci",
+            link: "/contact",
+            event: "plausible-event-name=cta-single",
+          }

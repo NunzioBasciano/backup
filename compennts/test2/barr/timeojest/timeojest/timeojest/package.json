@@ -1,0 +1,40 @@
+{
+  "name": "timeojest",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@ant-design/v5-patch-for-react-19": "^1.0.3",
+    "@notionhq/client": "^2.2.16",
+    "antd": "^5.24.0",
+    "axios": "^1.8.1",
+    "date-holidays": "^3.23.22",
+    "firebase": "^11.3.1",
+    "firebase-admin": "^13.1.0",
+    "js-cookie": "^3.0.5",
+    "next": "15.1.7",
+    "next-firebase-auth-edge": "^1.9.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-firebase-hooks": "^5.1.1",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@svgr/webpack": "^8.1.0",
+    "@types/js-cookie": "^3.0.6",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.1.7",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}

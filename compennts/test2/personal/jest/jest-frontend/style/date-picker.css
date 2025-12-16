@@ -1,0 +1,58 @@
+.react-date-picker__wrapper {
+  border: 1px solid var(--grey-blue) !important;
+  border-radius: 4px;
+  padding: 6px 30px 6px 5px;
+  flex-direction: row-reverse;
+  align-items: center;
+}
+
+.react-date-picker__wrapper[data-error="true"] {
+  border: 1px solid var(red) !important;
+}
+
+.react-date-picker__clear-button {
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.react-date-picker__calendar-button {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.react-date-picker--disabled {
+  background-color: #f5f5f5;
+}
+
+.react-calendar {
+  border: 1px solid var(--grey-blue) !important;
+  border-radius: 4px;
+  transform: translateY(2px);
+  padding: 10px;
+}
+
+.react-calendar__tile {
+  border-radius: 4px;
+}
+.react-calendar__tile:enabled:hover {
+  background-color: var(--grey-blue);
+}
+
+.react-calendar__navigation__label,
+.react-calendar__navigation__arrow {
+  border-radius: 4px;
+  margin: 0 5px !important;
+}
+
+.react-calendar__tile--active {
+  background-color: var(--violet);
+}
+
+.react-calendar__tile--active:enabled:hover {
+  background-color: var(--violet);
+}
+
+abbr {
+  text-decoration: none;
+}

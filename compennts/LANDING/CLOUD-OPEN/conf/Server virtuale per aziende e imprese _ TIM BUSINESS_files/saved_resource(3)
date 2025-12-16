@@ -1,0 +1,699 @@
+window.Adform.Tracking.TrackingPointId = 170254193;
+window.Adform.Tracking.TrackingPointName = "timbusiness.it:landing:tim-virtual-server2";
+Adform.Tracking.CreateIframeElement("https://track.adform.net/serving/container/?pm=554155&lid=170254193&ctype=0&media=0&PageName=timbusiness.it%3alanding%3atim-virtual-server2&rnd=1476519373&cpref=&loc=https%3a%2f%2ftimbusiness.tim.it%2flanding%2ftim-virtual-server2%3fwcmmode%3ddisabled", null, {"__ADFUID__":"-7592675210862623355","__ADFSV5__":"","${GDPR}":"1","${GDPR_CONSENT_755}":"CQYMcTAQYMcTAAcABBITB9FsAP_gAEPgAAYgLPtR_G__bWlr-T73afpkeYxP99hr7sQxBgbJk24FzLvW_JwSx2E5NAzatqIKmRIAu3TBIQNlHJDURVCgKIgVryDMaEyUoTNKJ6BkiBMRI2JYCFxvm4pjeQCY5vr99lc1mB-N7dr82dzyy4hHn3a5_2S1WJCdIYetDfn8ZBKT-9IEd_x8v4v4_F7pE2-eS1n_pGvp6D9-YlM_dBmx9_baffzPn_frk_e7X_vf_n37v843H77v__gs8ACYaFRBGWRACESgYAQIAFBWEAFAgCAABIGiAgBMGBTkDABdYTIAQAoABggBAACDAAEAAAkACEQAUAEAgAAgECgADAAgCAgAYGAAMAFiIBAACA6BimBBAIFgAkZlUGmBKAAkEBLZUIJAECCuEIRZ4BBAiJgoAAAQACgIAAHgsBCSQErEggC4gmgAAIAAAogQIEUjZgCCgM0WgvBk-jI0wDB8wTJKZBkATBGRkmxCb8Jh4pCiEAAA.f_wACHwAAAAA"});try{
+/*
+<script type="text/javascript" src="//cdn.tradelab.fr/tag/76bdafcc90.js"></script>
+*/
+/*<img height='1' width='1' border='0' alt='' src='https://aax-eu.amazon-adsystem.com/s/iui3?d=forester-did&ex-fargs=%3Fid%3D5d74bd0e-8020-fca5-abc8-01d11ce16126%26type%3D46%26m%3D35691&ex-fch=416613&ex-src=www.impresasemplice.it&ex-hargs=v%3D1.0%3Bc%3D9133812194799%3Bp%3D5D74BD0E-8020-FCA5-ABC8-01D11CE16126' />
+*/
+/*
+<img height='1' width='1' border='0' alt='' src='https://aax-eu.amazon-adsystem.com/s/iui3?d=forester-did&ex-fargs=%3Fid%3Dd9ae0d2a-e89c-9f47-d747-1d5b5f46745a%26type%3DUNKNOWN%26m%3D35691&ex-fch=416613&ex-src=www.impresasemplice.it&ex-hargs=v%3D1.0%3Bc%3D9133812194799%3Bp%3DD9AE0D2A-E89C-9F47-D747-1D5B5F46745A' />
+*/
+/*
+<!-- Adform Tracking Code BEGIN -->
+<script type="text/javascript">
+    window._adftrack = Array.isArray(window._adftrack) ? window._adftrack : (window._adftrack ? [window._adftrack] : []);
+    window._adftrack.push({
+        pm: 728246,
+        divider: encodeURIComponent('|'),
+        pagename: encodeURIComponent('ALL TRAFFIC')
+    });
+    (function () { var s = document.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = 'https://track.adform.net/serving/scripts/trackpoint/async/'; var x = document.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x); })();
+
+</script>
+<noscript>
+    <p style="margin:0;padding:0;border:0;">
+        <img src="https://track.adform.net/Serving/TrackPoint/?pm=728246&ADFPageName=ALL%20TRAFFIC&ADFdivider=|" width="1" height="1" alt="" />
+    </p>
+</noscript>
+<!-- Adform Tracking Code END -->
+*/
+/*(function () {
+
+	(function () { var adfScript = document.createElement('script'); adfScript.src = '//dmp.adform.net/audiencetag/adformat.js'; adfScript.onload = retrieve_segments; document.head.appendChild(adfScript); })();
+
+	function retrieve_segments() {
+		window.AdformAT = window.AdformAT || (function (q, fn) { fn = function () { q.push([].slice.call(arguments)); return fn }; fn.q = q; return fn })([]);
+		var token = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJBZGZvcm0uRE1QLkNsYWltczo6RGF0YVByb3ZpZGVycyI6IlsxMDI5NV0iLCJpc3MiOiJkbXAtYXBpLmFkZm9ybS5jb20iLCJhdWQiOiJhdWRpZW5jZV90YWdfY29uc3VtZXJfdjEiLCJleHAiOjE4ODkwMDYwMTksIm5iZiI6MTU3MzY0NTk1OX0.UojK3DHIKL2L7CEDUMggIK5owXQvVGdxM1RdCgbVrr8";	// token obtained from Audience Base
+		AdformAT("init", token);
+		AdformAT("cookieSegments", function (status, response) { // process response
+
+			if (JSON.stringify(response).indexOf('LAL Mobile MNP') > -1) {
+				!function (f, b, e, v, n, t, s) {
+					if (f.fbq) return; n = f.fbq = function () {
+						n.callMethod ?
+							n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+					};
+					if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+					n.queue = []; t = b.createElement(e); t.async = !0;
+					t.src = v; s = b.getElementsByTagName(e)[0];
+					s.parentNode.insertBefore(t, s)
+				}(window, document, 'script',
+					'https://connect.facebook.net/en_US/fbevents.js');
+				fbq('init', '2769256646625739');
+				fbq('track', 'PageView');
+			} else if (JSON.stringify(response).indexOf('ProfessionistiMobileMNP') > -1) {
+				!function (f, b, e, v, n, t, s) {
+					if (f.fbq) return; n = f.fbq = function () {
+						n.callMethod ?
+							n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+					};
+					if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+					n.queue = []; t = b.createElement(e); t.async = !0;
+					t.src = v; s = b.getElementsByTagName(e)[0];
+					s.parentNode.insertBefore(t, s)
+				}(window, document, 'script',
+					'https://connect.facebook.net/en_US/fbevents.js');
+				fbq('init', '1051191475323424');
+				fbq('track', 'PageView');
+			} else if (JSON.stringify(response).indexOf('LAL Area Privata') > -1) {
+				!function (f, b, e, v, n, t, s) {
+					if (f.fbq) return; n = f.fbq = function () {
+						n.callMethod ?
+							n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+					};
+					if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+					n.queue = []; t = b.createElement(e); t.async = !0;
+					t.src = v; s = b.getElementsByTagName(e)[0];
+					s.parentNode.insertBefore(t, s)
+				}(window, document, 'script',
+					'https://connect.facebook.net/en_US/fbevents.js');
+				fbq('init', '3037165403173514');
+				fbq('track', 'PageView');
+			} else if (JSON.stringify(response).indexOf('LAL Prodotti Fisso') > -1) {
+				!function (f, b, e, v, n, t, s) {
+					if (f.fbq) return; n = f.fbq = function () {
+						n.callMethod ?
+							n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+					};
+					if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+					n.queue = []; t = b.createElement(e); t.async = !0;
+					t.src = v; s = b.getElementsByTagName(e)[0];
+					s.parentNode.insertBefore(t, s)
+				}(window, document, 'script',
+					'https://connect.facebook.net/en_US/fbevents.js');
+				fbq('init', '807293750029221');
+				fbq('track', 'PageView');
+			}
+		});
+	};
+})();*/
+/*(function () {
+
+	(function () { var adfScript = document.createElement('script'); adfScript.src = '//dmp.adform.net/audiencetag/adformat.js'; adfScript.onload = retrieve_segments; document.head.appendChild(adfScript); })();
+
+	function retrieve_segments() {
+		window.AdformAT = window.AdformAT || (function (q, fn) { fn = function () { q.push([].slice.call(arguments)); return fn }; fn.q = q; return fn })([]);
+		var token = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJBZGZvcm0uRE1QLkNsYWltczo6RGF0YVByb3ZpZGVycyI6IlsxMDI5NV0iLCJpc3MiOiJkbXAtYXBpLmFkZm9ybS5jb20iLCJhdWQiOiJhdWRpZW5jZV90YWdfY29uc3VtZXJfdjEiLCJleHAiOjE4ODkwMDYwMTksIm5iZiI6MTU3MzY0NTk1OX0.UojK3DHIKL2L7CEDUMggIK5owXQvVGdxM1RdCgbVrr8";	// token obtained from Audience Base
+		AdformAT("init", token);
+		AdformAT("cookieSegments", function (status, response) { // process response
+
+			if (JSON.stringify(response).indexOf('LAL Mobile MNP') > -1) {
+				var adfScript = document.createElement('script');
+				adfScript.src = 'https://www.googletagmanager.com/gtag/js?id=AW-1038511007';
+				document.head.appendChild(adfScript);
+
+				window.dataLayer = window.dataLayer || [];
+				function gtag() { dataLayer.push(arguments); }
+				gtag('js', new Date());
+				gtag('config', 'AW-1038511007');
+
+				gtag('event', 'conversion', { 'send_to': 'AW-1038511007/pAP8CLru0eIBEJ_Xme8D' });
+			} else if (JSON.stringify(response).indexOf('ProfessionistiMobileMNP') > -1) {
+				var adfScript = document.createElement('script');
+				adfScript.src = 'https://www.googletagmanager.com/gtag/js?id=AW-1038511007';
+				document.head.appendChild(adfScript);
+
+				window.dataLayer = window.dataLayer || [];
+				function gtag() { dataLayer.push(arguments); }
+				gtag('js', new Date());
+				gtag('config', 'AW-1038511007');
+
+				gtag('event', 'conversion', { 'send_to': 'AW-1038511007/5DTlCInq4uIBEJ_Xme8D' });
+			} else if (JSON.stringify(response).indexOf('LAL Area Privata') > -1) {
+				var adfScript = document.createElement('script');
+				adfScript.src = 'https://www.googletagmanager.com/gtag/js?id=AW-1038511007';
+				document.head.appendChild(adfScript);
+
+				window.dataLayer = window.dataLayer || [];
+				function gtag() { dataLayer.push(arguments); }
+				gtag('js', new Date());
+				gtag('config', 'AW-1038511007');
+
+				gtag('event', 'conversion', { 'send_to': 'AW-1038511007/iV9lCL2Dx-IBEJ_Xme8D' });
+			} else if (JSON.stringify(response).indexOf('LAL Prodotti Fisso') > -1) {
+				var adfScript = document.createElement('script');
+				adfScript.src = 'https://www.googletagmanager.com/gtag/js?id=AW-1038511007';
+				document.head.appendChild(adfScript);
+
+				window.dataLayer = window.dataLayer || [];
+				function gtag() { dataLayer.push(arguments); }
+				gtag('js', new Date());
+				gtag('config', 'AW-1038511007');
+
+				gtag('event', 'conversion', { 'send_to': 'AW-1038511007/hDf4CIb20eIBEJ_Xme8D' });
+			}
+		});
+	};
+})();*/
+/*
+(function(){
+    
+	(function(){var adfScript = document.createElement('script');adfScript.src='//dmp.adform.net/audiencetag/adformat.js';adfScript.onload = retrieve_segments;document.head.appendChild(adfScript);})();
+
+	function retrieve_segments() {
+		window.AdformAT=window.AdformAT||(function(q,fn){fn=function(){q.push([].slice.call(arguments));return fn};fn.q=q;return fn})([]);
+		var token = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJBZGZvcm0uRE1QLkNsYWltczo6RGF0YVByb3ZpZGVycyI6IlsxMDM0MF0iLCJpc3MiOiJkbXAtYXBpLmFkZm9ybS5jb20iLCJhdWQiOiJhdWRpZW5jZV90YWdfY29uc3VtZXJfdjEiLCJleHAiOjE5MTg4MDY5ODksIm5iZiI6MTYwMzQ0NjkyOX0.YBtJCcRjx7qL2V5_8R21kdoRp0N-yZlYMNXoFVWsLbk";   // token obtained from Audience Base
+        AdformAT("init", token); 
+		AdformAT("cookieSegments", function (status, response) { // process response
+
+			if (JSON.stringify(response).indexOf('LAL Mobile MNP') > -1){
+				googlePixel_LAL_Mobile_MNP();
+				fbPixel_LAL_Mobile_MNP();
+				Bing_LAL_Mobile_MNP();
+			} else if (JSON.stringify(response).indexOf('ProfessionistiMobileMNP') > -1){
+				googlePixel_ProfessionistiMobileMNP();
+				fbPixel_ProfessionistiMobileMNP();
+				Bing_ProfessionistiMobileMNP();
+			} else if (JSON.stringify(response).indexOf('LAL Area Privata') > -1){
+				googlePixel_LAL_Area_Privata();
+				fbPixel_LAL_Area_Privata();
+				Bing_LAL_Area_Privata();
+			} else if (JSON.stringify(response).indexOf('LAL Prodotti Fisso') > -1){
+				googlePixel_LAL_Prodotti_Fisso();
+				fbPixel_LAL_Prodotti_Fisso();
+				Bing_LAL_Prodotti_Fisso();
+			}
+		});
+	};
+
+	function googlePixel_LAL_Mobile_MNP(){
+		(function(){var adfScript = document.createElement('script');adfScript.src='https://www.googletagmanager.com/gtag/js?id=AW-1038511007';
+		adfScript.onload = function(){
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'AW-1038511007');
+            gtag('event', 'conversion', { 'send_to': 'AW-1038511007/pAP8CLru0eIBEJ_Xme8D' });
+		}
+		document.head.appendChild(adfScript);
+		})();
+	};
+
+	function googlePixel_ProfessionistiMobileMNP(){
+		(function(){var adfScript = document.createElement('script');adfScript.src='https://www.googletagmanager.com/gtag/js?id=AW-1038511007';
+		adfScript.onload = function(){
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'AW-1038511007');
+			gtag('event', 'conversion', { 'send_to': 'AW-1038511007/5DTlCInq4uIBEJ_Xme8D' });
+		}
+		document.head.appendChild(adfScript);
+		})();
+	};
+	
+	function googlePixel_LAL_Area_Privata(){
+		(function(){var adfScript = document.createElement('script');adfScript.src='https://www.googletagmanager.com/gtag/js?id=AW-10385110072';
+		adfScript.onload = function(){
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'AW-1038511007');
+			gtag('event', 'conversion', { 'send_to': 'AW-1038511007/iV9lCL2Dx-IBEJ_Xme8D' });
+		}
+		document.head.appendChild(adfScript);
+		})();
+	};
+	
+	function googlePixel_LAL_Prodotti_Fisso(){
+		(function(){var adfScript = document.createElement('script');adfScript.src='https://www.googletagmanager.com/gtag/js?id=AW-1038511007';
+		adfScript.onload = function(){
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'AW-1038511007');
+			gtag('event', 'conversion', { 'send_to': 'AW-1038511007/hDf4CIb20eIBEJ_Xme8D' });
+		}
+		document.head.appendChild(adfScript);
+		})();
+	};
+	
+
+	function fbPixel_LAL_Mobile_MNP() {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+    	t.src=v;s=b.getElementsByTagName(e)[0];
+    	s.parentNode.insertBefore(t,s)}(window, document,'script',
+    	'https://connect.facebook.net/en_US/fbevents.js');
+    	fbq('init', '2769256646625739');
+        fbq('track', 'PageView');
+	};
+	
+    function fbPixel_ProfessionistiMobileMNP() {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1051191475323424');
+        fbq('track', 'PageView');
+	};
+	
+	function fbPixel_LAL_Area_Privata() {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '3037165403173514');
+        fbq('track', 'PageView');
+	};
+	
+	function fbPixel_LAL_Prodotti_Fisso() {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '807293750029221');
+        fbq('track', 'PageView');
+	};
+	function Bing_LAL_Mobile_MNP(){
+	    (function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:"17216668"};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=="loaded"&&s!=="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,"script","//bat.bing.com/bat.js","uetq");
+        window.uetq = window.uetq || [];
+        window.uetq.push('event', 'LAL_Mobile_MNP', {'event_category': 'audience', 'event_label': 'timbusiness', 'event_value': '1'});
+	};
+    function Bing_ProfessionistiMobileMNP(){
+        (function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:"17216668"};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=="loaded"&&s!=="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,"script","//bat.bing.com/bat.js","uetq");
+        window.uetq = window.uetq || [];
+        window.uetq.push('event', 'ProfessionistiMobileMNP', {'event_category': 'audience', 'event_label': 'timbusiness', 'event_value': '1'});
+    };
+    function Bing_LAL_Area_Privata(){
+        (function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:"17216668"};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=="loaded"&&s!=="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,"script","//bat.bing.com/bat.js","uetq");
+        window.uetq = window.uetq || [];
+        window.uetq.push('event', 'LAL_Area_Privata’', {'event_category': 'audience', 'event_label': 'timbusiness', 'event_value': '1'});
+    };
+    function Bing_LAL_Prodotti_Fisso(){
+        (function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:"17216668"};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=="loaded"&&s!=="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,"script","//bat.bing.com/bat.js","uetq");
+        window.uetq = window.uetq || [];
+
+        window.uetq.push('event', 'LAL_Prodotti_Fisso', {'event_category': 'audience', 'event_label': 'timbusiness', 'event_value': '1'});
+    };
+
+})();
+*/
+/*
+(function(){
+    
+	(function(){var adfScript = document.createElement('script');adfScript.src='//dmp.adform.net/audiencetag/adformat.js';adfScript.onload = retrieve_segments;document.head.appendChild(adfScript);})();
+
+	function retrieve_segments() {
+		window.AdformAT=window.AdformAT||(function(q,fn){fn=function(){q.push([].slice.call(arguments));return fn};fn.q=q;return fn})([]);
+		var token = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJBZGZvcm0uRE1QLkNsYWltczo6RGF0YVByb3ZpZGVycyI6IlsxMDM0MF0iLCJpc3MiOiJkbXAtYXBpLmFkZm9ybS5jb20iLCJhdWQiOiJhdWRpZW5jZV90YWdfY29uc3VtZXJfdjEiLCJleHAiOjE5MTg4MDY5ODksIm5iZiI6MTYwMzQ0NjkyOX0.YBtJCcRjx7qL2V5_8R21kdoRp0N-yZlYMNXoFVWsLbk";   // token obtained from Audience Base
+        AdformAT("init", token); 
+		AdformAT("cookieSegments", function (status, response) { // process response
+
+			if (JSON.stringify(response).indexOf('LAL Mobile MNP') > -1){
+				googlePixel_LAL_Mobile_MNP();
+				fbPixel_LAL_Mobile_MNP();
+				Bing_LAL_Mobile_MNP();
+			} else if (JSON.stringify(response).indexOf('ProfessionistiMobileMNP') > -1){
+				googlePixel_ProfessionistiMobileMNP();
+				fbPixel_ProfessionistiMobileMNP();
+				Bing_ProfessionistiMobileMNP();
+			} else if (JSON.stringify(response).indexOf('LAL Area Privata') > -1){
+				googlePixel_LAL_Area_Privata();
+				fbPixel_LAL_Area_Privata();
+				Bing_LAL_Area_Privata();
+			} else if (JSON.stringify(response).indexOf('LAL Prodotti Fisso') > -1){
+				googlePixel_LAL_Prodotti_Fisso();
+				fbPixel_LAL_Prodotti_Fisso();
+				Bing_LAL_Prodotti_Fisso();
+			} else if (JSON.stringify(response).indexOf('clienti fisso') > -1){
+				googlePixel_clienti_fisso();
+				fbPixel_clienti_fisso();
+				Bing_clienti_fisso();
+			} else if (JSON.stringify(response).indexOf('clienti mobile') > -1){
+				googlePixel_clienti_mobile();
+				fbPixel_clienti_mobile();
+				Bing_clienti_mobile();
+			} else if (JSON.stringify(response).indexOf('clienti convergente') > -1){
+				googlePixel_clienti_convergente();
+				fbPixel_clienti_convergente();
+				Bing_clienti_convergente();
+			}
+		});
+	};
+
+	function googlePixel_LAL_Mobile_MNP(){
+		(function(){var adfScript = document.createElement('script');adfScript.src='https://www.googletagmanager.com/gtag/js?id=AW-1038511007';
+		adfScript.onload = function(){
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'AW-1038511007');
+            gtag('event', 'conversion', { 'send_to': 'AW-1038511007/pAP8CLru0eIBEJ_Xme8D' });
+		}
+		document.head.appendChild(adfScript);
+		})();
+	};
+
+	function googlePixel_ProfessionistiMobileMNP(){
+		(function(){var adfScript = document.createElement('script');adfScript.src='https://www.googletagmanager.com/gtag/js?id=AW-1038511007';
+		adfScript.onload = function(){
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'AW-1038511007');
+			gtag('event', 'conversion', { 'send_to': 'AW-1038511007/5DTlCInq4uIBEJ_Xme8D' });
+		}
+		document.head.appendChild(adfScript);
+		})();
+	};
+	
+	function googlePixel_LAL_Area_Privata(){
+		(function(){var adfScript = document.createElement('script');adfScript.src='https://www.googletagmanager.com/gtag/js?id=AW-10385110072';
+		adfScript.onload = function(){
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'AW-1038511007');
+			gtag('event', 'conversion', { 'send_to': 'AW-1038511007/iV9lCL2Dx-IBEJ_Xme8D' });
+		}
+		document.head.appendChild(adfScript);
+		})();
+	};
+	
+	function googlePixel_LAL_Prodotti_Fisso(){
+		(function(){var adfScript = document.createElement('script');adfScript.src='https://www.googletagmanager.com/gtag/js?id=AW-1038511007';
+		adfScript.onload = function(){
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'AW-1038511007');
+			gtag('event', 'conversion', { 'send_to': 'AW-1038511007/hDf4CIb20eIBEJ_Xme8D' });
+		}
+		document.head.appendChild(adfScript);
+		})();
+	};
+	
+	function googlePixel_clienti_fisso(){
+		(function(){var adfScript = document.createElement('script');adfScript.src='https://www.googletagmanager.com/gtag/js?id=AW-1038511007';
+		adfScript.onload = function(){
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'AW-1038511007');
+			gtag('event', 'conversion', { 'send_to': 'AW-1038511007/fTLaCKbbxusBEJ_Xme8D' });
+		}
+		document.head.appendChild(adfScript);
+		})();
+	};
+		
+	function googlePixel_clienti_mobile(){
+		(function(){var adfScript = document.createElement('script');adfScript.src='https://www.googletagmanager.com/gtag/js?id=AW-1038511007';
+		adfScript.onload = function(){
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'AW-1038511007');
+			gtag('event', 'conversion', { 'send_to': 'AW-1038511007/__L6CMmctusBEJ_Xme8D' });
+		}
+		document.head.appendChild(adfScript);
+		})();
+	};
+			
+	function googlePixel_clienti_convergente(){
+		(function(){var adfScript = document.createElement('script');adfScript.src='https://www.googletagmanager.com/gtag/js?id=AW-1038511007';
+		adfScript.onload = function(){
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'AW-1038511007');
+			gtag('event', 'conversion', { 'send_to': 'AW-1038511007/VheWCPyZtusBEJ_Xme8D' });
+		}
+		document.head.appendChild(adfScript);
+		})();
+	};
+	
+
+	function fbPixel_LAL_Mobile_MNP() {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+    	t.src=v;s=b.getElementsByTagName(e)[0];
+    	s.parentNode.insertBefore(t,s)}(window, document,'script',
+    	'https://connect.facebook.net/en_US/fbevents.js');
+    	fbq('init', '2769256646625739');
+        fbq('track', 'PageView');
+	};
+	
+    function fbPixel_ProfessionistiMobileMNP() {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1051191475323424');
+        fbq('track', 'PageView');
+	};
+	
+	function fbPixel_LAL_Area_Privata() {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '3037165403173514');
+        fbq('track', 'PageView');
+	};
+	
+	function fbPixel_LAL_Prodotti_Fisso() {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '807293750029221');
+        fbq('track', 'PageView');
+	};
+
+	function fbPixel_clienti_fisso() {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '3529195460503893');
+        fbq('track', 'PageView');
+	};
+
+	function fbPixel_clienti_mobile() {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '390070875401476');
+        fbq('track', 'PageView');
+	};
+
+	function fbPixel_clienti_convergente() {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '211953507002792');
+        fbq('track', 'PageView');
+	};
+
+
+	function Bing_LAL_Mobile_MNP(){
+	    (function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:"17216668"};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=="loaded"&&s!=="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,"script","//bat.bing.com/bat.js","uetq");
+        window.uetq = window.uetq || [];
+        window.uetq.push('event', 'LAL_Mobile_MNP', {'event_category': 'audience', 'event_label': 'timbusiness', 'event_value': '1'});
+	};
+    function Bing_ProfessionistiMobileMNP(){
+        (function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:"17216668"};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=="loaded"&&s!=="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,"script","//bat.bing.com/bat.js","uetq");
+        window.uetq = window.uetq || [];
+        window.uetq.push('event', 'ProfessionistiMobileMNP', {'event_category': 'audience', 'event_label': 'timbusiness', 'event_value': '1'});
+    };
+    function Bing_LAL_Area_Privata(){
+        (function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:"17216668"};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=="loaded"&&s!=="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,"script","//bat.bing.com/bat.js","uetq");
+        window.uetq = window.uetq || [];
+        window.uetq.push('event', 'LAL_Area_Privata’', {'event_category': 'audience', 'event_label': 'timbusiness', 'event_value': '1'});
+    };
+    function Bing_LAL_Prodotti_Fisso(){
+        (function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:"17216668"};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=="loaded"&&s!=="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,"script","//bat.bing.com/bat.js","uetq");
+        window.uetq = window.uetq || [];
+
+        window.uetq.push('event', 'LAL_Prodotti_Fisso', {'event_category': 'audience', 'event_label': 'timbusiness', 'event_value': '1'});
+	};
+    function Bing_clienti_fisso(){
+        (function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:"17216668"};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=="loaded"&&s!=="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,"script","//bat.bing.com/bat.js","uetq");
+        window.uetq = window.uetq || [];
+
+        window.uetq.push('event', 'clienti_fisso', {'event_category': 'audience', 'event_label': 'timbusiness', 'event_value': '1'});
+    };
+    function Bing_clienti_mobile(){
+        (function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:"17216668"};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=="loaded"&&s!=="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,"script","//bat.bing.com/bat.js","uetq");
+        window.uetq = window.uetq || [];
+
+        window.uetq.push('event', 'clienti_mobile', {'event_category': 'audience', 'event_label': 'timbusiness', 'event_value': '1'});
+    };
+    function Bing_clienti_convergente(){
+        (function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:"17216668"};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=="loaded"&&s!=="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,"script","//bat.bing.com/bat.js","uetq");
+        window.uetq = window.uetq || [];
+
+        window.uetq.push('event', 'clienti_convergente', {'event_category': 'audience', 'event_label': 'timbusiness', 'event_value': '1'});
+    };
+
+})();
+*/
+/*
+if (!window.adfDoubleCheck) {
+    var adfScript = document.createElement('script');
+    adfScript.src = '//dmp.adform.net/audiencetag/adformat.js';
+    document.head.appendChild(adfScript);
+
+	var AdformAT = AdformAT || (function(q, fn) { fn = function() { q.push([].slice.call(arguments)); return fn };fn.q = q; return fn })([]);
+
+    var adfToken = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJBZGZvcm0uRE1QLkNsYWltczo6RGF0YVByb3ZpZGVycyI6IlsxMDM0MF0iLCJpc3MiOiJkbXAtYXBpLmFkZm9ybS5jb20iLCJhdWQiOiJhdWRpZW5jZV90YWdfY29uc3VtZXJfdjEiLCJleHAiOjE5NDI5MDY0MTksIm5iZiI6MTYyNzU0NjM1OX0.hP7yv9iokd5OkXPY6SMSotVhhbJNhZKw65SB3yRCWWM";
+    AdformAT("init", adfToken);
+    AdformAT("cookieSegments", function(status, response) {
+        var adfSegments = JSON.parse(response);
+        const SegmentList= [];
+        for (var i = 0; i < adfSegments.length; i++) {
+            //adfSegments[i].RefID;
+            console.log(adfSegments[i].RefID);
+            SegmentList.push(adfSegments[i].RefID);  
+        }
+        if(SegmentList.length > 0){
+        // const SegmentString = JSON.stringify(SegmentList.join()); METHOD BY UGNIUS
+        const SegmentString = SegmentList.join(",");
+
+        //Global site tag (gtag.js) - Google Ads: 1038511007 
+        var adfScript = document.createElement('script');
+        adfScript.src='https://www.googletagmanager.com/gtag/js?id=AW-1038511007';
+        document.head.appendChild(adfScript);
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+           gtag('js', new Date());
+
+          gtag('config', 'AW-1038511007');
+          gtag('event', 'page_view', {'send_to': 'AW-1038511007', 'DMP_AudienceID': SegmentString});
+
+
+        //Facebook Pixel Code 
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+       fbq('init', '967903890310776');
+       fbq('trackCustom', 'DMP_Audience', {'DMP_AudienceID': SegmentString});
+        }
+    });
+        window.adfDoubleCheck = true;
+};
+*/
+if (!window.adfDoubleCheck) {
+    var adfScript = document.createElement('script');
+    adfScript.src = '//dmp.adform.net/audiencetag/adformat.js';
+    document.head.appendChild(adfScript);
+
+	var AdformAT = AdformAT || (function(q, fn) { fn = function() { q.push([].slice.call(arguments)); return fn };fn.q = q; return fn })([]);
+
+    var adfToken = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJBZGZvcm0uRE1QLkNsYWltczo6RGF0YVByb3ZpZGVycyI6IlsxMDM0MF0iLCJpc3MiOiJkbXAtYXBpLmFkZm9ybS5jb20iLCJhdWQiOiJhdWRpZW5jZV90YWdfY29uc3VtZXJfdjEiLCJleHAiOjE5NDI5MDY0MTksIm5iZiI6MTYyNzU0NjM1OX0.hP7yv9iokd5OkXPY6SMSotVhhbJNhZKw65SB3yRCWWM";
+    AdformAT("init", adfToken);
+    AdformAT("cookieSegments", function(status, response) {
+        var adfSegments = JSON.parse(response);
+        const SegmentList= [];
+        for (var i = 0; i < adfSegments.length; i++) {
+            //adfSegments[i].RefID;
+            console.log(adfSegments[i].RefID);
+            SegmentList.push(adfSegments[i].RefID);  
+        }
+        if(SegmentList.length > 0){
+        // const SegmentString = JSON.stringify(SegmentList.join()); METHOD BY UGNIUS
+        const SegmentString = SegmentList.join(",");
+
+        //Global site tag (gtag.js) - Google Ads: 1038511007 
+        var adfScript = document.createElement('script');
+        adfScript.src='https://www.googletagmanager.com/gtag/js?id=AW-1038511007';
+        document.head.appendChild(adfScript);
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+           gtag('js', new Date());
+
+          gtag('config', 'AW-1038511007');
+          gtag('event', 'page_view', {'send_to': 'AW-1038511007', 'DMP_AudienceID': SegmentString});
+
+
+        //Facebook Pixel Code 
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+       fbq('init', '967903890310776');
+       fbq('trackCustom', 'DMP_Audience', {'DMP_AudienceID': SegmentString});
+
+       //BING Pixel
+       (function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:"17407453"};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=="loaded"&&s!=="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,"script","//bat.bing.com/bat.js","uetq");
+
+        window.uetq = window.uetq || [];
+        window.uetq.push('event', 'DMP_Audience', {'event_category': 'DMP_AudienceID', 'event_label': SegmentString, 'event_value': '0'});
+        }
+    });
+        window.adfDoubleCheck = true;
+};
+if("" != ""){
+new Image().src="https://dmp.adform.net/serving/cookie/match?partner_id=TIM_BUSINESS&AdNetwork=ADFORM&pm=554155&site_id=TIM_BUSINESS_ALL&party=1044&cid=";
+}
+var awMastertag = document.createElement("script");
+awMastertag.setAttribute("defer", "defer");
+awMastertag.src = "https://www.dwin1.com/113082.js";
+awMastertag.type = "text/javascript";
+document.getElementsByTagName("body")[0].appendChild(awMastertag);
+}catch(e){}

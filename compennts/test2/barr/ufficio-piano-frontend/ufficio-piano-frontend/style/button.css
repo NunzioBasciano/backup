@@ -1,0 +1,7 @@
+.ant-btn-variant-outlined,
+.ant-btn-variant-dashed {
+  border-color: #271485;
+}
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-btn {
+  height: unset;
+}

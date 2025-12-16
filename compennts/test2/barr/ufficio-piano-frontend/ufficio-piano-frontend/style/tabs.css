@@ -1,0 +1,74 @@
+.ant-tabs-nav-wrap {
+  margin-top: 0px;
+  width: 100%;
+}
+.ant-tabs-nav-list {
+  width: 100%;
+}
+.tabs-3 .ant-tabs-nav-list {
+  width: unset;
+}
+
+.ant-tabs-nav-list > div {
+  padding: 0 !important;
+  width: 100%;
+}
+.tabs-2 .ant-tabs-nav-list > div {
+  width: 50%;
+}
+.ant-tabs-tab-btn {
+  width: 100% !important;
+}
+.ant-tabs-ink-bar {
+  border: none !important;
+  height: 0px !important;
+}
+.ant-tabs-top > .ant-tabs-nav::before {
+  border-bottom: none;
+}
+
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-tabs
+  > .ant-tabs-nav
+  .ant-tabs-nav-wrap,
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-tabs
+  > div
+  > .ant-tabs-nav
+  .ant-tabs-nav-wrap {
+  overflow: unset;
+}
+
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-tabs-top > .ant-tabs-nav,
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-tabs-bottom > .ant-tabs-nav,
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-tabs-top
+  > div
+  > .ant-tabs-nav,
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-tabs-bottom
+  > div
+  > .ant-tabs-nav {
+  margin-bottom: 20px;
+}
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-tabs
+  .ant-tabs-tab
+  + .ant-tabs-tab {
+  margin: unset;
+}
+
+#voucher-tab-2 {
+  margin: 0 0 0 0;
+}
+
+#beneficiary-tab-2 {
+  margin: 0 0 0 20px;
+}
+
+#users-tab-2 {
+  margin: 0 20px 0 20px;
+}
+/* 
+.ant-tabs > .ant-tabs-nav .ant-tabs-nav-wrap .ant-tabs-nav-list {
+  gap: 20px !important;
+}
+ */
+#voucher .ant-tabs-nav-list {
+  gap: 20px !important;
+}

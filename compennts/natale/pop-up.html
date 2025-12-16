@@ -1,0 +1,542 @@
+<div
+  id="modale-retargeting"
+  class="tm-modal-overlay__overlay tm-modal-overlay--singletile -opened"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="modale-title"
+  aria-describedby="modale-desc"
+  js-modal-overlay-trigger-close
+>
+  <div class="tm-modal-overlay__container" style="height: auto">
+    <a
+      id="close-modal-retargeting"
+      role="button"
+      class="tm-modal-overlay__close-button"
+      js-modal-overlay-trigger-close
+      omniturecta="modal:pop_up_close"
+      aria-label="Chiudi modale"
+    >
+      <svg class="ta-icon-svg ta-icon-svg__close-big" viewBox="0 0 24 24">
+        <use xlink:href="#close-big"></use>
+      </svg>
+    </a>
+    <div class="tm-modal-overlay__content modal-card">
+      <header class="modal-card__header">
+        <p id="modale-title">Un’occasione da prendere al volo!</p>
+      </header>
+      <div class="modal-card__body" id="modale-desc">
+        <span class="modal-card__badge">promo solo online</span>
+
+        <div class="modal-card__title">
+          <h1>
+            FIBRA
+            <img
+              class="modal-card__title-icon"
+              src="//risorse.tim.it/content/dam/flybu/img/icone/technology/icon-fibra.svg"
+              alt="Icona Fibra FTTH"
+              width="14"
+              height="14"
+              loading="lazy"
+            />
+            <span>FINO A 2,5 GIGA</span>
+          </h1>
+        </div>
+
+        <ul class="modal-card__benefits" aria-label="Vantaggi inclusi">
+          <li class="feature-item">
+            <span class="feature-item__text"
+              >Navigazione illimitata con Fibra fino a 2,5 Giga</span
+            >
+          </li>
+          <li class="feature-item">
+            <span class="feature-item__text"
+              >Chiamate nazionali illimitate</span
+            >
+          </li>
+          <li class="feature-item">
+            <span class="feature-item__text">Assistenza</span>
+          </li>
+        </ul>
+
+        <section class="modal-card__plan" aria-label="Piano incluso">
+          <span>TIM FULL FIBRA</span>
+        </section>
+
+        <section class="price-module" aria-labelledby="price-heading">
+          <div class="price-module-container" aria-describedby="price-details">
+            <h2 id="price-heading" class="sr-only">Dettaglio prezzo</h2>
+            <div aria-hidden="true">
+              <p class="price-line-through">34,90€ AL MESE</p>
+              <div class="price-center">
+                <strong class="price-center-left">24</strong>
+                <div class="price-center-right">
+                  <strong class="price-center-right-cents">,90€</strong>
+                  <div class="price-center-right-bottom">
+                    AL MESE PER 12 MESI CON DOMICILIAZIONE E SCONTO TIM, POI
+                    29,90€/MESE
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="sr-only" id="price-details" role="note">
+              Il prezzo indicato è valido per i primi 12 mesi; successivamente
+              29,90 euro al mese con domiciliazione e sconto TIM.
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="cta-heading" class="modal-card__cta">
+          <h2 id="cta-heading" class="sr-only">Call to Action</h2>
+          <a
+            class="button-module -white-blue"
+            omniturecta="click_scopri_offerta"
+            href="https://timbusiness.tim.it/fisso/internet/fibra-promo"
+            target="_blank"
+            rel="noopener"
+            aria-label="Scopri l’offerta – si apre in scheda nuova"
+            aria-labelledby="cta-heading"
+          >
+            approfitta ora
+          </a>
+        </section>
+      </div>
+      <aside class="floating-box" aria-label="Vantaggi extra">
+        <span>MODEM WIFI INCLUSO + SCONTO TIM</span>
+        <span class="second-line">RISPARMI 300€</span>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<style>
+  :root {
+    --modal-blue-dark: #122ac2;
+    --modal-blue: #122ac2;
+    --modal-body-bg: #d0d4f3;
+    --modal-badge: #dbf11e;
+    --modal-highlight: #dbf11e;
+    --modal-text-primary: #000000;
+    --modal-font: "TIM Sans", "TIMSans";
+  }
+
+  #modale-retargeting {
+    font-family: var(--modal-font);
+    color: var(--modal-text-primary);
+  }
+
+  #modale-retargeting .tm-modal-overlay__container {
+    background-color: transparent;
+    width: 100%;
+    width: 529px;
+    padding: 0;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+  }
+
+  .modal-card {
+    background: transparent;
+    border: none;
+    border-radius: 40px;
+    overflow: visible;
+    position: relative;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .modal-card__header {
+    background: #0046ff;
+    border-radius: 40px 40px 0 0;
+    padding: 24px 40px;
+  }
+
+  .modal-card__header p {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 26px;
+    color: #fff;
+    text-transform: none;
+  }
+
+  .modal-card__body {
+    background: var(--modal-body-bg);
+    border-radius: 0 0 40px 40px;
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .modal-card__badge {
+    display: inline-flex;
+    align-self: flex-start;
+    padding: 3px 4px;
+    border-radius: 4px;
+    background: var(--modal-badge);
+    color: var(--modal-blue);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 18px;
+    text-transform: uppercase;
+  }
+
+  .modal-card__title {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .modal-card__title h1 {
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+    font-weight: 900;
+    line-height: 31px;
+    color: #000;
+    text-transform: uppercase;
+  }
+
+  .modal-card__title-icon {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+  }
+
+  .modal-card__benefits {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .feature-item {
+    position: relative;
+    display: flex;
+
+    gap: 8px;
+    padding-left: 26px;
+  }
+
+  .feature-item::before {
+    content: "";
+    display: block;
+    width: 0.8rem;
+    height: 1.2rem;
+    border-bottom: 2px solid #122ac2;
+    border-right: 2px solid #122ac2;
+    position: absolute;
+    left: 0.4rem;
+    /* top: 6px; */
+    transform: rotate(45deg);
+  }
+
+  .feature-item__text {
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 20px;
+    color: #000;
+  }
+
+  .modal-card__plan {
+    margin-top: 4px;
+    font-size: 16px;
+    font-weight: 900;
+    line-height: 20px;
+    color: #000;
+    text-transform: uppercase;
+  }
+
+  .price-module-container {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .price-line-through {
+    margin: 0;
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 12px;
+    color: #000;
+    text-decoration: line-through;
+  }
+
+  .price-center {
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .price-center-left {
+    font-size: 47px;
+    font-weight: 500;
+    line-height: 40px;
+    color: #000;
+  }
+
+  .price-center-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .price-center-right-cents {
+    font-size: 27px;
+    font-weight: 500;
+    line-height: 27px;
+    color: #000;
+  }
+
+  .price-center-right-bottom {
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 12px;
+    text-transform: uppercase;
+    color: #000;
+  }
+
+  .modal-card__cta {
+    display: flex;
+    margin-top: 8px;
+  }
+
+  .button-module {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 16px 32px;
+    border-radius: 14px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+  }
+
+  .-white-blue {
+    background: #122ac2;
+    color: #fff;
+    transition: background 0.2s ease;
+  }
+
+  .-white-blue:hover {
+    background: #081677;
+  }
+
+  .floating-box {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    width: 160px;
+    border-radius: 16px;
+    background: #001136;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    align-items: center;
+    text-align: center;
+    text-transform: uppercase;
+    transform: translate(50%, -50%);
+  }
+
+  .floating-box::after {
+    content: "";
+    position: absolute;
+    top: 12px;
+    right: -6px;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    background: rgba(0, 33, 195, 0.18);
+    filter: blur(14px);
+    z-index: -1;
+  }
+
+  .floating-box span {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 18px;
+  }
+
+  .floating-box .second-line {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--modal-highlight);
+    line-height: 23px;
+  }
+
+  .tm-modal-overlay__close-button {
+    position: absolute;
+    top: -2px;
+    right: -38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    /* background: rgba(0, 0, 0, 0.4); */
+    /*     border-radius: 50%; */
+    border: none;
+    padding: 0;
+  }
+
+  .tm-modal-overlay__close-button svg {
+    fill: #fff;
+    width: 24px;
+    height: 24px;
+  }
+
+  .tm-modal-overlay__close-button:hover {
+    cursor: pointer;
+    /* background: rgba(0, 0, 0, 0.55); */
+  }
+
+  .tm-modal-overlay__container {
+    max-height: calc(100vh - 96px);
+  }
+
+  .sr-only {
+    position: absolute;
+    border: 0;
+    padding: 0;
+    margin: -1px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  @media (max-width: 1023px) {
+    #modale-retargeting .tm-modal-overlay__container {
+      max-width: 92%;
+    }
+
+    .floating-box {
+      top: 128px;
+      right: 39px;
+
+      position: absolute;
+      width: 140px;
+      padding: 16px;
+      border-radius: 14px;
+    }
+    .floating-box::after {
+      top: 10px;
+      right: -4px;
+      filter: blur(12px);
+    }
+    .floating-box span {
+      font-size: 12px;
+      line-height: 16px;
+    }
+    .floating-box .second-line {
+      font-size: 12px;
+      line-height: 16px;
+      font-weight: 900;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .modal-card__header {
+      border-radius: 18px 18px 0 0;
+      padding: 16px;
+      text-align: center;
+    }
+
+    .modal-card__header p {
+      font-size: 18px;
+    }
+
+    .modal-card__body {
+      padding: 20px 16px 24px;
+      border-radius: 0 0 18px 18px;
+    }
+
+    .modal-card__badge {
+    }
+
+    .modal-card__title {
+      text-align: center;
+    }
+
+    .modal-card__title h1 {
+      font-size: 22px;
+      line-height: 1.3;
+    }
+
+    .modal-card__benefits {
+      gap: 12px;
+    }
+
+    .modal-card__benefits li {
+      font-size: 15px;
+    }
+
+    .price-center-left {
+      font-size: 40px;
+    }
+
+    .price-center-right-cents {
+      font-size: 24px;
+    }
+
+    .price-center-right-bottom,
+    .price-note {
+      font-size: 11px;
+    }
+
+    .modal-card__plan {
+      justify-content: center;
+      font-size: 14px;
+    }
+
+    .modal-card__cta a {
+      width: 100%;
+    }
+
+    .tm-modal-overlay__close-button {
+      top: -28px;
+      right: -4px;
+    }
+
+    .floating-box {
+      top: 240px;
+      /* right: -12px; */
+      width: 100px;
+      padding: 16px;
+    }
+    .floating-box span {
+      font-size: 10px;
+      line-height: 13px;
+    }
+    .floating-box .second-line {
+      font-size: 10px;
+      line-height: 13px;
+      font-weight: 900;
+    }
+    .floating-box::after {
+      top: 8px;
+      right: -3px;
+      filter: blur(10px);
+    }
+  }
+
+  #modale-retargeting.tm-modal-overlay--singletile .tm-modal-overlay__content {
+    overflow: visible; /* nessuna scrollbar interna */
+  }
+</style>

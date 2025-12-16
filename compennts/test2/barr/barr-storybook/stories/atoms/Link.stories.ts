@@ -1,0 +1,144 @@
+import type { Meta, StoryObj } from '@storybook/react';
+import { fn } from '@storybook/test';
+import { Link } from '@/components';
+
+// More on how to set up stories at: https://storybook.js.org/docs/writing-stories#default-export
+const meta = {
+  title: 'Atoms/Link',
+  component: Link,
+  parameters: {
+    // Optional parameter to center the component in the Canvas. More info: https://storybook.js.org/docs/configure/story-layout
+    layout: 'centered',
+  },
+  // This component will have an automatically generated Autodocs entry: https://storybook.js.org/docs/writing-docs/autodocs
+  tags: ['autodocs'],
+  // More on argTypes: https://storybook.js.org/docs/api/argtypes
+  argTypes: {},
+  // Use `fn` to spy on the onClick arg, which will appear in the actions panel once invoked: https://storybook.js.org/docs/essentials/actions#action-args
+  args: { onClick: fn() },
+} satisfies Meta<typeof Link>;
+
+export default meta;
+type Story = StoryObj<typeof meta>;
+
+// More on writing stories with args: https://storybook.js.org/docs/writing-stories/args
+export const Default: Story = {
+  args: {
+    children: 'Button',
+    link: {
+      type: 'internal',
+      internalLink: {
+        seo: {
+          seoSlug: '/',
+        },
+      },
+    },
+  },
+};
+
+export const Contained: Story = {
+  args: {
+    children: 'Button',
+    type: 'contained',
+    link: {
+      type: 'internal',
+      internalLink: {
+        seo: {
+          seoSlug: '/',
+        },
+      },
+    },
+  },
+};
+
+export const Outlined: Story = {
+  args: {
+    children: 'Button',
+    type: 'outlined',
+    link: {
+      type: 'internal',
+      internalLink: {
+        seo: {
+          seoSlug: '/',
+        },
+      },
+    },
+  },
+};
+
+export const Text: Story = {
+  args: {
+    children: 'Button',
+    type: 'text',
+    link: {
+      type: 'internal',
+      internalLink: {
+        seo: {
+          seoSlug: '/',
+        },
+      },
+    },
+  },
+};
+
+export const StyledLink: Story = {
+  args: {
+    children: 'Button',
+    type: 'link',
+    link: {
+      type: 'internal',
+      internalLink: {
+        seo: {
+          seoSlug: '/',
+        },
+      },
+    },
+  },
+};
+
+export const Small: Story = {
+  args: {
+    dimension: 'small',
+    children: 'Button',
+    type: 'contained',
+    link: {
+      type: 'internal',
+      internalLink: {
+        seo: {
+          seoSlug: '/',
+        },
+      },
+    },
+  },
+};
+
+export const Medium: Story = {
+  args: {
+    children: 'Button',
+    type: 'contained',
+    link: {
+      type: 'internal',
+      internalLink: {
+        seo: {
+          seoSlug: '/',
+        },
+      },
+    },
+  },
+};
+
+export const Large: Story = {
+  args: {
+    dimension: 'large',
+    children: 'Button',
+    type: 'contained',
+    link: {
+      type: 'internal',
+      internalLink: {
+        seo: {
+          seoSlug: '/',
+        },
+      },
+    },
+  },
+};

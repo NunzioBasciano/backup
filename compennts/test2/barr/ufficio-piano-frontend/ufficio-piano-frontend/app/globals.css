@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('../style/tabs.css');
+@import url('../style/modal.css');
+@import url('../style/select.css');
+@import url('../style/header-input.css');
+@import url('../style/checkbox.css');
+@import url('../style/button-text.css');
+@import url('../style/dropdown.css');
+@import url('../style/pagination.css');
+@import url('../style/input-group.css');
+@import url('../style/otp-input.css');
+@import url('../style/date-picker.css');
+@import url('../style/button.css');
+@import url('../style/input.css');
+
+body {
+  font-family: 'Inter', sans-serif;
+  height: 100dvh;
+}
+
+/* .ant-pagination .ant-pagination-options {
+  display: none;
+} */
+
+.request-div-droppable {
+  background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg' shape-rendering='crispEdges'%3e%3crect x='0.5' y='0.5' width='99.5%' height='99.5%' fill='none' stroke='%23D8CFFB' stroke-width='1' stroke-dasharray='10' stroke-linecap='square'/%3e%3c/svg%3e");
+}
+
+.ant-notification-notice-icon-success svg {
+  color: #52c41a !important;
+}

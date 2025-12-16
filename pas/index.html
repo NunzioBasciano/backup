@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+      * {
+        font-family: "Inter", sans-serif;
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        --primary-color: #white;
+        --secondary-color: #7a82ad;
+        --dark-gray: #474747;
+        --light-gray: #f7f7f7;
+        --text-color: #000;
+      }
+      body {
+        background: rgb(204, 204, 204);
+        width: 21cm;
+        height: 29.7cm;
+        margin: 0 auto;
+      }
+
+      page {
+        background: white;
+        margin: 0 auto;
+        display: block;
+      }
+
+      page[size="A4"] {
+        width: 21cm;
+        height: 29.7cm;
+      }
+
+      /* TITLE */
+      h1 {
+        font-size: 23px;
+        line-height: 25px;
+        font-weight: 200;
+        color: gray;
+      }
+
+      h2 {
+        font-size: 18px;
+        line-height: 20px;
+        font-weight: 500;
+        color: var(--text-color);
+        margin-bottom: 10px;
+      }
+      h3 {
+        font-size: 15px;
+        line-height: 15px;
+        font-weight: 500;
+        color: var(--secondary-color);
+        margin-bottom: 5px;
+      }
+
+      h4 {
+        font-size: 14px;
+        line-height: 15px;
+        font-weight: 500;
+        color: var(--text-color);
+        margin-bottom: 5px;
+      }
+
+      time {
+        font-weight: 500;
+      }
+
+      a,
+      a:hover,
+      a:focus,
+      a:active {
+        text-decoration: none;
+        font-style: normal;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+      }
+
+      .debug {
+        background: rgba(255, 0, 0, 0.1);
+        border: 1px solid red;
+      }
+
+      #profile-info {
+        line-height: 15px;
+      }
+
+      strong {
+        font-weight: 500;
+      }
+      /* FLEX */
+
+      .flex {
+        display: flex;
+      }
+
+      .flex-col {
+        flex-direction: column;
+      }
+
+      .item-center {
+        align-items: center;
+      }
+
+      .justify-between {
+        justify-content: space-between;
+      }
+
+      .justify-center {
+        justify-content: center;
+      }
+
+      .justify-end {
+        justify-content: flex-end;
+      }
+
+      /* TEXT COLOR */
+      .text-black {
+        color: var(--text-color);
+      }
+
+      .text-secondary {
+        color: var(--secondary-color);
+      }
+
+      /* FONT */
+      .text-xs {
+        font-size: 12px;
+      }
+
+      .leading-13 {
+        line-height: 13px;
+      }
+
+      /* WEIGHT */
+
+      .font-thin {
+        font-weight: 100;
+      }
+
+      .font-light {
+        font-weight: 300;
+      }
+
+      .font-extralight {
+        font-weight: 200;
+      }
+
+      .font-normal {
+        font-weight: 300;
+      }
+
+      .font-bold {
+        font-weight: 700;
+      }
+
+      /* GAP */
+      .gap-6 {
+        gap: 6px;
+      }
+
+      .gap-10 {
+        gap: 10px;
+      }
+      .gap-20 {
+        gap: 20px;
+      }
+      .gap-30 {
+        gap: 30px;
+      }
+
+      .uppercase {
+        text-transform: uppercase;
+      }
+    </style>
+  </head>
+  <body>
+    <page size="A4">
+      <header role="banner" aria-label="Informazioni di contatto e titolo">
+        <div
+          style="gap: 50px; padding: 20px"
+          class="flex justify-between item-center"
+        >
+          <!-- left side -->
+          <div class="flex flex-col" style="min-width: 200px">
+            <h1 class="text-black">
+              Nunzio
+              <b style="font-weight: 700; color: var(--text-color)">Basciano</b>
+            </h1>
+            <p class="text-secondary">Frontend Developer</p>
+            <div class="flex item-center gap-10">
+              <img role="img" aria-label="Luogo" src="/location.svg" />
+              <span class="text-xs leading-13" role="img" aria-label="Luogo">
+                Trapani (TP)</span
+              >
+            </div>
+          </div>
+          <!-- right side -->
+          <address style="display: block">
+            <ul
+              style="list-style: none; margin-right: 40px"
+              class="text-xs flex gap-20 font-light"
+            >
+              <div class="flex flex-col gap-10">
+                <li>
+                  <a href="tel:+393339030272" aria-label="Numero di telefono"
+                    ><img src="/phone.svg" alt="" /><span
+                      class="text-black leading-13"
+                      >+39 333 9030272</span
+                    ></a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="mailto:nunzio.basciano1988@gmail.com"
+                    aria-label="Indirizzo email"
+                  >
+                    <div
+                      class="flex item-center justify-center"
+                      style="
+                        width: 15px;
+                        height: 15px;
+                        background-color: var(--secondary-color);
+                        border-radius: 2px;
+                        margin-left: 0.5px;
+                      "
+                    >
+                      <img src="/mail.svg" alt="" />
+                    </div>
+                    <span class="text-black leading-13"
+                      >nunzio.basciano1988@gmail.com</span
+                    ></a
+                  >
+                </li>
+              </div>
+              <div class="flex flex-col gap-10">
+                <li>
+                  <a
+                    href="https://linkedin.com/in/nunzio-basciano"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Profilo LinkedIn"
+                    ><img src="/linkedin.svg" alt="" /><span
+                      class="text-black leading-13"
+                      >/nunzio-basciano</span
+                    ></a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://github.com/NunzioBasciano"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Profilo GitHub"
+                    ><img src="/github.svg" alt="" /><span
+                      class="text-black leading-13"
+                      >/NunzioBasciano</span
+                    ></a
+                  >
+                </li>
+              </div>
+            </ul>
+          </address>
+        </div>
+        <div
+          id="profile-info"
+          style="background-color: var(--dark-gray); color: white"
+          class="flex"
+        >
+          <img
+            src="/nunzio-basciano-ph.jpeg"
+            alt="Foto di Nunzio Basciano, Frontend Developer"
+            class="profile-photo"
+            width="237px"
+            height="auto"
+          />
+          <div
+            style="padding: 24px 32px; line-height: 16px; width: 100%"
+            class="text-xs font-normal flex justify-center item-center"
+            aria-label="Profilo personale"
+          >
+            <p style="font-size: 15px; line-height: 18px" class="">
+              Sono una persona <strong>meticolosa</strong> e
+              <strong>attenta ai dettagli</strong>, sempre pronta ad affrontare
+              nuove sfide con spirito <strong>proattivo</strong> e
+              <strong>curiosità</strong>. <br />
+              Come <strong>sviluppatore frontend</strong>, mi dedico con
+              passione alla creazione di interfacce utente intuitive e reattive.
+              Mi impegno nello scrivere un codice pulito e ben strutturato,
+              utilizzando le migliore pratiche di sviluppo. <br />
+              Mi impegno a
+              <strong>migliorare continuamente le mie competenze</strong> per
+              offrire soluzioni innovative e all'avanguardia, con l'obiettivo di
+              trasformare idee creative in esperienze digitali che soddisfino le
+              esigenze degli utenti e superino le loro aspettative. <br />
+            </p>
+          </div>
+        </div>
+      </header>
+
+      <main role="main" class="flex text-xs font-light" style="height: 785px">
+        <aside
+          style="
+            padding: 20px;
+            min-width: 237px;
+            background-color: var(--light-gray);
+            min-height: 100%;
+          "
+          class=""
+        >
+          <!-- ISTRUZIONE -->
+          <section
+            aria-labelledby="education-heading"
+            style="padding-bottom: 20px"
+          >
+            <h2 class="uppercase">Istruzione</h2>
+
+            <div class="flex">
+              <time style="margin-right: 4px" datetime="2024">2024</time>
+              <div
+                style="
+                  background-color: black;
+                  width: 1px;
+                  height: auto;
+                  border-left: 1px solid black;
+                "
+              ></div>
+              <div
+                style="
+                  width: 3px;
+                  height: 11px;
+                  background-color: black;
+                  margin-right: 6px;
+                "
+              ></div>
+              <article style="padding-bottom: 10px">
+                <div>
+                  <h3>Frontend Coding Bootcamp</h3>
+                  <h4>Edgemony</h4>
+                  <p>HTML | CSS | Javascript | React.js | Next.js</p>
+                </div>
+              </article>
+            </div>
+            <div style="margin-left: 1px" class="flex">
+              <time style="margin-right: 3px" datetime="2007">2007</time>
+              <div
+                style="
+                  background-color: black;
+                  width: 1px;
+                  height: auto;
+                  border-left: 1px solid black;
+                "
+              ></div>
+              <div
+                style="
+                  width: 4px;
+                  height: 11px;
+                  background-color: black;
+                  margin-right: 6px;
+                "
+              ></div>
+              <article style="padding-bottom: 10px">
+                <div>
+                  <h3>Diploma di ragioniere e perito commerciale</h3>
+                  <h4>ITC "S.Calvino" - TP</h4>
+                  <p>Valutazione: <b>86/100</b></p>
+                </div>
+              </article>
+            </div>
+            <div class="flex">
+              <time style="margin-right: 4px" datetime="2005">2005</time>
+              <div
+                style="
+                  background-color: black;
+                  width: 1px;
+                  height: auto;
+                  border-left: 1px solid black;
+                "
+              ></div>
+              <div
+                style="
+                  width: 2px;
+                  height: 11px;
+                  background-color: black;
+                  margin-right: 6px;
+                "
+              ></div>
+              <article style="padding-bottom: 10px">
+                <div>
+                  <h3>ECDL</h3>
+                  <p>Hardware e Software</p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- HARD SKILLS -->
+          <section
+            style="padding-bottom: 20px"
+            aria-labelledby="hard-skills-heading"
+          >
+            <h2 class="uppercase">Hard Skills</h2>
+            <div class="flex gap-30">
+              <div>
+                <div class="flex">
+                  <div
+                    style="
+                      background-color: black;
+                      width: 1px;
+                      height: auto;
+                      border-left: 1px solid black;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      width: 3px;
+                      height: 11px;
+                      background-color: black;
+                      margin-right: 6px;
+                    "
+                  ></div>
+                  <article style="padding-bottom: 1px">
+                    <div>
+                      <p>HTML</p>
+                    </div>
+                  </article>
+                </div>
+                <div class="flex">
+                  <div
+                    style="
+                      background-color: black;
+                      width: 1px;
+                      height: auto;
+                      border-left: 1px solid black;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      width: 3px;
+                      height: 11px;
+                      background-color: black;
+                      margin-right: 6px;
+                    "
+                  ></div>
+                  <article style="padding-bottom: 1px">
+                    <div>
+                      <p>CSS</p>
+                    </div>
+                  </article>
+                </div>
+                <div class="flex">
+                  <div
+                    style="
+                      background-color: black;
+                      width: 1px;
+                      height: auto;
+                      border-left: 1px solid black;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      width: 3px;
+                      height: 11px;
+                      background-color: black;
+                      margin-right: 6px;
+                    "
+                  ></div>
+                  <article style="padding-bottom: 1px">
+                    <div>
+                      <p>javascript</p>
+                    </div>
+                  </article>
+                </div>
+                <div class="flex">
+                  <div
+                    style="
+                      background-color: black;
+                      width: 1px;
+                      height: auto;
+                      border-left: 1px solid black;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      width: 3px;
+                      height: 11px;
+                      background-color: black;
+                      margin-right: 6px;
+                    "
+                  ></div>
+                  <article style="padding-bottom: 1px">
+                    <div>
+                      <p>Typescript</p>
+                    </div>
+                  </article>
+                </div>
+                <div class="flex">
+                  <div
+                    style="
+                      background-color: black;
+                      width: 1px;
+                      height: auto;
+                      border-left: 1px solid black;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      width: 3px;
+                      height: 11px;
+                      background-color: black;
+                      margin-right: 6px;
+                    "
+                  ></div>
+                  <article style="padding-bottom: 1px">
+                    <div>
+                      <p>MongoDB</p>
+                    </div>
+                  </article>
+                </div>
+                <div class="flex">
+                  <div
+                    style="
+                      background-color: black;
+                      width: 1px;
+                      height: auto;
+                      border-left: 1px solid black;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      width: 3px;
+                      height: 11px;
+                      background-color: black;
+                      margin-right: 6px;
+                    "
+                  ></div>
+                  <article style="padding-bottom: 1px">
+                    <div>
+                      <p>Next Auth</p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div>
+                <div class="flex">
+                  <div
+                    style="
+                      background-color: black;
+                      width: 1px;
+                      height: auto;
+                      border-left: 1px solid black;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      width: 3px;
+                      height: 11px;
+                      background-color: black;
+                      margin-right: 6px;
+                    "
+                  ></div>
+                  <article style="padding-bottom: 1px">
+                    <div>
+                      <p>ReactJS</p>
+                    </div>
+                  </article>
+                </div>
+                <div class="flex">
+                  <div
+                    style="
+                      background-color: black;
+                      width: 1px;
+                      height: auto;
+                      border-left: 1px solid black;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      width: 3px;
+                      height: 11px;
+                      background-color: black;
+                      margin-right: 6px;
+                    "
+                  ></div>
+                  <article style="padding-bottom: 1px">
+                    <div>
+                      <p>Next.js</p>
+                    </div>
+                  </article>
+                </div>
+                <div class="flex">
+                  <div
+                    style="
+                      background-color: black;
+                      width: 1px;
+                      height: auto;
+                      border-left: 1px solid black;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      width: 3px;
+                      height: 11px;
+                      background-color: black;
+                      margin-right: 6px;
+                    "
+                  ></div>
+                  <article style="padding-bottom: 1px">
+                    <div>
+                      <p>Git</p>
+                    </div>
+                  </article>
+                </div>
+                <div class="flex">
+                  <div
+                    style="
+                      background-color: black;
+                      width: 1px;
+                      height: auto;
+                      border-left: 1px solid black;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      width: 3px;
+                      height: 11px;
+                      background-color: black;
+                      margin-right: 6px;
+                    "
+                  ></div>
+                  <article style="padding-bottom: 1px">
+                    <div>
+                      <p>NPM</p>
+                    </div>
+                  </article>
+                </div>
+                <div class="flex">
+                  <div
+                    style="
+                      background-color: black;
+                      width: 1px;
+                      height: auto;
+                      border-left: 1px solid black;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      width: 3px;
+                      height: 11px;
+                      background-color: black;
+                      margin-right: 6px;
+                    "
+                  ></div>
+                  <article style="padding-bottom: 1px">
+                    <div>
+                      <p>Postman</p>
+                    </div>
+                  </article>
+                </div>
+                <div class="flex">
+                  <div
+                    style="
+                      background-color: black;
+                      width: 1px;
+                      height: auto;
+                      border-left: 1px solid black;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      width: 3px;
+                      height: 11px;
+                      background-color: black;
+                      margin-right: 6px;
+                    "
+                  ></div>
+                  <article style="padding-bottom: 1px">
+                    <div>
+                      <p>Firebase Auth</p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SOFT SKILLS -->
+          <section
+            class="pb-20"
+            aria-labelledby="soft-skills-heading"
+            style="padding-bottom: 20px"
+          >
+            <h2 class="uppercase">Soft Skills</h2>
+
+            <article>
+              <h3>Problem Solving</h3>
+              <p>
+                Risoluzione proattiva criticità software, ottimizzando processi
+                e riducendo errori.
+              </p>
+              <!--               <p>
+                Identificazione proattiva e risoluzione di criticità in
+                software, ottimizzando i processi e riducendo gli errori
+                operativi.
+              </p> -->
+            </article>
+            <article>
+              <h3 style="margin-top: 10px">Teamwork</h3>
+              <p>Tramite l'esperienza di formazione, guida e lavoro in team.</p>
+            </article>
+            <article>
+              <h3 style="margin-top: 10px">Adattabilità</h3>
+              <!--   <p>
+                Rapida padronanza di nuovi software e ambienti di lavoro
+                dinamici, gestendo con successo compiti e responsabilità in
+                contesti diversi.
+              </p> -->
+              <p>
+                Padronanza rapida nuovi software e ambienti dinamici, gestendo
+                compiti e responsabilità.
+              </p>
+            </article>
+            <article>
+              <h3 style="margin-top: 10px">Attenzione ai Dettagli</h3>
+              <p>
+                Revisione scrupolosa documentazione e test per identificare
+                anomalie, assicurando alti standard qualitativi.
+              </p>
+            </article>
+          </section>
+        </aside>
+
+        <section style="padding: 20px" aria-labelledby="experience-heading">
+          <h2 class="uppercase">Esperienze Lavorative</h2>
+          <div class="flex">
+            <time
+              style="margin-right: 39.5px; min-width: fit-content"
+              datetime="2025"
+              >2025</time
+            >
+            <div
+              style="
+                background-color: black;
+                width: 1px;
+                height: auto;
+                border-left: 1px solid black;
+              "
+            ></div>
+            <div
+              style="
+                width: 6px;
+                height: 11px;
+                background-color: black;
+                margin-right: 6px;
+              "
+            ></div>
+            <article style="padding-bottom: 10px">
+              <div style="padding-left: 15px">
+                <h3>FRONTEND DEVELOPER</h3>
+                <h4>Barr digital - Sortino (SR) - (full time)</h4>
+                <ul style="padding-left: 20px">
+                  <li>
+                    <strong>Sviluppo Gestionale Interno</strong>: Realizzazione
+                    di un'applicazione interna in
+                    <strong>Next.js</strong> integrata con
+                    <strong>API Notion</strong> e <strong>Float</strong> per la
+                    gestione del personale e l'ottimizzazione dei processi
+                    amministrativi (<strong>fatturazione</strong>,
+                    <strong>documenti fiscali</strong>). Tecnologie:
+                    <strong>Firebase Auth</strong>,<strong> Ant Design</strong>,
+                    <strong>Postman</strong>, <strong>React</strong>,
+                    <strong>TypeScript</strong>.
+                  </li>
+                  <li>
+                    <strong>Piattaforma per la Pubblica Amministrazione</strong
+                    >: Sviluppo in <strong>Next.js</strong> (con
+                    <strong>Next Auth</strong>) di un sistema per la
+                    <strong>gestione delle risorse</strong> e l'<strong
+                      >emissione di voucher</strong
+                    >
+                    destinati a operatori comunali e cooperative per i servizi
+                    ai cittadini.
+                  </li>
+
+                  <li>
+                    <strong>Collaborazione TIM Business</strong>: Attività di
+                    sviluppo su <strong>area pubblica</strong> con
+                    <strong>CMS Adobe</strong> per il progetto
+                    <strong>TIM Business</strong>.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="flex">
+            <time
+              style="margin-right: 3px; min-width: fit-content"
+              datetime="2024-2024"
+              >2024-2024</time
+            >
+            <div
+              style="
+                background-color: black;
+                width: 1px;
+                height: auto;
+                border-left: 1px solid black;
+              "
+            ></div>
+            <div
+              style="
+                width: 7px;
+                height: 11px;
+                background-color: black;
+                margin-right: 6px;
+              "
+            ></div>
+            <article style="padding-bottom: 10px">
+              <div style="padding-left: 15px">
+                <h3>FRONTEND DEVELOPER</h3>
+                <h4>Edgemony (full time)</h4>
+                <p>
+                  <strong>Final Project:</strong> progettazione e sviluppo, di
+                  una web app per la gestione di eventi del territorio,
+                  ottimizzata per l'uso sia su mobile che desktop. La
+                  piattaforma include <strong>login e registrazione</strong> per
+                  utenti e amministratori, inserimento di eventi, gestione dei
+                  <strong>preferiti e prenotazioni</strong> con invio di email
+                  di conferma.
+                </p>
+                <ul style="padding-left: 20px">
+                  <li>
+                    Creazione di contenuti mediante <strong>AI Gemini</strong>.
+                  </li>
+                  <li>
+                    Analisi, implementazione e gestione di
+                    <strong>database non relazionale</strong>.
+                  </li>
+                  <li>
+                    Implementazione lato frontend di
+                    <strong>CRUD, filtri</strong> e
+                    <strong>paginazione</strong>.
+                  </li>
+                  <li>Lavoro in team con <strong>metodologia agile</strong></li>
+                  <li>
+                    <strong>Tecnologie:</strong> Next.js con TypeScript,
+                    Firebase, MongoDB e Tailwind.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+          <div class="flex">
+            <time
+              style="margin-right: 6px; min-width: fit-content"
+              datetime="2024-2024"
+              >2018-2024</time
+            >
+            <div
+              style="
+                background-color: black;
+                width: 1px;
+                height: auto;
+                border-left: 1px solid black;
+              "
+            ></div>
+            <div
+              style="
+                width: 2px;
+                height: 11px;
+                background-color: black;
+                margin-right: 6px;
+              "
+            ></div>
+            <article style="padding-bottom: 10px">
+              <div style="padding-left: 15px">
+                <h3 class="uppercase">
+                  Responsabile operativo e servizio clienti
+                </h3>
+                <h4>Antares sas di Martinez E. & co - Trapani - (full time)</h4>
+
+                <ul style="padding-left: 20px">
+                  <li>
+                    Gestione <strong>Zucchetti software:</strong> per carico e
+                    scarico merci.
+                  </li>
+                  <li>
+                    Gestione <strong>Marketplace platforms</strong> (Amazon,
+                    Ebay e propri ecommerce).
+                  </li>
+                  <li>
+                    <strong>Assistenza alla vendita</strong> online e diretta.
+                  </li>
+                  <li>
+                    <strong>Customer service</strong>, assistenza e risoluzione
+                    problematiche d'ordine.
+                  </li>
+                  <li>
+                    Elaborazione <strong>documenti fiscali</strong> (DDT,
+                    fatture e note di credito).
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+          <div class="flex">
+            <time
+              style="margin-right: 8px; min-width: fit-content"
+              datetime="2014-2018"
+              >2014-2018</time
+            >
+            <div
+              style="
+                background-color: black;
+                width: 1px;
+                height: auto;
+                border-left: 1px solid black;
+              "
+            ></div>
+            <div
+              style="
+                width: 2px;
+                height: 11px;
+                background-color: black;
+                margin-right: 6px;
+              "
+            ></div>
+            <article style="padding-bottom: 2px">
+              <div style="padding-left: 15px">
+                <h3 class="uppercase">Referent & Instructor</h3>
+                <h4>Amazon Italia logistica s.r.l. - Piacenza - (full time)</h4>
+                <p>
+                  <strong>Referent</strong> di sezione per la gestione dello
+                  <strong>sco-out</strong>:
+                </p>
+                <ul style="padding-left: 20px">
+                  <li>
+                    <strong>Disclocazione</strong> della merce
+                    <strong>no-sortable</strong> destinata ad altri siti Amazon.
+                  </li>
+                  <li>
+                    <strong>Gestione di un team</strong> di 10 addetti alla
+                    ricezione ed elaborazione merci.
+                  </li>
+                </ul>
+                <p><strong>Instructor</strong> di processo sco-out:</p>
+                <ul style="padding-left: 20px">
+                  <li>
+                    <strong>Formazione</strong> e
+                    <strong>onboarding</strong> del personale in ingresso sui
+                    temi di standard di sicurezza e qualità.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <footer style="margin-top: 10px" role="contentinfo">
+            <p>
+              Autorizzo il trattamento dei dati personali contenuti nel mio
+              curriculum vitae in base all’art. 13 del D.Lgs. 196/2003 e
+              dell’art. 13 GDPR 679/16.
+            </p>
+          </footer>
+        </section>
+      </main>
+    </page>
+    <!-- <page size="A4"> </page> -->
+  </body>
+</html>

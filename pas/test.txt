@@ -1,0 +1,1 @@
+Sviluppo Gestionale Interno: Realizzazione di un'applicazione interna in Next.js integrata con API Notion e Float per la gestione del personale e l'ottimizzazione dei processi amministrativi (fatturazione, documenti fiscali). Tecnologie: Firebase Auth, Ant Design, Postman, React, TypeScript.

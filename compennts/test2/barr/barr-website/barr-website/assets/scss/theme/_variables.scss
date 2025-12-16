@@ -1,0 +1,89 @@
+/** Variables **/
+$font-family-default: 'Söhne', sans-serif;
+
+$yellow:        rgba(#CCBFFF, 1);
+$black:         rgba(#1A1A1A, 1);
+$black-2:       rgba(#2A2A2A, 1);
+$grey:          rgba(#444444, 1);
+$grey-middle:   rgba(#d9d9d9, 1);
+$grey-middle-2: rgba(#CCCCCC, 1);
+$grey-middle-0: rgba(#969696, 1);
+$grey-light:    rgba(#f5f5f5, 1);
+$white:         rgba(#FFFFFF, 1);
+$blue:          rgba(#4800C3, 1);
+$cian:          rgba(#DDE5EC, 1);
+$grey-500:      rgba(#444444, 1);
+
+$border-radius: 8px;
+
+
+:root {
+
+  /** ------ TYPE ------- **/
+
+  /* Step -2: 12.64px → 14.22px */
+  --step--2: clamp(0.79rem, calc(0.76rem + 0.14vw), 0.89rem);
+
+  /* Step -1: 14.22px → 16.00px */
+  --step--1: clamp(0.89rem, calc(0.86rem + 0.16vw), 1.00rem);
+
+  /* Step 0: 16.00px → 18.00px */
+  --step-0: clamp(1.00rem, calc(0.96rem + 0.18vw), 1.13rem);
+
+  /* Step 1: 18.00px → 20.25px */
+  --step-1: clamp(1.13rem, calc(1.08rem + 0.20vw), 1.27rem);
+
+  /* Step 2: 20.25px → 22.78px */
+  --step-2: clamp(1.27rem, calc(1.22rem + 0.23vw), 1.42rem);
+
+  /* Step 3: 22.78px → 25.63px */
+  --step-3: clamp(1.42rem, calc(1.37rem + 0.26vw), 1.60rem);
+
+  /* Step 4: 25.63px → 28.83px */
+  --step-4: clamp(1.60rem, calc(1.54rem + 0.29vw), 1.80rem);
+
+  /* Step 5: 28.83px → 32.44px */
+  --step-5: clamp(1.80rem, calc(1.74rem + 0.33vw), 2.03rem);
+
+  /* Step 6: 32.44px → 36.49px */
+  --step-6: clamp(2.03rem, calc(1.95rem + 0.37vw), 2.28rem);
+
+  /* Step 7: 36.49px → 41.05px */
+  --step-7: clamp(2.28rem, calc(2.20rem + 0.41vw), 2.57rem);
+
+  /* Step 8: 41.05px → 46.18px */
+  --step-8: clamp(2.57rem, calc(2.47rem + 0.47vw), 2.89rem);
+
+  /* Step 9: 46.18px → 51.96px */
+  --step-9: clamp(2.89rem, calc(2.78rem + 0.53vw), 3.25rem);
+
+  /* Step 10: 51.96px → 58.45px */
+  --step-10: clamp(3.25rem, calc(3.13rem + 0.59vw), 3.65rem);
+
+  
+  /** ------ SPACE ------- **/
+
+  /* Space 2xs: 7px → 8px */
+  --space-2xs: clamp(0.44rem, calc(0.42rem + 0.09vw), 0.50rem);
+
+  /* Space xs: 14px → 16px */
+  --space-xs: clamp(0.88rem, calc(0.84rem + 0.18vw), 1.00rem);
+
+  /* Space s: 16px → 18px */
+  --space-s: clamp(1.00rem, calc(0.96rem + 0.18vw), 1.13rem);
+
+  /* Space m: 29px → 32px */
+  --space-m: clamp(1.81rem, calc(1.76rem + 0.27vw), 2.00rem);
+
+  /* Space l: 57px → 64px */
+  --space-l: clamp(3.56rem, calc(3.44rem + 0.64vw), 4.00rem);
+
+  /* Space xl: 80px → 90px */
+  --space-xl: clamp(5.00rem, calc(4.82rem + 0.91vw), 5.63rem);
+
+  /* Space 2xl: 106px → 120px */
+  --space-2xl: clamp(6.63rem, calc(6.37rem + 1.27vw), 7.50rem);
+  
+  /* Space 3xl: 192px → 216px */
+  --space-3xl: clamp(12.00rem, calc(11.56rem + 2.18vw), 13.50rem);
+}

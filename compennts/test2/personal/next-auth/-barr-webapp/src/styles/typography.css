@@ -1,0 +1,12 @@
+@theme inline {
+  /* h1 */
+  --text-h1-mobile: 60px;
+  --text-h1-mobile--line-height: 120%;
+  --text-h1-mobile--font-weight: 600;
+  --text-h1-desktop: 80px;
+  --text-h1-desktop--line-height: 120%;
+  --text-h1-desktop--font-weight: 600;
+}
+@utility t-h1 {
+  @apply text-h1-mobile lg:text-h1-desktop;
+}

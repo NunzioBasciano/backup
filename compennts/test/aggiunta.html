@@ -1,0 +1,121 @@
+<script>
+  window.addEventListener("load", () => {
+    const header = document.querySelector(".to-header");
+    const footerEl = document.querySelector(".riepilogo-offerta"); // se necessario
+
+    if (!header) {
+      console.warn("Elemento .to-header non trovato!");
+      return;
+    }
+
+    // crea o riusa <style> dinamico per top
+    let dynamicStyle = document.getElementById("dynamic-riepilogo-style");
+    if (!dynamicStyle) {
+      dynamicStyle = document.createElement("style");
+      dynamicStyle.id = "dynamic-riepilogo-style";
+      document.head.appendChild(dynamicStyle);
+    }
+
+    function aggiornaTop() {
+      const altezza = header.offsetHeight;
+      dynamicStyle.textContent = `.riepilogo-visible { top: ${altezza}px !important; background: #f6f6fd !important;}`;
+      console.log("✅ Top aggiornato per .riepilogo-visible:", altezza + "px");
+    }
+
+    aggiornaTop();
+    window.addEventListener("resize", aggiornaTop);
+
+    // 🔍 osserva receipt-panel per cambi di classe `.expanded`
+    const receiptPanel = document.querySelector(".receipt-panel");
+    if (receiptPanel) {
+      const observerReceipt = new MutationObserver((mutations) => {
+        for (const mutation of mutations) {
+          if (
+            mutation.type === "attributes" &&
+            mutation.attributeName === "class"
+          ) {
+            if (receiptPanel.classList.contains("expanded")) {
+              receiptPanel.style.setProperty(
+                "max-height",
+                "unset",
+                "important"
+              );
+
+              /* radius */
+
+              const summaryEL = document.getElementById("summary-box");
+              summaryEL.style.borderBottomLeftRadius = "0px";
+              summaryEL.style.borderBottomRightRadius = "0px";
+
+              console.log("✅ .expanded aggiunta ⇒ max-height: unset");
+            } else {
+              // opzionale: ripristina valore di default
+              receiptPanel.style.removeProperty("max-height");
+              console.log("↩️ .expanded rimossa ⇒ max-height rimosso");
+            }
+          }
+        }
+      });
+
+      observerReceipt.observe(receiptPanel, { attributes: true });
+    }
+
+    // opzionale: osserva anche footerEl per attivare aggiornamenti top
+    if (footerEl) {
+      const observerFooter = new MutationObserver((mutations) => {
+        for (const mutation of mutations) {
+          if (
+            mutation.type === "attributes" &&
+            mutation.attributeName === "class" &&
+            mutation.target.classList.contains("riepilogo-visible")
+          ) {
+            aggiornaTop();
+          }
+        }
+      });
+      observerFooter.observe(footerEl, { attributes: true });
+    }
+  });
+
+  function dynamicReceiptHeight() {
+    const header = document.querySelector(".to-header");
+    const expandSection = document.querySelector(
+      ".riepilogo-offerta__expand-section"
+    );
+    if (!header) return;
+
+    const receiptPanel = document.querySelector(".receipt-panel");
+    if (!receiptPanel) return;
+
+    const hHeader = header.offsetHeight;
+    const hExpand = expandSection?.offsetHeight || 0;
+    const calcValue = `calc(100dvh - ${hHeader + hExpand}px)`;
+
+    // Itera su tutti i fogli di stile della pagina
+    for (const sheet of document.styleSheets) {
+      try {
+        // Ogni stylesheet ha una lista di regole CSS
+        for (const rule of sheet.cssRules) {
+          if (rule.selectorText === ".receipt-panel.expanded") {
+            // Trovata la regola giusta 👉 modifico direttamente la proprietà
+            rule.style.setProperty("height", calcValue, "important");
+            rule.style.setProperty("max-height", "none", "important");
+            console.log(
+              "✅ Regola .receipt-panel.expanded aggiornata:",
+              calcValue
+            );
+
+            const bodyEL = document.getElementsByName("body");
+            bodyEL.setProperty("overflow", "hidden", "important");
+          }
+        }
+      } catch (error) {
+        // Alcuni stylesheet esterni (es. da CDN) non permettono accesso per CORS
+        console.warn("Impossibile accedere a uno stylesheet:", error);
+      }
+    }
+  }
+  window.addEventListener("load", () => {
+    dynamicReceiptHeight();
+  });
+</script>

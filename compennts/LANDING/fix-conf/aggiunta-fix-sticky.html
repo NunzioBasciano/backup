@@ -1,0 +1,51 @@
+<script>
+  // ------------------------------
+  // CTA con ancoraggio → scorri e mostra sticky
+  // ------------------------------
+
+  document.addEventListener("click", (e) => {
+    // Detect anchor links con href="#qualcosa"
+    const link = e.target.closest('a[href^="#"]');
+    if (!link) return;
+
+    const targetSelector = link.getAttribute("href");
+    if (!targetSelector || targetSelector === "#") return;
+
+    const targetEl = document.querySelector(targetSelector);
+    if (!targetEl) return;
+
+    // Evita il comportamento jump nativo
+    e.preventDefault();
+
+    // 🧭 Smooth scroll fino al target (compatibile con mobile)
+    targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+
+    // 💡 Dopo un piccolo delay, forza l'apertura della sticky bar
+    // (lasciamo il tempo al browser di terminare lo scroll)
+    setTimeout(() => {
+      if (typeof showStickyBar === "function") {
+        showStickyBar();
+      } else {
+        document.querySelector(".riepilogo-offerta")?.classList.add("visible");
+      }
+    }, 600); // 600ms ≈ tempo di fine scroll smooth
+  });
+</script>
+
+<style>
+  .tm-sku-card__check {
+    position: relative;
+  }
+  /* lo pseudo-elemento disegna il flag */
+  .tm-radiobuttons__radio:checked + .tm-sku-card .tm-sku-card__check::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 16px;
+    height: 12px;
+    background: no-repeat center/contain
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='12' viewBox='0 0 16 12' fill='none'><path fill-rule='evenodd' clip-rule='evenodd' d='M13.4351 0.707031L14.4957 1.76769L5.74467 10.5187L0.707031 5.48109L1.76769 4.42043L5.74467 8.39741L13.4351 0.707031Z' fill='white' stroke='white'/></svg>");
+  }
+</style>

@@ -1,0 +1,72 @@
+<div
+  class="tm-bannersticky tm-bannersticky--multi-button"
+  aria-label="Richiedi contatto"
+  style="display: none"
+>
+  <div class="tm-bannersticky__wrapper -opened">
+    <div class="tm-bannersticky__buttons">
+      <!--a class="ta-button -special" target="_self" aria-label="Back to top"
+                js-modal-overlay-trigger-open="modale-web-call-back" id="id_modale-web-call-back"
+                href="#modale-web-call-back">
+                <span class="ta-button__txt">Parla con l’operatore</span>
+            </a-->
+      <a
+        class="ta-button -special"
+        target="_self"
+        aria-label="Back to top"
+        omniturecta="Fibra_ict:banner_sticky:parla_con_operatore"
+        href="https://www.richiestetimbusiness.it/contatti/LD02107"
+      >
+        <span class="ta-button__txt">Richiedi contatto</span>
+      </a>
+      <p class="ta-paragraph">oppure Chiamaci gratis al numero</p>
+      <span class="phone-number"> 800.583.911 </span>
+    </div>
+  </div>
+</div>
+
+<style>
+  .tm-bannersticky.-sticky {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 5;
+  }
+
+  .tm-bannersticky__buttons {
+    align-items: center;
+    gap: 1.6rem;
+  }
+
+  .tm-bannersticky .phone-number {
+    color: #2cbe80;
+    font-size: 32px;
+    font-weight: 500;
+  }
+
+  @media (max-width: 80em) {
+    .tm-bannersticky .ta-paragraph,
+    .tm-bannersticky .phone-number {
+      display: none;
+    }
+
+    .tm-bannersticky {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 5;
+    }
+  }
+
+  @media (min-width: 80em) {
+    .tm-bannersticky:not(.tm-bannersticky--text-btts)
+      .tm-bannersticky__wrapper {
+      justify-content: center;
+    }
+    .tm-bannersticky.-sticky {
+      display: none;
+    }
+  }
+</style>

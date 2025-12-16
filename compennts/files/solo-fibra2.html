@@ -1,0 +1,130 @@
+<section id="modem-banner" aria-labelledby="modem-banner-title">
+  <div class="top-section">
+    <img
+      src="/content/dam/flybu/elements/App-my-tim-modem.svg"
+      alt="App my TIM modem"
+      width="48"
+      height="48"
+    />
+    <div>
+      <h2 id="modem-banner-title">App TIM MODEM</h2>
+      <p>Gestisci la tua rete wifi in modo semplice e sicuro</p>
+    </div>
+  </div>
+
+  <div class="bottom-section">
+    <div class="container-small">
+      <p class="bold">
+        WiFi più stabile e potente in ufficio? Scarica
+        <strong>l’App TIM MODEM</strong>, è gratis!
+      </p>
+      <div class="container-images">
+        <img
+          src="/content/dam/flybu/elements/Apple-Store.svg"
+          alt="Apple Store icon"
+        />
+        <img
+          src="/content/dam/flybu/elements/Google-Play.svg"
+          alt="Google Play icon"
+        />
+        <img src="/content/dam/flybu/elements/Huawei.svg" alt="Huawei icon" />
+      </div>
+    </div>
+
+    <div class="desktop">
+      <img
+        src="/content/dam/flybu/elements/modem_qr_code1_white.svg"
+        alt="qr code per scaricare l'App TIM MODEM "
+        width="100"
+        height="100"
+      />
+    </div>
+  </div>
+</section>
+<style>
+  #modem-banner {
+    padding: 40px 16px;
+    background: url(/content/dam/flybu/background/bg_dark_sx.webp) lightgray 50% /
+      cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    color: #fff;
+  }
+
+  #modem-banner .top-section {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  #modem-banner h2 {
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 45px;
+    margin-bottom: 8px;
+  }
+  #modem-banner p {
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 23px;
+  }
+  #modem-banner .bold {
+    font-weight: 400;
+    margin-bottom: 24px;
+  }
+  #modem-banner .bold strong {
+    font-weight: 700;
+  }
+  #modem-banner .container-images {
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+  }
+  #modem-banner .container-images img {
+    width: 95px;
+    height: 28px;
+  }
+  #modem-banner .desktop {
+    display: none;
+  }
+  @media (min-width: 768px) {
+    #modem-banner {
+      padding: 2.77777vw 8.3333vw;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      /*       gap: 70px; */
+    }
+    #modem-banner .top-section {
+      flex-direction: row;
+      align-items: center;
+      width: 60%;
+    }
+    #modem-banner .container-small {
+      min-width: 300px;
+      width: 300px;
+    }
+    #modem-banner .container-images img {
+      width: 85px;
+      height: 25px;
+    }
+    #modem-banner .bottom-section {
+      width: 40%;
+      display: flex;
+      /*     gap: 60px; */
+      align-items: center;
+      justify-content: space-between;
+    }
+    #modem-banner .bold {
+      margin-bottom: 12px;
+    }
+  }
+  @media (min-width: 1024px) {
+    #modem-banner .desktop {
+      display: block;
+    }
+  }
+</style>

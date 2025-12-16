@@ -1,0 +1,19 @@
+$base: 16;
+
+@function rem($pxval) {
+  @if not unitless($pxval) {
+    $pxval: strip-units($pxval);
+  }
+
+  @return calc((#{$pxval} / #{$base}) * 1rem);
+}
+
+@mixin fontsize( $fontsize, $lineheight, $fontweight: null ) {
+  font-size: $fontsize;
+	@if ($lineheight != auto) {
+    line-height: $lineheight;
+	}
+	@if ($fontweight) {
+		font-weight: $fontweight;
+	}
+}

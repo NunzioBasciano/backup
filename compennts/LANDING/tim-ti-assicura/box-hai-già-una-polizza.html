@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <section id="active-police">
+      <div class="active-police-left">
+        <h2 id="cta-heading-police">Hai già una polizza attiva?</h2>
+        <p>Accedi alla tua area riservata e gestisci la tua polizza.</p>
+      </div>
+      <div class="active-police-right">
+        <div aria-labelledby="cta-heading-police">
+          <a
+            class="button-module -white-blue"
+            omniturecta="tim_ti_assicura:accedi_area_riservata"
+            href=""
+            target="_blank"
+            aria-label="Accedi all'area riservata – si apre in una nuova scheda"
+            rel="noopener"
+          >
+            accedi all'area riservata
+          </a>
+        </div>
+      </div>
+    </section>
+    <style>
+      #active-police {
+        background-color: #d0d4f3;
+        isolation: isolate;
+        padding: 32px 16px;
+        color: #000;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+      }
+
+      #active-police .active-police-left {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+      }
+      #active-police .active-police-right div {
+        text-align: center;
+      }
+      #active-police h2 {
+        font-size: 32px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 36px;
+      }
+      #active-police p {
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 300;
+        line-height: 18px;
+      }
+      #active-police .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+      #active-police .button-module {
+        isolation: isolate;
+        /*        all: unset; */
+        display: inline-block;
+        padding: 12px 32px;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 20px; /* 125% */
+        text-transform: uppercase;
+        border-radius: 14px;
+        cursor: pointer;
+        width: fit-content;
+        text-align: center;
+        text-decoration: none;
+      }
+      #active-police .-white-blue {
+        padding: 12px 32px;
+        background-color: white;
+        color: #122ac2;
+        border: 2px solid white;
+      }
+      #active-police .-white-blue:hover {
+        color: #081677;
+        border: 2px solid #081677;
+        cursor: pointer;
+      }
+      #active-police .-white-blue:focus-visible {
+        color: #081677;
+        border: 2px solid #081677;
+        outline: 0px;
+        outline-offset: 0px;
+      }
+
+      @media (min-width: 1024px) {
+        #active-police {
+          padding: 2.778vw 8.333vw 2.778vw 8.333vw;
+          flex-direction: row;
+          justify-content: space-between;
+        }
+        #active-police .active-police-left {
+          gap: 8px;
+        }
+        #active-police h2 {
+          font-size: 40px;
+          font-weight: 500;
+          line-height: 45px;
+        }
+        #active-police p {
+          font-size: 18px;
+          line-height: 23px;
+        }
+      }
+    </style>
+  </body>
+</html>

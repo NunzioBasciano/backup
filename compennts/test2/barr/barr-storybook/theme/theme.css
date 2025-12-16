@@ -1,0 +1,13 @@
+.light,
+.dark .reverse {
+  --bg: #F7F7F7;
+  --text: #080808;
+  --textLight: #666;
+}
+
+.dark,
+.light .reverse {
+  --bg: #080808;
+  --text: #D9D9D9;
+  --textLight: #B1B1B1;
+}

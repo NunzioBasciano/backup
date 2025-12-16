@@ -1,0 +1,10 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="elevation">
+<mask id="mask0_1661_11741" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+<rect id="Bounding box" width="16" height="16" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_1661_11741)">
+<path id="elevation_2" d="M1.91158 13.3973L5.73077 8.06402H9.08462L13.5641 2.83459V13.3973H1.91158ZM2.50768 9.98837L1.71027 9.41402L4.4295 5.6025H7.78975L10.859 2.0166L11.6154 2.67172L8.2359 6.60249H4.92948L2.50768 9.98837Z" fill="#90A0DE"/>
+</g>
+</g>
+</svg>

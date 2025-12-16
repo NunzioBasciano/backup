@@ -1,0 +1,69 @@
+seo:
+  title: "BARR — Agile digital partner"
+  description: "Siamo un agile digital partner che supporta le aziende nel loro percorso verso l'innovazione, attraverso prodotti digitali di impatto."
+hero:
+  title: "Innovation through impactful digital product"
+  description: "Siamo un agile digital partner che supporta le aziende nel loro percorso verso l'innovazione, attraverso prodotti digitali di impatto."
+image: "/barr-digital-studio.jpg"
+projects:
+  title: "I nostri lavori"
+  cta: 
+    - { label: "Guarda i progetti", link: "/works", event: "plausible-event-name=look-projects" }
+  grid:
+    - 
+      images: ['/projects/quvita.jpg']
+      sizes: ['680px']
+      title: "Quvita"
+      description: "Rivoluzionare il settore della salute con un’app dedicata."
+      url: "/works/quvita/"
+      event: "plausible-event-name=project-quvita-home"
+    - 
+      images: ['/projects/privategpt.jpg']
+      sizes: ['680px']
+      title: "PrivateGPT"
+      description: "Un modello linguistico innovativo che interpreta i tuoi dati in modo sicuro."
+      url: "/works/privategpt/"
+      event: "plausible-event-name=project-privategpt-home"
+    - 
+      images: ['/projects/jest.jpg']
+      sizes: ['680px']
+      title: "Jest"
+      description: "Ripensare l’esperienza dei servizi con un nuovo prodotto digitale."
+      url: "/works/jest/"
+      event: "plausible-event-name=project-jest-home"
+team:
+  title: "Studio"
+  grid:
+    -
+      description: "Siamo un team multidisciplinare e questo ci consente di comprendere e sostenere al meglio le esigenze dei nostri clienti, con l’obiettivo di sviluppare il prodotto digitale ideale."
+      cta: 
+        - { label: "Chi Siamo", link: "/studio" }
+service:
+  title: "Servizi"
+  grid:
+    -
+      description: "Adottiamo un approccio al design centrato sull’utente, facendo attenzione alla qualità dei nostri prodotti e creando soluzioni altamente personalizzate."
+      cta:
+        - { label: "I nostri servizi", link: "/studio/#services" }
+blog:
+  title: "Blog"
+  grid:
+    -
+      image: ["/blog/attrazione-talenti.jpg"]
+      sizes: ['680px']
+      description: "Il potere di restare."
+      cta:
+        - { label: "Continua a leggere", link: "/blog/il-potere-di-restare" }
+    -
+      image: ["/blog/CMS-Headless.jpg"]
+      sizes: ['680px']
+      description: "CMS Headless. Caratteristiche tecniche e vantaggi."
+      cta:
+        - { label: "Continua a leggere", link: "/blog/cms-headless-caratteristiche-tecniche-e-vantaggi" }
+impact:
+  title: "Raccontiamo il nostro impegno e il nostro approccio aziendale"
+  grid:
+    -
+      description: "Per un futuro più equo e sostenibile. Per scoprire come sta andando il nostro impegno e il nostro progresso, vi invitiamo a leggere la nostra Relazione di Impatto."
+      cta:
+        - { is: "a", label: "Scarica la relazione d'impatto 2023", link: "/impact/2023/BARR — Relazione Impatto 2023.pdf", target: "external" }

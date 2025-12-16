@@ -1,0 +1,19 @@
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-input {
+  line-height: 24px !important;
+}
+
+.ant-input-group .ant-input-group-addon {
+  border-radius: 0px !important;
+}
+
+.ant-select .ant-select-selection-placeholder {
+  color: #0b0b0b;
+}
+
+.ant-select-dropdown {
+  border-radius: 0px !important;
+}
+
+.ant-cascader-menu-item {
+  border-radius: 0px !important;
+}

@@ -1,0 +1,17 @@
+<script>
+  const anchor =
+    '<a href="mailto:infosinergiainrete.it">infosinergiainrete.it</a>';
+  const array = anchor.split('"');
+  const parser = new DOMParser();
+  const doc = parser.parseFromString(anchor, "text/html");
+  const label = doc.querySelector("a").href;
+  const text = doc.querySelector("a").textContent;
+
+  /* const href = doc.querySelector("href"); */
+
+  console.log(label);
+
+  /*  const mailTo = array[1]; */
+  /*   console.log(array); */
+  /*   console.log(array1); */
+</script>

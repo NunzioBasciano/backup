@@ -1,0 +1,49 @@
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-select-single
+  .ant-select-selector {
+  border-radius: 0px !important;
+  padding: 7px 11px !important;
+}
+
+.ant-select-selector {
+  border-radius: 0px !important;
+  padding: 7px 11px !important;
+}
+
+.anticon {
+  color: #0b0b0b !important;
+}
+
+.ant-select-item-option-content {
+  border-radius: 0px !important;
+}
+
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-select-dropdown
+  .ant-select-item {
+  border-radius: 0px !important;
+}
+
+.ant-select-prefix span {
+  margin-right: 10px !important;
+}
+
+.ant-select-selection-placeholder {
+  color: #9b9b9b !important;
+  font-size: 16px;
+  line-height: 24px !important;
+}
+/* 
+#header-select > .ant-select-arrow {
+  display: none !important;
+} */
+.custom-header-select .ant-select-arrow {
+  display: none !important;
+}
+
+.ant-input-group-addon {
+  border: 1px solid #d7d7d7 !important; /* esempio bordo blu */
+  border-left: 0px !important;
+}
+
+.ant-select-selection-placeholder {
+  color: #9b9b9b !important;
+}

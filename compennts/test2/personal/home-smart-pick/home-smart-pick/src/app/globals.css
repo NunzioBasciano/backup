@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap");
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --color-smoky-black: #141204;
+  --color-drab-dark-brown: #54442b;
+  --color-cocoa-brown: #d66b1f;
+  --color-robin-egg-clue: #12c0cf;
+  --color-green: #3fb1a6;
+  --color-tea-rose: #f6cbcc;
+  --color-champagne-pink: #e6d4c6;
+  --font-serif: "Great Vibes", cursive;
+}
+
+@theme {
+  --color-smoky-black: #141204;
+  --color-drab-dark-brown: #54442b;
+  --color-cocoa-brown: #d66b1f;
+  --color-robin-egg-clue: #12c0cf;
+  --color-green: #3fb1a6;
+  --color-tea-rose: #f6cbcc;
+  --color-champagne-pink: #e6d4c6;
+  --font-serif: var(--font-serif);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  /*   background: var(--background); */
+  background-color: var(--color-champagne-pink);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.slick-arrow {
+  width: 20px !important;
+  height: 20px !important;
+}
+.slick-prev {
+  left: -20px !important;
+  color: var(--color-robin-egg-clue) !important;
+}
+
+.slick-next {
+  right: -20px !important;
+  color: var(--color-robin-egg-clue) !important;
+}
+
+.slick-prev::after,
+.slick-next::after {
+  width: 20px !important;
+  height: 20px !important;
+}
+
+#carousel-categories a {
+  text-decoration: none !important;
+  background-color: revert-layer !important;
+  color: revert-layer !important;
+}
+
+#carousel-categories a:hover {
+  text-decoration: none !important;
+  background-color: revert-layer;
+  color: revert-layer;
+}
+
+@media (max-width: 1024px) {
+  .slick-prev::after,
+  .slick-next::after {
+    display: none !important;
+  }
+  .slick-dots {
+    bottom: -16px !important;
+    margin-top: 8px !important;
+  }
+  .slick-dots li button {
+    opacity: 0.5;
+  }
+
+  .slick-dots li button::after {
+    background-color: var(--color-robin-egg-clue) !important;
+  }
+
+  #carousel-categories .slick-dots li.slick-active::after {
+    background-color: var(--color-robin-egg-clue) !important;
+  }
+}

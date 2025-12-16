@@ -1,0 +1,194 @@
+<div
+  id="sticky-banner"
+  class="sticky-banner"
+  role="region"
+  aria-label="Promo in evidenza"
+>
+  <div class="sticky-banner__content">
+    <p class="sticky-banner__text">OFFERTE IMPERDIBILI FINO AL 12 DICEMBRE!</p>
+    <!--       id="bottoneCallback"
+      href="#modale-web-call-back-1"
+      target="_self"
+      js-modal-overlay-trigger-open="modale-web-call-back"
+      omniturecta=":click_scopri_offerta" -->
+    <a
+      class="button-module -green"
+      omniturecta="click_scopri_offerta"
+      href="#modale-web-call-back"
+      target="_self"
+      rel="noopener noreferrer"
+      js-modal-overlay-trigger-open=""
+    >
+      parla con l'operatore
+    </a>
+    <!--     <a
+      id="chiamami-subito-button-opened"
+      class="ta-button -special"
+      href="#"
+      target="_self"
+      class="button-module -green"
+    >
+      parla con l'operatore
+    </a> -->
+  </div>
+</div>
+
+<style>
+  /* Sticky banner inizialmente nascosto */
+  #sticky-banner {
+    position: fixed;
+    top: 115px; /* usa top:0 se vuoi in alto */
+    left: 0;
+    right: 0;
+    background-color: #fff;
+    color: #fff;
+    padding: 16px 120px;
+    display: none; /* nascosto di default */
+    z-index: 3;
+    animation: slideDown 0.4s ease forwards;
+    border-bottom: 1px solid #000;
+  }
+
+  #sticky-banner .sticky-banner__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1240px;
+    margin: 0 auto;
+  }
+
+  #sticky-banner .sticky-banner__text {
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 31px;
+    margin: 0;
+    color: #122ac2;
+  }
+
+  #sticky-banner .sticky-banner__cta {
+    background-color: #dbf11e;
+    color: #122ac2;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+  }
+
+  #sticky-banner .sticky-banner__cta:hover {
+    background-color: #c1db1a;
+  }
+
+  @keyframes slideDown {
+    from {
+      transform: translateY(-100%);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes slideUpMobile {
+    from {
+      transform: translateY(100%);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  #sticky-banner .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  #sticky-banner .button-module {
+    isolation: isolate;
+    /*        all: unset; */
+    display: inline-block;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20px; /* 125% */
+    text-transform: uppercase;
+    border-radius: 14px;
+    cursor: pointer;
+    min-width: 221px;
+    text-align: center;
+    text-decoration: none;
+  }
+  #sticky-banner .-green {
+    background-color: #1f845a;
+    color: white;
+  }
+  #sticky-banner .-green:hover {
+    background-color: #0f4d33;
+  }
+  #sticky-banner .-green:focus-visible {
+    background-color: #0f4d33;
+    outline: 0px;
+    outline-offset: 0px;
+  }
+
+  @media (max-width: 767px) {
+    #sticky-banner .button-module {
+      width: 100%;
+    }
+  }
+  @media (max-width: 767px) {
+    #sticky-banner {
+      top: auto;
+      bottom: 0; /* 👈 sposta in basso */
+      padding: 12px 24px;
+      border-bottom: none;
+      border-top: 1px solid #000; /* 👈 bordo sopra invece che sotto */
+      animation: slideUpMobile 0.4s ease forwards; /* 👈 nuova animazione */
+    }
+
+    #sticky-banner .sticky-banner__content {
+      flex-direction: column; /* blocchi uno sopra l’altro */
+      gap: 12px;
+    }
+
+    #sticky-banner .sticky-banner__text {
+      text-align: center;
+      font-size: 18px;
+      line-height: 24px;
+    }
+
+    #sticky-banner .button-module {
+      width: 100%;
+    }
+  }
+</style>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const hero = document.getElementById("hero");
+    const stickyBanner = document.getElementById("sticky-banner");
+
+    function toggleStickyBanner() {
+      const heroBottom = hero.getBoundingClientRect().bottom;
+
+      if (heroBottom <= 0) {
+        // quando l'hero non è più in vista
+        stickyBanner.style.display = "block";
+      } else {
+        stickyBanner.style.display = "none";
+      }
+    }
+
+    window.addEventListener("scroll", toggleStickyBanner);
+  });
+</script>

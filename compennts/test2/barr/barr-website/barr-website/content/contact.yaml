@@ -1,0 +1,38 @@
+seo:
+  title: "Contatti — BARR — Agile digital partner"
+  description: "Lavoriamo insieme per trovare la migliore soluzione digitale che si adatta alle tue esigenze."
+hero:
+  title: "Sei pronto a innovare il tuo prodotto?"
+  description: "Collaboriamo insieme per trovare la migliore soluzione digitale che si adatta alle tue esigenze."
+image: "/barr-digital-studio.jpg"
+contact:
+  title: "Contatti"
+  grid:
+    - 
+      titleSection: '<a href="mailto:info@barr.digital" class="plausible-event-name=mail-info">info@barr.digital</a>'
+      description: "Scrivici a questo indirizzo per parlarci del tuo progetto."
+    - 
+      titleSection: '<a href="mailto:careers@barr.digital" class="plausible-event-name=mail-careers">careers@barr.digital</a>'
+      description: "Siamo sempre alla ricerca di talenti, scrivici a questo indirizzo per nuove collaborazioni."
+  photos:
+    - 
+      images: ['/contact/1.jpg']
+      sizes: ['680px']
+  info:
+    titleSection: "Sortino"
+    description: "Viale Mario Giardino, 34, 96010 Sortino SR"
+    cta:
+        - { label: "Indicazioni", link: "https://www.google.com/maps/dir//Viale+Mario+Giardino,+34,+96010+Sortino+SR/" }
+company:
+  grid:
+    -
+      title: "Company Deck"
+      description: "Una panoramica del nostro approccio e una sintetica rassegna dei nostri ultimi lavori."
+      pushLeft: 4
+      cta:
+        - { label: "Scarica", link: "/BARR-Company-Deck-2023.pdf" }
+    -
+      title: "Relazione d’impatto"
+      description: "Nella relazione d’impatto comunichiamo il nostro impegno per la sostenibilità e i nostri obiettivi."
+      cta:
+        - { label: "2023", link: "/BARR-relazione-impatto-2023.pdf" }

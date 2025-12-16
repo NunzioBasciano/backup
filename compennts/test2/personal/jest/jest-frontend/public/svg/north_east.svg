@@ -1,0 +1,10 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="north_east">
+<mask id="mask0_1861_1782" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+<rect id="Bounding box" width="16" height="16" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_1861_1782)">
+<path id="north_east_2" d="M3.70255 13.0003L3 12.2977L10.6308 4.66698H5.99998V3.66699H12.3333V10.0003H11.3333V5.36953L3.70255 13.0003Z" fill="#4D4F52"/>
+</g>
+</g>
+</svg>

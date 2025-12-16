@@ -1,0 +1,47 @@
+/*
+====================================================
+	Breakpoint
+====================================================
+*/
+
+/** Breakpoint **/
+
+$screen-xs-min:     0px;
+$screen-ss-min:     480px;
+$screen-s-min:      568px;
+$screen-m-min:      768px;
+$screen-l-min:      1024px;
+$screen-xl-min:     1280px;
+$screen-xxl-min:    1680px;
+
+$screen-xs-max:     $screen-ss-min - 1;
+$screen-ss-max:     $screen-s-min - 1;
+$screen-s-max:      $screen-m-min - 1;
+$screen-m-max:      $screen-l-min - 1;
+$screen-l-max:      $screen-xl-min - 1;
+$screen-xl-max:     $screen-xxl-min - 1;
+$screen-xxl-max:    $screen-xxl-min;
+
+$breakpoint-xs:     "(min-width: #{$screen-xs-min})";
+$breakpoint-ss:     "(min-width: #{$screen-ss-min})";
+$breakpoint-s:      "(min-width: #{$screen-s-min})";
+$breakpoint-m:      "(min-width: #{$screen-m-min})";
+$breakpoint-l:      "(min-width: #{$screen-l-min})";
+$breakpoint-xl:     "(min-width: #{$screen-xl-min})";
+$breakpoint-xxl:    "(min-width: #{$screen-xxl-min})";
+
+$breakpoint-device-xs: "(min-device-width: #{$screen-xs-min})";
+$breakpoint-device-ss: "(min-device-width: #{$screen-ss-min})";
+$breakpoint-device-s: "(min-device-width: #{$screen-s-min})";
+$breakpoint-device-m: "(min-device-width: #{$screen-m-min})";
+$breakpoint-device-l: "(min-device-width: #{$screen-l-min})";
+$breakpoint-device-xl: "(min-device-width: #{$screen-xl-max})";
+$breakpoint-device-xxl: "(min-device-width: #{$screen-xxl-max})";
+
+$breakpoint-xs-only:  "(max-width: #{$screen-xs-max})";
+$breakpoint-ss-only:  "(min-width: #{$screen-ss-min}) and (max-width: #{$screen-ss-max})";
+$breakpoint-s-only:   "(min-width: #{$screen-s-min}) and (max-width: #{$screen-s-max})";
+$breakpoint-m-only:   "(min-width: #{$screen-m-min}) and (max-width: #{$screen-m-max})";
+$breakpoint-l-only:   "(min-width: #{$screen-l-min}) and (max-width: #{$screen-l-max})";
+$breakpoint-xl-only:  "(min-width: #{$screen-xl-min}) and (max-width: #{$screen-xl-max})";
+$breakpoint-xxl-only: "(min-width: #{$screen-xxl-min})";

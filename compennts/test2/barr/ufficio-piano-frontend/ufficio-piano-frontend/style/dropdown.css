@@ -1,0 +1,22 @@
+.ant-dropdown .ant-dropdown-menu,
+.ant-dropdown-menu-submenu .ant-dropdown-menu {
+  border-radius: 0px !important;
+}
+
+.ant-dropdown .ant-dropdown-menu .ant-dropdown-menu-title-content,
+.ant-dropdown-menu-submenu .ant-dropdown-menu .ant-dropdown-menu-title-content {
+  padding: 0px 40px 0px 16px !important;
+  text-align: left !important;
+  border-radius: 0px !important;
+}
+
+.ant-dropdown-menu-item .ant-dropdown-menu-item-only-child {
+  border-radius: 0px !important;
+}
+
+.ant-dropdown .ant-dropdown-menu .ant-dropdown-menu-item,
+.ant-dropdown-menu-submenu .ant-dropdown-menu .ant-dropdown-menu-item,
+.ant-dropdown .ant-dropdown-menu .ant-dropdown-menu-submenu-title,
+.ant-dropdown-menu-submenu .ant-dropdown-menu .ant-dropdown-menu-submenu-title {
+  border-radius: 0px !important;
+}

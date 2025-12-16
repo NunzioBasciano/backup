@@ -1,0 +1,225 @@
+<div
+  id="modale-retargeting"
+  class="tm-modal-overlay__overlay tm-modal-overlay--singletile -opened"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="modale-title"
+  aria-describedby="modale-desc"
+  js-modal-overlay-trigger-close
+>
+  <div class="tm-modal-overlay__container">
+    <div class="tm-modal-overlay__content">
+      <div class="top-section">
+        <div class="tag-container">
+          <div
+            class="ta-tag ta-tag--editoriale ta-tag--txt-nero ta-tag--bg-giallo"
+            style="color: #0033a1; padding: 3px 4px; margin-right: 0"
+          >
+            <span class="tag-style" style="line-height: 18px"> PROMO </span>
+          </div>
+          <div
+            class="ta-tag ta-tag--editoriale ta-tag--txt-nero ta-tag--bg-giallo"
+            style="
+              color: #122ac2;
+              padding: 3px 4px;
+              margin-right: 0;
+              background-color: white;
+              border: 1px solid #122ac2;
+            "
+          >
+            <span class="tag-style" style="line-height: 18px">
+              SOLO ONLINE
+            </span>
+          </div>
+        </div>
+        <a
+          role="button"
+          style="
+            width: 24px;
+            height: 24px;
+            border: none;
+            padding: 0;
+            background-color: transparent;
+            position: relative;
+          "
+          class="tm-modal-overlay__close-button"
+          js-modal-overlay-trigger-close
+          omniturecta="apple:pop_up_close"
+          aria-label="Close modal"
+        >
+          <svg
+            style="fill: #6666"
+            class="ta-icon-svg ta-icon-svg__close-big"
+            viewBox="0 0 24 24"
+          >
+            <use xlink:href="#close-big"></use>
+          </svg>
+        </a>
+      </div>
+      <div class="content-section">
+        <div style="max-width: 313px">
+          <h2>Novità Prodotti Apple in arrivo!</h2>
+          <p>
+            Assicurati la priorità di acquisto su TIM Business appena saranno
+            disponibili.
+          </p>
+        </div>
+        <a
+          style="margin-top: 40px"
+          title="Novità Prodotti Apple in arrivo! Registrati"
+          class="ta-button -primary"
+          href="https://timbusiness.tim.it/prodotti/smartphone/apple/teaser-apple"
+          target="_self"
+          omniturecta="apple:lascia_ora_il_tuo_numero"
+        >
+          <span class="ta-button__txt">LASCIA ORA IL TUO NUMERO</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  #modale-retargeting .tm-modal-overlay__container {
+    background-color: transparent;
+    min-width: 368px;
+    width: unset;
+
+    padding: 0;
+    transform: translate(calc(-50%), -50%);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  #modale-retargeting .tm-modal-overlay__close-button:hover {
+    cursor: pointer;
+  }
+
+  #modale-retargeting .top-section {
+    padding: 16px 40px;
+    border-radius: 40px 40px 0 0;
+    background-color: #f6f6fd;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  #modale-retargeting .tag-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  #modale-retargeting .content-section {
+    padding: 40px;
+    border-radius: 0 0 40px 40px;
+    background-color: white;
+  }
+
+  #modale-retargeting h2 {
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 36px;
+    color: #000;
+    margin-bottom: 8px;
+  }
+
+  #modale-retargeting p {
+    color: #000;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 23px;
+  }
+
+  #modale-retargeting.tm-modal-overlay--singletile
+    .to-herobanner__content.tl-col-12 {
+    border-radius: 40px;
+    border: none;
+    background-color: #d0d4f3;
+    min-height: unset;
+  }
+
+  #modale-retargeting .overlay-form__table-container {
+    position: relative;
+  }
+
+  #modale-retargeting.tm-modal-overlay--singletile .tm-modal-overlay__content {
+    overflow: visible;
+    justify-content: center;
+    width: 448px !important;
+  }
+
+  #modale-retargeting .floating-box {
+    height: 105px;
+    width: 105px;
+    border-radius: 14px;
+    background-color: #0164f2;
+    color: #fff;
+    position: absolute;
+    right: -8px;
+    top: 110px;
+    text-transform: uppercase;
+    font-size: 13px;
+    line-height: 1.2;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    text-align: center;
+  }
+
+  #modale-retargeting .ta-do-heading {
+    font-size: 1.4rem;
+  }
+
+  #modale-retargeting .ta-do-heading.-offerta span {
+    font-size: 1.4rem;
+    padding: 0 0.5rem;
+  }
+
+  #modale-retargeting .ta-price {
+    margin-bottom: 2rem;
+  }
+
+  #modale-retargeting .ta-price--left-aligned.ta-price--small .ta-price__top {
+    font-size: 16px;
+    font-weight: 300;
+    margin: 0.4rem 0;
+  }
+
+  #modale-retargeting .ta-button {
+    display: flex;
+  }
+
+  #modale-retargeting .tm-modal-overlay__close-button {
+    fill: white;
+    top: 0;
+    right: 0;
+    padding: calc(2.4rem / 2);
+  }
+
+  .tm-modal-overlay__container {
+    height: auto;
+    max-height: calc(100vh - 4.8rem * 2);
+  }
+
+  @media (max-width: 768px) {
+    #modale-retargeting .tm-modal-overlay__container {
+      transform: translate(calc(-50%), -50%);
+      min-width: unset;
+      flex-direction: column-reverse;
+      width: unset;
+    }
+
+    #modale-retargeting .tm-modal-overlay__close-button {
+      align-self: end;
+    }
+  }
+  @media (min-width: 79.99em) {
+    #modale-retargeting .floating-box {
+      right: -50px;
+    }
+  }
+</style>

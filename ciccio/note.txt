@@ -1,0 +1,28 @@
+prevedere una sezione dinamica in ncui l'admin può caricare contenuti
+
+- possibilità di video
+
+
+- tariffe dinamiche admin (calendario per fasce di periodo prezzi)
+
+- dashboard per il caricamento dei contenuti foto/immagini testo
+- pagina dedicata ai contenuti dinamici 
+- componente in home page che renderizza gli ultimi 3 articoli
+
+- dashboard deve poter prevedere l'inserimento su calendario delle tariffe
+- una sezione che renderizza le tariffe periodo
+
+- per il resto vanno bene i link interni
+
+
+- il form di contatto costruisce un messaggio che arriva per mail con le informazioni richieste
+
+
+-togliere shadow dagli elementi
+-radius 10px
+-togliere logo dal vsual
+
+
+
+
+- modulo tariffa dinamico gestito da admin. con calendario

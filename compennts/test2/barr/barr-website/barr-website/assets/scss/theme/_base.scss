@@ -1,0 +1,135 @@
+/* Satoshi */
+
+@font-face {
+  font-family: 'Söhne';
+  src: url('static/soehne-buch.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+::-moz-selection { /* Code for Firefox */
+  background-color: rgba($yellow, 0.4);
+}
+
+::selection {
+  background-color: rgba($yellow, 0.4);
+}
+
+article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section {
+  display: flex;
+}
+
+body {
+  font-family: $font-family-default;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  // font-weight: 500;
+  background-color: $black-2;
+  // @media #{$breakpoint-l} {
+  //   font-weight: 400;
+  // }
+}
+
+.sr-only {
+  position: absolute;
+  height: 1px;
+  width: 1px;
+  clip: rect(1px 1px 1px 1px); // IE 6 and 7
+  clip: rect(1px,1px,1px,1px);
+  clip-path: polygon(0px 0px, 0px 0px, 0px 0px);
+  overflow: hidden !important;
+}
+
+.title {
+  @include fontsize(var(--step-7), var(--step-8));
+  @media #{$breakpoint-m} {
+    @include fontsize(var(--step-9), var(--step-10));
+  }
+}
+.headline {
+  @include fontsize(var(--step-5), var(--step-6));
+  @media #{$breakpoint-m} {
+    @include fontsize(var(--step-6), var(--step-7));
+  }
+}
+.section-title {
+  @include fontsize(var(--step-5), var(--step-7));
+}
+.paragraph-1 {
+  @include fontsize(var(--step-4), var(--step-6));
+}
+.paragraph-2 {
+  @include fontsize(var(--step-2), var(--step-5));
+  @media #{$breakpoint-m} {
+    @include fontsize(var(--step-3), var(--step-6));
+  }
+}
+.paragraph-3 {
+  @include fontsize(var(--step-1), var(--step-4));
+}
+.paragraph-4 {
+  @include fontsize(var(--step--1), var(--step-2));
+}
+.paragraph-5 {
+  @include fontsize(var(--step--2), var(--step-2));
+}
+
+a {
+  color: $blue;
+}
+
+// strong {
+//   font-weight: 700;
+// }
+
+.b-site {
+  position: relative;
+  // background-color: $white;
+  background-color: $white;
+  max-width: rem(1480 + 80);
+  padding-top: rem(80);
+  margin: 0 auto;
+  @media #{$breakpoint-m} {
+    padding-top: 0;
+  }
+}
+
+.component {
+  position: relative;
+
+  .b-container {
+    background: none;
+  }
+  &.border {
+    border-bottom: 1px solid $grey-middle;
+  }
+  &.background-white {
+    background-color: $white;
+  }
+  &.background-grey {
+    background-color: $grey-light;
+  }
+  &.background-black {
+    background-color: $black;
+    color: $white;
+    a {
+      color: $white;
+    }
+  }
+}
+
+.b-container {
+  margin: 0 rem(20);
+  width: calc(100% - #{rem(40)});
+  max-width: rem(1480);
+  background-color: $white;
+  @media #{$breakpoint-l} {
+    margin: 0 rem(80);
+    width: calc(100% - #{rem(160)});
+  }
+}
+
+.box-image {
+  display: inline-block;
+  overflow: hidden;
+}

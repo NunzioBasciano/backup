@@ -1,0 +1,55 @@
+/* .fira-code-<uniquifier > {
+  font-family: "Fira Code", monospace;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}  */
+body {
+  background-color: #282c33;
+}
+
+header {
+  margin-left: 171px;
+  margin-right: 171px;
+}
+
+.flex-container {
+  display: flex;
+  font-size: 12px;
+  font-family: fira code;
+  justify-content: space-between;
+  align-items: center;
+  color: #abb2bf;
+}
+
+.titolo {
+  color: white;
+}
+
+.link {
+  display: flex;
+  font-size: 100%;
+  margin-left: 800px;
+  gap: 32px;
+  text-decoration: none;
+  color: #abb2bf;
+  cursor: pointer;
+}
+
+.select {
+  background-color: transparent;
+  color: #abb2bf;
+}
+
+.hash {
+  color: purple;
+}
+
+a {
+  text-decoration: none;
+  color: #abb2bf;
+}
+
+#Lingua {
+  border: none;
+}

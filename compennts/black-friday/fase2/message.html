@@ -1,0 +1,212 @@
+<div id="message-hp" role="region" aria-labelledby="promo-announcement-heading">
+  <div class="container-flex">
+    <h2 id="promo-announcement-heading" class="visually-hidden">
+      Annuncio Promozione black friday
+    </h2>
+
+    <span class="tag" aria-hidden="true">PROMO BLACK FRIDAY</span>
+
+    <span class="message desktop" id="promo-message-desktop">
+      Offerte Fibra e Samsung fino al 12 Dicembre
+    </span>
+
+    <span class="message mobile" id="promo-message-mobile">
+      Offerte Fibra e Samsung fino al 12 Dicembre
+    </span>
+
+    <a
+      href="https://timbusiness.tim.it/prodotti/smartphone/samsung/lancio-samsung"
+      target="_self"
+      aria-describedby="promo-message-desktop promo-message-mobile"
+      omniturecta="home:promo_black_friday:scopri"
+      class="cta-link"
+    >
+      <span class="cta-text-desktop">APPROFITTA ORA</span>
+      <span class="cta-text-mobile">APPROFITTA ORA</span>
+      <div class="arrow-container" aria-hidden="true">
+        <img src="/content/dam/flybu/elements/right-blue.svg" alt="" />
+      </div>
+    </a>
+  </div>
+</div>
+
+<style>
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+  }
+
+  @media screen and (max-width: 768px) {
+    #message-hp {
+      padding-top: 12.5px;
+      padding-bottom: 12.5px;
+    }
+
+    #message-hp .container-flex {
+      flex-direction: column;
+      gap: 8px;
+      align-items: center;
+      justify-content: flex-start;
+      /*       padding-left: 25px;
+      padding-right: 25px; */
+      padding-top: 0;
+      padding-bottom: 0;
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+    }
+
+    #message-hp .message.desktop {
+      display: none !important;
+    }
+
+    #message-hp .message.mobile {
+      display: block !important;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 23px;
+      text-align: center;
+      width: 100%;
+      max-width: 342px;
+      color: #ffffff !important;
+      word-wrap: break-word;
+    }
+
+    #message-hp .tag {
+      width: 50%;
+      max-width: 100%;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+    }
+
+    #message-hp a {
+      width: 100%;
+      max-width: 100%;
+      display: inline-flex !important;
+      justify-content: center;
+      align-items: center;
+      min-height: 24px;
+      border-radius: 14px;
+      color: #ffffff !important;
+      box-sizing: border-box;
+    }
+
+    #message-hp .cta-text-desktop {
+      display: none !important;
+    }
+
+    #message-hp .cta-text-mobile {
+      display: inline !important;
+      color: #ffffff !important;
+    }
+  }
+
+  @media screen and (min-width: 769px) {
+    #message-hp .message.mobile {
+      display: none !important;
+    }
+
+    #message-hp .message.desktop {
+      display: inline !important;
+    }
+
+    #message-hp .cta-text-mobile {
+      display: none !important;
+    }
+
+    #message-hp .cta-text-desktop {
+      display: inline !important;
+    }
+  }
+  #message-hp {
+    background: #000;
+    background-image: url(/content/dam/flybu/background/Group-186_noflip_opt_black.webp);
+    background-position-y: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+
+  #message-hp .container-flex {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+  #message-hp .tag {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 18px;
+    color: #122ac2;
+    background-color: #dbf11e;
+    padding: 3px 4px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+
+  #message-hp .message {
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 23px;
+    color: #fff;
+  }
+  #message-hp a {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20px;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  #message-hp .cta-text-mobile {
+    display: none;
+  }
+  #message-hp .arrow-container {
+    background-color: #dbf11e;
+    padding: 5px;
+    border-radius: 50px;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease-in-out;
+  }
+  #message-hp .arrow-container:hover {
+    transform: scale(1.2);
+  }
+
+  @media (min-width: 768px) {
+    #message-hp .container-flex {
+      gap: 16px;
+    }
+  }
+  #message-hp:hover {
+    cursor: pointer;
+  }
+</style>
+<script>
+  document.getElementById("message-hp").addEventListener("click", () => {
+    window.location.href =
+      "https://timbusiness.tim.it/fisso/internet/fibra-provincia";
+  });
+</script>

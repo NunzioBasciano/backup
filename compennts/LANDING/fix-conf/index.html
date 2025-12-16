@@ -1,0 +1,3109 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="virtual-server: Default" />
+    <title>virtual-server: Default| TIM Pattern library</title>
+    <link rel="shortcut icon" href="../../img/favicon.ico" />
+
+    <link
+      rel="preload"
+      as="font"
+      href="../../font/tim-sans/TIMSans-MediumItalic/TIMSans-MediumItalic.woff"
+      type="font/woff"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      as="font"
+      href="../../font/tim-sans/TIMSans-Medium/TIMSans-Medium.woff"
+      type="font/woff"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      as="font"
+      href="../../font/tim-sans/TIMSans-LightItalic/TIMSans-LightItalic.woff"
+      type="font/woff"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      as="font"
+      href="../../font/tim-sans/TIMSans-Light/TIMSans-Light.woff"
+      type="font/woff"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      as="font"
+      href="../../font/tim-sans/TIMSans-HeavyItalic/TIMSans-HeavyItalic.woff"
+      type="font/woff"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      as="font"
+      href="../../font/tim-sans/TIMSans-Heavy/TIMSans-Heavy.woff"
+      type="font/woff"
+      crossorigin="anonymous"
+    />
+
+    <script
+      type="module"
+      crossorigin
+      src="/content/dam/flybu/configuratore-server/35.js"
+    ></script>
+  </head>
+
+  <body style="background-color: #ffffff">
+    <div class="tl-page">
+      <div id="configuratore-container" class="tl-wrapper-rows">
+        <div class="tl-row">
+          <div class="tl-col-12" style="background-color: #f6f6fd">
+            <form id="myform">
+              <style>
+                #myform {
+                  background-color: #ffffff;
+                }
+              </style>
+              <div class="to-configuratore-server" id="configuratore-server">
+                <div class="main-container">
+                  <h2 class="main-title">Configura il tuo Cloud</h2>
+
+                  <div class="configuratore-card">
+                    <div>
+                      <h2 class="section-title" style="margin-bottom: 8px">
+                        Profili disponibili
+                      </h2>
+                      <p class="section-description">
+                        Scegli il Pool di partenza in base alle tue esigenze per
+                        configurare e gestire in autonomia le tue Virtual
+                        Machine.
+                        <!-- Extra Small, Small, Medium, Large o Extra
+                        Large. -->
+                      </p>
+
+                      <ul id="timSkuCfg-skuRadios"></ul>
+                    </div>
+                    <div class="scroll-nav">
+                      <div class="scroll-dot active" id=""></div>
+                      <div class="scroll-dot"></div>
+                      <div class="scroll-dot"></div>
+                      <div class="scroll-dot"></div>
+                      <div class="scroll-dot"></div>
+                    </div>
+
+                    <div class="padding-div">
+                      <h2 class="section-title">
+                        Scegli ulteriori opzioni aggiuntive
+                      </h2>
+                      <div id="trigger"></div>
+
+                      <div id="timSkuCfg-items"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="riepilogo-offerta" id="my-footer">
+                  <div class="riepilogo-offerta__expand-section">
+                    <!-- Titolo "La tua configurazione" - solo desktop -->
+                    <h2 class="riepilogo-offerta__title">
+                      La tua configurazione
+                    </h2>
+
+                    <div class="expand-button-wrapper">
+                      <button
+                        type="button"
+                        class="expand-button"
+                        id="expandButton"
+                      >
+                        <span
+                          class="expand-button-text expand-button-text-mobile"
+                          >ESPANDI RIEPILOGO</span
+                        >
+                        <span
+                          class="expand-button-text expand-button-text-desktop"
+                          >Chiudi riepilogo</span
+                        >
+                        <div class="expand-icon-wrapper">
+                          <div class="expand-icon">
+                            <!-- Chevron per mobile -->
+                            <img
+                              src="/content/dam/chevron-up.svg"
+                              alt=""
+                              width="15"
+                              height="7"
+                              class="expand-icon-chevron"
+                            />
+                            <!-- X per desktop -->
+                            <svg
+                              class="expand-icon-close"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M18 6L6 18M6 6L18 18"
+                                stroke="#122AC2"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          </div>
+                        </div>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="receipt-panel" id="receiptPanel">
+                    <div class="receipt-content">
+                      <div id="timSkuCfg-receiptPanel"></div>
+
+                      <!-- Aggiornato box riepilogo con layout prezzi come da immagine e usando gli stessi ID della sticky -->
+                      <div class="riepilogo-summary-box" id="summary-box">
+                        <!-- Totale costo mensile -->
+                        <div class="riepilogo-summary-row">
+                          <div class="riepilogo-summary-label">
+                            Totale costo mensile
+                          </div>
+                          <div class="riepilogo-summary-price">
+                            <span
+                              class="riepilogo-summary-price-main"
+                              id="price-recurrent-summary"
+                              >13</span
+                            >
+                            <div class="riepilogo-summary-price-suffix">
+                              <span
+                                class="riepilogo-summary-price-cents"
+                                id="cents-recurrent-summary"
+                                >,99€</span
+                              >
+                              <span class="riepilogo-summary-price-vat"
+                                >IVA ESCLUSA</span
+                              >
+                            </div>
+                          </div>
+                        </div>
+
+                        <!-- Divisore -->
+                        <!-- <div class="riepilogo-summary-divider"></div> -->
+
+                        <!-- Totale una tantum (nascosto come richiesto) -->
+                        <div
+                          class="riepilogo-summary-row"
+                          id="riepilogo-una-tantum-row"
+                          style="display: none"
+                        >
+                          <div class="riepilogo-summary-label">
+                            Totale una tantum
+                          </div>
+                          <div class="riepilogo-summary-price">
+                            <span
+                              class="riepilogo-summary-price-main"
+                              id="price-setup-summary"
+                              >0</span
+                            >
+                            <div class="riepilogo-summary-price-suffix">
+                              <span
+                                class="riepilogo-summary-price-cents"
+                                id="cents-setup-summary"
+                                >,00€</span
+                              >
+                              <span class="riepilogo-summary-price-vat"
+                                >IVA ESCLUSA</span
+                              >
+                            </div>
+                          </div>
+                        </div>
+
+                        <!-- Pulsanti -->
+                        <div class="riepilogo-summary-buttons">
+                          <button type="submit" class="riepilogo-btn-primary">
+                            ACQUISTA ORA
+                          </button>
+                          <a
+                            href="https://contatti.richiestetimbusiness.it/LD02041"
+                            class="riepilogo-btn-secondary"
+                          >
+                            RICHIEDI CONTATTO
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="riepilogo-offerta__content">
+                    <div class="riepilogo-offerta__price-section">
+                      <div class="riepilogo-offerta__price-label">
+                        TOTALE MENSILE
+                      </div>
+                      <div class="riepilogo-offerta__price-display">
+                        <span
+                          class="riepilogo-offerta__price-main"
+                          id="prezzo-totale-main"
+                          >13</span
+                        >
+                        <span class="riepilogo-offerta__price-suffix">
+                          <span
+                            class="riepilogo-offerta__price-cents"
+                            id="prezzo-totale-cents"
+                            >,99€</span
+                          >
+                          <span class="riepilogo-offerta__price-period">
+                            IVA ESCLUSA</span
+                          >
+                        </span>
+                      </div>
+                      <div
+                        id="prezzo-totale-extra"
+                        class="riepilogo-offerta__price-extra"
+                        style="
+                          font-size: 10px;
+                          font-weight: 400;
+                          color: #666666;
+
+                          line-height: 13px;
+                        "
+                      ></div>
+                    </div>
+
+                    <div class="riepilogo-offerta__buttons">
+                      <a
+                        href="https://contatti.richiestetimbusiness.it/LD02041"
+                        class="riepilogo-offerta__cta-button"
+                        style="display: none"
+                      >
+                        richiedi contatto
+                      </a>
+                      <button
+                        type="submit"
+                        class="riepilogo-offerta__buy-button"
+                      >
+                        ACQUISTA ORA
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  id="timSkuCfg-drawer"
+                  class="to-configuratore-server__sticky-bar"
+                  style="display: none"
+                >
+                  <div
+                    id="timSkuCfg-scrollTrigger"
+                    class="to-configuratore-server__sticky-bar-inner"
+                  >
+                    <div
+                      id="timSkuCfg-receiptPanel-original"
+                      class="to-configuratore-server__receipt-panel"
+                    >
+                      <div class="tm-receipt">
+                        <div class="tm-receipt__title">
+                          La tua configurazione
+                          <!-- <span>Prezzi IVA esclusa</span> -->
+                        </div>
+                        <div class="tm-receipt__container">
+                          <div
+                            style="
+                              font-size: 24px;
+                              font-style: normal;
+                              font-weight: 500;
+                              line-height: 31px;
+                              color: #122ac2;
+                              margin-bottom: 24px;
+                            "
+                          >
+                            Dettaglio costi mensili
+                          </div>
+                          <div
+                            style="
+                              font-size: 20px;
+                              font-style: normal;
+                              font-weight: 500;
+                              line-height: 26px;
+                              margin-bottom: 16px;
+                              padding-left: 8px;
+                            "
+                          >
+                            Profilo base
+                          </div>
+                          <!-- Aggiunto riepilogo profilo base nella colonna sinistra -->
+                          <div style="padding-left: 24px; margin-bottom: 16px">
+                            <div
+                              id="timSkuCfg-recap-skuName-display"
+                              style="
+                                font-size: 18px;
+                                font-weight: 400;
+                                line-height: 23px;
+                                color: #000;
+                              "
+                            >
+                              Extra Small
+                            </div>
+                            <ul
+                              id="timSkuCfg-recap-profile-specs"
+                              style="
+                                list-style: disc;
+                                padding-left: 20px;
+                                margin: 0;
+                                font-size: 14px;
+                                color: #666;
+                                font-weight: 400;
+                                line-height: 18px;
+                              "
+                            >
+                              <li>1 vCPU</li>
+                              <li>2GB di RAM</li>
+                              <li>50GB di storage</li>
+                            </ul>
+                          </div>
+
+                          <div
+                            style="
+                              font-size: 20px;
+                              font-style: normal;
+                              font-weight: 500;
+                              line-height: 26px;
+                              margin-bottom: 16px;
+                              padding-left: 8px;
+                              display: none;
+                            "
+                          >
+                            Configurazione
+                          </div>
+                          <div style="padding-left: 8px">
+                            <div
+                              class="tm-receipt__item tm-receipt__cols tm-receipt__head"
+                              style="display: none"
+                            >
+                              <div
+                                class="tm-receipt__item-title"
+                                id="timSkuCfg-recap-skuTitle"
+                                style="
+                                  font-size: 18px;
+                                  font-style: normal;
+                                  font-weight: 400;
+                                  line-height: 23px;
+                                  color: #000;
+                                  display: none;
+                                "
+                              >
+                                SKU
+                              </div>
+                              <div
+                                class="tm-receipt__col"
+                                style="display: none"
+                              >
+                                Setup
+                              </div>
+                              <div
+                                class="tm-receipt__col"
+                                style="display: none"
+                              >
+                                Canone mese
+                              </div>
+                              <div
+                                class="tm-receipt__col"
+                                style="display: none"
+                              >
+                                A consumo
+                              </div>
+                            </div>
+
+                            <div class="tm-receipt__item">
+                              <div
+                                class="tm-receipt__item-single tm-receipt__cols"
+                                style="padding-left: 8px; display: none"
+                              >
+                                <div
+                                  class="tm-receipt__item-single-title -server"
+                                  style="
+                                    font-size: 18px;
+                                    font-style: normal;
+                                    font-weight: 400;
+                                    line-height: 23px;
+                                    color: #000;
+                                  "
+                                >
+                                  <span
+                                    id="timSkuCfg-recap-skuName"
+                                    style="
+                                      font-size: 18px;
+                                      font-style: normal;
+                                      font-weight: 400;
+                                      line-height: 23px;
+                                      color: #000;
+                                    "
+                                    >-</span
+                                  >
+                                </div>
+                                <div
+                                  class="tm-receipt__col"
+                                  id="timSkuCfg-recap-col-sku-setup"
+                                >
+                                  <span id="timSkuCfg-cost-sku-setup">0€</span>
+                                </div>
+                                <div
+                                  class="tm-receipt__col"
+                                  id="timSkuCfg-recap-col-sku-recurrent"
+                                >
+                                  <span id="timSkuCfg-cost-sku-recurrent"
+                                    >0€</span
+                                  >
+                                </div>
+                                <div
+                                  class="tm-receipt__col"
+                                  id="timSkuCfg-recap-col-sku-overuse"
+                                >
+                                  <span id="timSkuCfg-cost-sku-overuse"
+                                    >0€</span
+                                  >
+                                </div>
+                              </div>
+                              <div
+                                style="
+                                  font-size: 20px;
+                                  font-style: normal;
+                                  font-weight: 500;
+                                  line-height: 26px;
+                                  margin-block: 16px;
+                                "
+                              >
+                                Configurazione
+                              </div>
+                              <div
+                                id="timSkuCfg-receipt-rows"
+                                style="padding-left: 8px"
+                              ></div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      id="timSkuCfg-stickyFooter"
+                      class="to-configuratore-server__sticky-bar-footer -open"
+                    >
+                      <div
+                        class="to-configuratore-server__price to-configuratore-server__price-3col"
+                      >
+                        <div
+                          class="to-configuratore-server__price-item"
+                          id="timSkuCfg-sticky-setup"
+                        >
+                          <strong id="price-setup">0</strong>
+                          <span id="cents-setup">,00 €</span>
+                        </div>
+                        <div
+                          class="to-configuratore-server__price-item"
+                          id="timSkuCfg-sticky-recurrent"
+                        >
+                          <strong id="price-recurrent">0</strong>
+                          <span id="cents-recurrent">,00 €</span>
+                        </div>
+                        <div
+                          class="to-configuratore-server__price-item"
+                          id="timSkuCfg-sticky-overuse"
+                        >
+                          <strong id="price-overuse">0</strong>
+                          <span id="cents-overuse">,00 €</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="tl-row">
+          <div class="tl-col-12"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="./35.js"></script>
+
+  <script>
+    (function () {
+      console.log("[v0] Inizializzazione sincronizzazione prezzi");
+      // Riferimenti agli elementi originali
+      const origPriceRecurrent = document.getElementById("price-recurrent");
+      const origCentsRecurrent = document.getElementById("cents-recurrent");
+      const origPriceSetup = document.getElementById("price-setup");
+      const origCentsSetup = document.getElementById("cents-setup");
+
+      // Riferimenti agli elementi del riepilogo summary
+      const summaryPriceRecurrent = document.getElementById(
+        "price-recurrent-summary"
+      );
+      const summaryCentsRecurrent = document.getElementById(
+        "cents-recurrent-summary"
+      );
+      const summaryPriceSetup = document.getElementById("price-setup-summary");
+      const summaryCentsSetup = document.getElementById("cents-setup-summary");
+
+      console.log("[v0] Elementi trovati:", {
+        origPriceRecurrent: !!origPriceRecurrent,
+        origCentsRecurrent: !!origCentsRecurrent,
+        origPriceSetup: !!origPriceSetup,
+        origCentsSetup: !!origCentsSetup,
+        summaryPriceRecurrent: !!summaryPriceRecurrent,
+        summaryCentsRecurrent: !!summaryCentsRecurrent,
+        summaryPriceSetup: !!summaryPriceSetup,
+        summaryCentsSetup: !!summaryCentsSetup,
+      });
+
+      // Funzione per copiare il valore
+      function syncValue(source, target, isCents) {
+        if (!source || !target) return;
+        let value = source.textContent.trim();
+        console.log("[v0] Sincronizzazione:", {
+          sourceId: source.id,
+          targetId: target.id,
+          value: value,
+        });
+        if (value && value !== "-") {
+          // Aggiungi logica per formattazione centesimi se necessario
+          if (isCents) {
+            // Se source è un valore con €, target è un valore con €
+            // value = value.replace(' €', '€'); // Esempio di pulizia
+          }
+          target.textContent = value;
+        }
+      }
+
+      // Observer che monitora le modifiche agli elementi originali
+      const observer = new MutationObserver(function () {
+        syncValue(origPriceRecurrent, summaryPriceRecurrent, false);
+        syncValue(origCentsRecurrent, summaryCentsRecurrent, true); // Potrebbe servire logica per gestire i centesimi
+        syncValue(origPriceSetup, summaryPriceSetup, false);
+        syncValue(origCentsSetup, summaryCentsSetup, true); // Potrebbe servire logica per gestire i centesimi
+      });
+
+      // Osserva gli elementi originali
+      [
+        origPriceRecurrent,
+        origCentsRecurrent,
+        origPriceSetup,
+        origCentsSetup,
+      ].forEach(function (el) {
+        if (el) {
+          observer.observe(el, {
+            childList: true,
+            characterData: true,
+            subtree: true,
+          });
+        }
+      });
+
+      // Sincronizza subito i valori iniziali
+      syncValue(origPriceRecurrent, summaryPriceRecurrent, false);
+      syncValue(origCentsRecurrent, summaryCentsRecurrent, true);
+      syncValue(origPriceSetup, summaryPriceSetup, false);
+      syncValue(origCentsSetup, summaryCentsSetup, true);
+    })();
+  </script>
+
+  <script>
+    (function () {
+      console.log("[v0] Monitoraggio prezzo totale nella sticky bar");
+      const prezzoTotaleMain = document.getElementById("prezzo-totale-main");
+      const prezzoTotaleCents = document.getElementById("prezzo-totale-cents");
+
+      if (prezzoTotaleMain && prezzoTotaleCents) {
+        console.log("[v0] Elementi prezzo trovati, valori iniziali:", {
+          main: prezzoTotaleMain.textContent,
+          cents: prezzoTotaleCents.textContent,
+        });
+
+        // Observer per vedere se il configuratore aggiorna questi elementi
+        const observer = new MutationObserver(function (mutations) {
+          mutations.forEach(function (mutation) {
+            console.log("[v0] Prezzo sticky bar modificato:", {
+              target: mutation.target.id,
+              nuovoValore: mutation.target.textContent,
+            });
+          });
+        });
+
+        observer.observe(prezzoTotaleMain, {
+          childList: true,
+          characterData: true,
+          subtree: true,
+        });
+        observer.observe(prezzoTotaleCents, {
+          childList: true,
+          characterData: true,
+          subtree: true,
+        });
+
+        // Verifica periodica
+        setInterval(function () {
+          console.log("[v0] Check periodico prezzo sticky:", {
+            main: prezzoTotaleMain.textContent,
+            cents: prezzoTotaleCents.textContent,
+          });
+        }, 3000);
+      } else {
+        console.log("[v0] ERRORE: Elementi prezzo non trovati");
+      }
+    })();
+  </script>
+
+  <script>
+    // Elementi sticky bar (prezzi parziali)
+    const skuRecurrent = document.getElementById(
+      "timSkuCfg-cost-sku-recurrent"
+    );
+    const priceRecurrent = document.getElementById("price-recurrent");
+    const centsRecurrent = document.getElementById("cents-recurrent");
+
+    // Elementi sticky bar totale
+    const prezzoTotaleMain = document.getElementById("prezzo-totale-main");
+    const prezzoTotaleCents = document.getElementById("prezzo-totale-cents");
+    const prezzoTotaleExtra = document.getElementById("prezzo-totale-extra");
+
+    // Elementi riepilogo summary
+    const summaryPriceRecurrent = document.getElementById(
+      "price-recurrent-summary"
+    );
+    const summaryCentsRecurrent = document.getElementById(
+      "cents-recurrent-summary"
+    );
+    const summaryPriceSetup = document.getElementById("price-setup-summary");
+    const summaryCentsSetup = document.getElementById("cents-setup-summary");
+
+    // Elementi riepilogo configurazione
+    const riepilogoProfileName = document.getElementById(
+      "riepilogo-profile-name"
+    );
+    const riepilogoProfileSpecs = document.getElementById(
+      "riepilogo-profile-specs"
+    );
+    const skuNameElement = document.getElementById("timSkuCfg-recap-skuName");
+
+    // Funzione per estrarre prezzo e centesimi da una stringa come "13,99€"
+    function parsePrice(priceString) {
+      if (!priceString) return { main: "0", cents: ",00€" };
+      const cleaned = priceString.replace("€", "").trim();
+      const parts = cleaned.split(",");
+      return {
+        main: parts[0] || "0",
+        cents: parts[1] ? "," + parts[1] + "€" : ",00€",
+      };
+    }
+
+    // Funzione per calcolare il totale
+    function updateTotalPrice() {
+      let totalMain = 0;
+      let totalCents = 0;
+
+      // Somma i prezzi dalla sezione receipt
+      const receiptRows = document.querySelectorAll(
+        "#timSkuCfg-receipt-rows .tm-receipt__col"
+      );
+      receiptRows.forEach(function (col) {
+        const priceText = col.textContent.trim();
+        if (priceText && priceText !== "0€" && priceText !== "-") {
+          const parsed = parsePrice(priceText);
+          totalMain += parseInt(parsed.main) || 0;
+          const centsNum = parseInt(parsed.cents.replace(/[^0-9]/g, "")) || 0;
+          totalCents += centsNum;
+        }
+      });
+
+      // Aggiungi il prezzo del pacchetto base
+      if (skuRecurrent) {
+        const skuPrice = parsePrice(skuRecurrent.textContent);
+        totalMain += parseInt(skuPrice.main) || 0;
+        const centsNum = parseInt(skuPrice.cents.replace(/[^0-9]/g, "")) || 0;
+        totalCents += centsNum;
+      }
+
+      // Gestisci il riporto dai centesimi
+      totalMain += Math.floor(totalCents / 100);
+      totalCents = totalCents % 100;
+
+      // Formatta i centesimi con zero padding
+      const centsFormatted = totalCents.toString().padStart(2, "0");
+
+      // Aggiorna la sticky bar
+      if (prezzoTotaleMain) prezzoTotaleMain.textContent = totalMain;
+      if (prezzoTotaleCents)
+        prezzoTotaleCents.textContent = "," + centsFormatted + "€";
+
+      // Calcola breakdown (pacchetto vs opzioni)
+      if (prezzoTotaleExtra && skuRecurrent) {
+        const skuPrice = parsePrice(skuRecurrent.textContent);
+        const skuTotal =
+          (parseInt(skuPrice.main) || 0) +
+          (parseInt(skuPrice.cents.replace(/[^0-9]/g, "")) || 0) / 100;
+        const optionsTotal = totalMain + totalCents / 100 - skuTotal;
+
+        if (optionsTotal > 0) {
+          prezzoTotaleExtra.textContent =
+            "Pacchetto: " +
+            skuTotal.toFixed(2).replace(".", ",") +
+            " € • Opzioni: " +
+            optionsTotal.toFixed(2).replace(".", ",") +
+            " €";
+        } else {
+          prezzoTotaleExtra.textContent =
+            "Pacchetto: " + skuTotal.toFixed(2).replace(".", ",") + " €";
+        }
+      }
+
+      // Aggiorna anche il summary box
+      if (summaryPriceRecurrent) summaryPriceRecurrent.textContent = totalMain;
+      if (summaryCentsRecurrent)
+        summaryCentsRecurrent.textContent = "," + centsFormatted + "€";
+    }
+
+    // VECCHIA FUNZIONE COMMENTATA - ora usa quella con mappatura statica più in basso
+    // function updateConfigSummary() {
+    //   if (!skuNameElement || !riepilogoProfileName || !riepilogoProfileSpecs)
+    //     return;
+    //
+    //   const skuName = skuNameElement.textContent.trim();
+    //   if (skuName && skuName !== "-") {
+    //     // Estrai le info dal nome SKU
+    //     const parts = skuName.split(" - ");
+    //     if (parts.length >= 2) {
+    //       const profileSize = parts[1]; // es. "XS", "S", "M", "L", "XL"
+    //       const profileMap = {
+    //         XS: "Extra Small",
+    //         S: "Small",
+    //         M: "Medium",
+    //         L: "Large",
+    //         XL: "Extra Large",
+    //       };
+    //       riepilogoProfileName.textContent =
+    //         profileMap[profileSize] || profileSize;
+    //     }
+    //
+    //     // Estrai le specifiche dalla sezione receipt
+    //     const receiptItems = document.querySelectorAll(
+    //       "#timSkuCfg-receipt-rows .tm-receipt__item"
+    //     );
+    //     let vcpu = "",
+    //       ram = "",
+    //       storage = "";
+    //
+    //     receiptItems.forEach(function (item) {
+    //       const title = item.querySelector(".tm-receipt__item-title");
+    //       const value = item.querySelector(".tm-receipt__item-value");
+    //       if (title && value) {
+    //         const titleText = title.textContent.trim().toLowerCase();
+    //         const valueText = value.textContent.trim();
+    //
+    //         if (titleText.includes("vcpu")) {
+    //           vcpu = valueText;
+    //         } else if (titleText.includes("ram")) {
+    //           ram = valueText;
+    //         } else if (titleText.includes("storage")) {
+    //           storage = valueText;
+    //         }
+    //       }
+    //     });
+    //
+    //     // Se non trova le specifiche nella sezione configurazione, usa valori di default
+    //     if (!vcpu || !ram || !storage) {
+    //       // Cerca nelle card dei profili selezionati
+    //       const selectedCard = document.querySelector(
+    //         "#timSkuCfg-skuRadios input:checked"
+    //       );
+    //       if (selectedCard) {
+    //         const card = selectedCard.closest(
+    //           ".to-configuratore-server__sku-radio"
+    //         );
+    //         if (card) {
+    //           const specs = card.querySelectorAll(".list-unstyled li");
+    //           const specTexts = [];
+    //           specs.forEach(function (spec) {
+    //             specTexts.push(spec.textContent.trim());
+    //           });
+    //
+    //           // Aggiorna la lista
+    //           riepilogoProfileSpecs.innerHTML = "";
+    //           specTexts.forEach(function (spec) {
+    //             const li = document.createElement("li");
+    //             li.textContent = spec;
+    //             riepilogoProfileSpecs.appendChild(li);
+    //           });
+    //           return;
+    //         }
+    //       }
+    //     }
+    //
+    //     // Aggiorna la lista con le specifiche trovate
+    //     if (vcpu && ram && storage) {
+    //       riepilogoProfileSpecs.innerHTML = "";
+    //       [vcpu + " vCPU", ram + " di RAM", storage + " di storage"].forEach(
+    //         function (spec) {
+    //           const li = document.createElement("li");
+    //           li.textContent = spec;
+    //           riepilogoProfileSpecs.appendChild(li);
+    //         }
+    //       );
+    //     }
+    //   }
+    // }
+
+    // Observer per monitorare le modifiche (COMMENTATO - ora usa approccio diverso)
+    // const observer = new MutationObserver(function () {
+    //   updateTotalPrice();
+    //   updateConfigSummary();
+    // });
+    //
+    // // Osserva i cambiamenti nel receipt panel
+    // const receiptPanel = document.getElementById("timSkuCfg-receiptPanel");
+    // if (receiptPanel) {
+    //   observer.observe(receiptPanel, {
+    //     childList: true,
+    //     characterData: true,
+    //     subtree: true,
+    //   });
+    // }
+    //
+    // // Osserva anche il nome SKU
+    // if (skuNameElement) {
+    //   observer.observe(skuNameElement, {
+    //     childList: true,
+    //     characterData: true,
+    //     subtree: true,
+    //   });
+    // }
+    //
+    // // Osserva le selezioni dei profili
+    // const skuRadiosContainer = document.getElementById("timSkuCfg-skuRadios");
+    // if (skuRadiosContainer) {
+    //   observer.observe(skuRadiosContainer, { childList: true, subtree: true });
+    //
+    //   // Aggiungi listener per i radio button
+    //   skuRadiosContainer.addEventListener("change", function () {
+    //     updateTotalPrice();
+    //     updateConfigSummary();
+    //   });
+    // }
+
+    // Aggiorna subito (solo prezzi - il profilo usa la funzione più in basso)
+    setTimeout(function () {
+      updateTotalPrice();
+    }, 500);
+
+    // Aggiorna periodicamente come fallback (solo prezzi)
+    setInterval(function () {
+      updateTotalPrice();
+    }, 1000);
+  </script>
+
+  <style>
+    .to-configuratore-server--cta.two-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    @media (min-width: 48em) {
+      .to-configuratore-server--cta.two-buttons {
+        display: flex;
+        flex-direction: row;
+        gap: 0.8rem;
+      }
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    #configuratore-server {
+      background-color: #f6f6fd;
+      padding-bottom: 32px;
+    }
+
+    /* Nascondi sticky quando riepilogo è aperto */
+    .riepilogo-offerta.riepilogo-visible .riepilogo-offerta__content {
+      display: none;
+    }
+
+    .riepilogo-offerta.riepilogo-visible .riepilogo-offerta__expand-section {
+      margin-bottom: 0;
+      /* background: #fff; */
+      border-radius: 24px 24px 0 0;
+      border-top: 1px solid #d0d4f3;
+    }
+
+    #configuratore-container {
+      padding-top: 0;
+    }
+
+    .gradient-decoration {
+      position: fixed;
+      bottom: -150px;
+      left: -150px;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(
+        circle,
+        rgba(1, 100, 242, 0.15) 0%,
+        rgba(0, 255, 255, 0.08) 50%,
+        transparent 70%
+      );
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .main-container {
+      max-width: 940px;
+      margin: 0 auto;
+      padding: 32px 16px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .main-title {
+      font-size: 28px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 31px;
+      margin-bottom: 32px;
+      text-align: center;
+    }
+
+    .configuratore-card {
+      background: #ffffff;
+      border-radius: 24px 24px 40px 40px;
+      padding: 48px 56px 56px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+      border: 1px solid #d0d4f3;
+
+      position: relative;
+      z-index: 1;
+    }
+
+    .section-title {
+      margin-bottom: 24px;
+      font-size: 24px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 31px;
+    }
+
+    .section-description {
+      color: #666666;
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 23px;
+      margin-bottom: 30px;
+    }
+
+    #timSkuCfg-skuRadios {
+      list-style: none;
+      display: flex;
+      gap: 16px;
+      margin-bottom: 56px;
+      align-items: stretch;
+      overflow: hidden;
+      overflow: auto;
+      /* Nascondo la scrollbar ma mantengo lo scroll */
+      scrollbar-width: none;
+      /* Firefox */
+      -ms-overflow-style: none;
+      /* IE/Edge */
+      scroll-snap-type: x mandatory;
+      /* Aggiungi snap scrolling */
+    }
+
+    /* Aggiungi snap per ogni card */
+    #timSkuCfg-skuRadios .tm-radiobuttons__opt {
+      scroll-snap-align: center;
+      scroll-snap-stop: always;
+    }
+
+    /* Nascondo scrollbar per WebKit browsers */
+    #timSkuCfg-skuRadios::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tm-radiobuttons__opt {
+      display: flex;
+      height: 100%;
+      margin-right: 0;
+    }
+
+    .tm-radiobuttons__label {
+      position: relative;
+      display: block;
+      cursor: pointer;
+      width: 100%;
+      height: 100%;
+    }
+
+    .tm-radiobuttons__radio {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .tm-sku-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 16px;
+      border: 1px solid #000;
+      border-radius: 16px;
+      background: #ffffff;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      height: 100%;
+      width: auto;
+    }
+
+    .tm-radiobuttons__label:hover .tm-sku-card {
+      border-color: #666666;
+      box-shadow: none;
+    }
+
+    .tm-radiobuttons__radio:checked + .tm-sku-card {
+      border: 1px solid #122ac2;
+      box-shadow: none;
+      background: #ffffff;
+    }
+
+    .tm-sku-card__check {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid #cdd5ff;
+      transition: background 0.2s ease, border-color 0.2s ease;
+      margin-bottom: 8px;
+      position: relative;
+    }
+
+    .tm-sku-card__check::after {
+      content: "";
+      position: absolute;
+      width: 10px;
+      height: 6px;
+      border: 2px solid #ffffff;
+      border-top: none;
+      border-right: none;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -60%) rotate(-45deg);
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .tm-radiobuttons__radio:checked + .tm-sku-card .tm-sku-card__check {
+      background: #122ac2;
+      border-color: #122ac2;
+    }
+
+    .tm-radiobuttons__radio:checked + .tm-sku-card .tm-sku-card__check::after {
+      opacity: 1;
+    }
+
+    .tm-sku-card__body {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-family: "TIMSans", sans-serif;
+      margin-bottom: 16px;
+    }
+
+    .tm-sku-card__title {
+      color: #000000;
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 24px;
+    }
+
+    .tm-sku-card__features {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      color: #666;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 18px;
+      margin-left: 8px;
+    }
+
+    .tm-sku-card__features li {
+      position: relative;
+      padding-left: 14px;
+    }
+
+    .tm-sku-card__features li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: #666;
+    }
+
+    .tm-sku-card__price {
+      display: flex;
+      align-items: center;
+      color: #000000;
+      font-weight: 500;
+      margin-top: auto;
+      flex-wrap: wrap;
+      align-self: end;
+    }
+
+    .tm-sku-card__price-main {
+      font-size: 35px;
+      font-weight: 500;
+      line-height: 35px;
+    }
+
+    .tm-sku-card__price-right {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .tm-sku-card__price-cents {
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 20px;
+    }
+
+    .tm-sku-card__price-period {
+      font-size: 10px;
+      font-weight: 400;
+      color: #000000;
+      text-transform: lowercase;
+      flex-basis: 100%;
+      margin-left: 0;
+      line-height: 12px;
+    }
+
+    .to-configuratore-server__sticky-bar {
+      display: none !important;
+    }
+
+    .tm-server-item {
+      padding: 24px 0;
+      border-bottom: 1px solid #d0d4f3;
+    }
+
+    .tm-server-item:last-child {
+      border-bottom: none;
+    }
+
+    .tm-server-item--wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .tm-server-item--content.-content-info {
+      flex: 1;
+      display: flex;
+      gap: 16px;
+      max-width: 493px;
+    }
+
+    .tm-counter {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      align-items: center;
+    }
+
+    .tm-counter__limits {
+      font-size: 10px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 13px;
+      color: #666;
+    }
+
+    .tm-server-item--icon {
+      display: none;
+    }
+
+    .tm-server-item--content-title .ta-heading {
+      color: #000000;
+      font-size: 18px;
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 20.25px;
+      margin-bottom: 4px;
+    }
+
+    .tm-server-item--content-text .ta-paragraph {
+      color: #666666;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 20px;
+    }
+
+    .tm-server-item--content.-content-input {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+      min-width: 260px;
+    }
+
+    .tm-counter__wrapper {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      width: 234px;
+    }
+
+    .tm-counter__wrapper-minus,
+    .tm-counter__wrapper-plus {
+      margin: 0;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid #122ac2;
+      background: #ffffff;
+      color: #122ac2;
+      font-size: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+      flex-shrink: 0;
+      position: relative;
+    }
+
+    .tm-counter__wrapper-minus::before,
+    .tm-counter__wrapper-plus::before {
+      font-size: 24px;
+      line-height: 1;
+    }
+
+    .tm-counter__wrapper-minus::before {
+      content: "−";
+    }
+
+    .tm-counter__wrapper-plus::before {
+      content: "+";
+    }
+
+    .tm-counter__wrapper-minus:disabled,
+    .tm-counter__wrapper-plus:disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+    }
+
+    .tm-counter__wrapper-value {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .tm-counter__wrapper-number {
+      flex: 1;
+      background: #ffffff;
+      color: #000;
+      font-size: 25px;
+      font-weight: 500;
+      line-height: 25px;
+      text-align: left;
+      margin: 0;
+      font-family: "TIMSans", sans-serif;
+      border: 0px;
+      transition: border-color 0.2s ease, color 0.2s ease;
+      height: unset;
+      border-radius: unset;
+    }
+
+    .tm-counter__wrapper-number:focus {
+      outline: none;
+      border-color: #122ac2;
+      color: #122ac2;
+    }
+
+    .tm-counter__wrapper--corrected .tm-counter__wrapper-number {
+      border-color: #d71920;
+      color: #d71920;
+    }
+
+    .tm-counter__unit {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 2px;
+      min-width: 36px;
+      color: #000000;
+      text-transform: uppercase;
+    }
+
+    .tm-counter__unit-label {
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 14px;
+    }
+
+    .tm-counter__unit-label.-hidden {
+      opacity: 0;
+      height: 14px;
+    }
+
+    .tm-counter__unit-max {
+      font-size: 9px;
+      font-weight: 400;
+    }
+
+    .tm-counter__text .ta-paragraph {
+      color: #7f7f7f;
+      font-size: 10px;
+      font-weight: 400;
+      line-height: 13px;
+      text-align: center;
+      margin-top: 4px;
+      width: 100%;
+    }
+
+    .ta-configuratore-select {
+      position: relative;
+    }
+
+    .ta-configuratore-select select.tm-select {
+      width: 235px;
+      height: 46px;
+      border: 1px solid #000;
+      border-radius: 10px;
+      padding: 0 36px 0 16px;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 18px;
+      color: #666666;
+      background: #ffffff
+        url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='%23666666' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+        no-repeat right 16px center;
+      background-size: 12px;
+      cursor: pointer;
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+    }
+
+    .ta-configuratore-select select.tm-select option {
+      font-size: 14px;
+      font-weight: 400;
+    }
+
+    .ta-configuratore-select select.tm-select:focus {
+      outline: none;
+      border-color: #0164f2;
+    }
+
+    .tm-alert {
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      line-height: 18px;
+      margin-top: 8px;
+    }
+
+    .tm-alert--warning {
+      background: #fff4e5;
+      color: #663c00;
+      border: 1px solid #ffd666;
+    }
+
+    .riepilogo-offerta {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #ffffff;
+      border: 1px solid #d0d4f3;
+      border-bottom: none;
+      border-top-left-radius: 40px;
+      border-top-right-radius: 40px;
+      padding: 8px 250px 24px 250px;
+      z-index: 1000;
+      display: none;
+      transform: translateY(100%);
+      transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1), display 0s 0.6s;
+    }
+
+    /* Riepilogo in primo piano quando espanso */
+    .riepilogo-offerta.riepilogo-visible {
+      z-index: 1100;
+      padding-bottom: 0;
+      padding-top: 0;
+      border-top-left-radius: 0;
+      border-top-right-radius: 0;
+    }
+
+    .riepilogo-offerta.visible {
+      display: block;
+      transform: translateY(0);
+      transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+      background-color: #fff;
+      padding-left: 0;
+      padding-right: 0;
+    }
+
+    .riepilogo-offerta__expand-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      margin-bottom: 4px;
+    }
+
+    /* Titolo "La tua configurazione" - nascosto su mobile, visibile su desktop */
+    .riepilogo-offerta__title {
+      display: none;
+    }
+
+    .expand-button-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .expand-button {
+      background: none;
+      border: none;
+      color: #122ac2;
+      font-size: 12px;
+      font-style: normal;
+      font-family: "TIMSans", sans-serif;
+      font-weight: 500;
+      text-transform: uppercase;
+      line-height: 15px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column-reverse;
+      align-items: center;
+      gap: 4px;
+      padding: 0;
+      transition: all 0.2s ease;
+    }
+
+    /* Testo del pulsante - gestione mobile/desktop */
+    .expand-button-text-mobile {
+      display: block;
+      /* Visibile di default su mobile e desktop quando chiuso */
+    }
+
+    .expand-button-text-desktop {
+      display: none;
+      /* Nascosto di default, mostrato solo su desktop quando espanso */
+    }
+
+    .expand-button:hover {
+      color: #122ac2;
+      cursor: pointer;
+    }
+
+    .expand-icon-wrapper {
+      width: 24px;
+      height: 24px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .expand-icon {
+      transition: transform 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Chevron - visibile su mobile, nascosto su desktop */
+    .expand-icon-chevron {
+      display: block;
+    }
+
+    /* X - nascosta su mobile, visibile su desktop */
+    .expand-icon-close {
+      display: none;
+    }
+
+    .expand-button.expanded .expand-icon .expand-icon-chevron {
+      transform: rotate(180deg);
+    }
+
+    /* Desktop styles */
+    @media (min-width: 769px) {
+      /* Stili per il riepilogo APERTO (expanded) su desktop */
+      .riepilogo-offerta.riepilogo-visible .riepilogo-offerta__expand-section {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        /* padding: 16px 133px; */
+        /*     padding: 16px clamp(16px, calc((100% - 1200px) / 2), 48px); */
+        background: white;
+        border-bottom: 1px solid #d0d4f3;
+        margin-bottom: 0;
+        border-radius: 0 0 0 0;
+        padding-left: max(16px, (100% - 1200px) / 2);
+        padding-right: max(16px, (100% - 1200px) / 2);
+        padding-top: 16px;
+        padding-bottom: 16px;
+        border-top: none;
+      }
+
+      /* Titolo visibile solo quando il riepilogo è aperto */
+      .riepilogo-offerta.riepilogo-visible .riepilogo-offerta__title {
+        display: block;
+        margin: 0;
+        color: #000000;
+        font-size: 28px;
+        font-family: "TIMSans", sans-serif;
+        font-weight: 500;
+        line-height: 31px;
+      }
+
+      .riepilogo-offerta.riepilogo-visible .expand-button-wrapper {
+        flex-direction: row;
+        align-items: center;
+      }
+
+      .riepilogo-offerta.riepilogo-visible .expand-button {
+        flex-direction: row;
+        gap: 4px;
+        padding: 8px 16px;
+        border-radius: 14px;
+        font-size: 16px;
+        line-height: 20px;
+        text-transform: none;
+      }
+
+      /* Su desktop quando CHIUSO: mostra il testo mobile */
+      .expand-button-text-mobile {
+        display: block;
+      }
+
+      /* Su desktop quando APERTO: nascondi il testo mobile e mostra il testo desktop */
+      .riepilogo-offerta.riepilogo-visible .expand-button-text-mobile {
+        display: none;
+      }
+
+      .riepilogo-offerta.riepilogo-visible .expand-button-text-desktop {
+        display: block;
+      }
+
+      /* Nascondi chevron su desktop quando è espanso */
+      .riepilogo-offerta.riepilogo-visible .expand-icon-chevron {
+        display: none;
+      }
+
+      /* Mostra X su desktop solo quando è espanso */
+      .riepilogo-offerta.riepilogo-visible .expand-icon-close {
+        display: block;
+      }
+
+      /* Quando non è espanso, nascondi la X */
+      .expand-icon-close {
+        display: none;
+      }
+
+      .expand-button.expanded .expand-icon .expand-icon-close {
+        transform: none;
+      }
+
+      /* Nascondi il titolo dentro il riepilogo quando è aperto su desktop */
+      .riepilogo-offerta.riepilogo-visible .tm-receipt__title {
+        display: none;
+        border-bottom: none;
+      }
+    }
+
+    .receipt-panel {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      border-top: none;
+      opacity: 0;
+    }
+
+    .receipt-panel.expanded {
+      /* background-color: #f6f6fd; */
+      /*     max-height: calc(100vh - 250px); */
+      overflow-y: auto;
+      /*       min-height: calc(100dvh - 250px); */
+      /*      min-height: 100%; */
+
+      border-top-left-radius: 0;
+      border-top-right-radius: 0;
+      opacity: 1;
+      transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+        opacity 0.3s ease 0.1s;
+      background: #f6f6fd;
+      padding-bottom: 40px;
+      height: calc(100dvh - 158px);
+      padding-top: 40px;
+    }
+
+    .receipt-content {
+      padding: 24px 32px;
+      padding-top: 0;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      /* gap: 24px; */
+      align-items: flex-start;
+      /*    gap: 93px; */
+      padding: 0;
+      justify-content: space-between;
+    }
+
+    .tm-receipt {
+      background: #ffffff;
+      border-radius: 32px;
+      padding: 0px;
+      border: 1px solid #d0d4f3;
+      min-width: 809px;
+      flex: 1;
+      /* width: 61%; */
+      min-width: unset;
+      margin-bottom: 40px;
+    }
+
+    .tm-receipt__title {
+      font-size: 32px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 36px;
+      color: #001136;
+      padding: 40px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid #d0d4f3;
+    }
+
+    .tm-receipt__title span {
+      font-size: 12px;
+      font-weight: 400;
+      color: #666666;
+      margin-left: 8px;
+    }
+
+    .tm-receipt__container {
+      padding: 40px;
+      padding-top: 32px;
+    }
+
+    .tm-receipt__cols {
+      display: flex;
+      /* align-items: baseline; */
+      justify-content: space-between;
+      /* align-items: center; */
+      /* margin-bottom: 16px; */
+    }
+
+    .tm-receipt__head {
+      font-size: 12px;
+      font-weight: 600;
+      color: #666666;
+      text-transform: uppercase;
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+    }
+
+    .tm-receipt__item-single {
+      /* border-bottom: 1px solid #f0f0f0; */
+      padding-bottom: 16px;
+    }
+
+    .tm-receipt__item-single:last-child {
+      border-bottom: none;
+    }
+
+    .tm-receipt__item-single-title {
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 23px;
+      color: #000000;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .tm-receipt__item-single-title span {
+      color: #122ac2;
+    }
+
+    .tm-receipt__col {
+      font-size: 24.357px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 17.357px;
+      color: #000000;
+      text-align: right;
+    }
+
+    .riepilogo-offerta__content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      max-width: 940px;
+      margin: 0 auto;
+    }
+
+    .riepilogo-offerta__price-section {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      width: 385px;
+    }
+
+    .riepilogo-offerta__price-label {
+      color: #001136;
+      font-size: 10px;
+      font-family: "TIMSans", sans-serif;
+      font-weight: 400;
+      line-height: 12px;
+    }
+
+    .riepilogo-offerta__price-display {
+      display: flex;
+      align-items: flex-start;
+      gap: 4px;
+    }
+
+    .riepilogo-offerta__price-main {
+      color: #001136;
+      font-size: 47px;
+      font-family: "TIMSans", sans-serif;
+      font-weight: 500;
+      line-height: 40px;
+    }
+
+    .riepilogo-offerta__price-suffix {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .riepilogo-offerta__price-cents {
+      color: #001136;
+      font-size: 27px;
+      font-family: "TIMSans", sans-serif;
+      font-weight: 500;
+      line-height: 27px;
+    }
+
+    .riepilogo-offerta__price-period {
+      color: #001136;
+      font-size: 10px;
+      font-family: "TIMSans", sans-serif;
+      font-weight: 400;
+      line-height: 12px;
+    }
+
+    .riepilogo-offerta__buttons {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .riepilogo-offerta__cta-button {
+      width: 320px;
+      height: 48px;
+      padding: 16px 32px;
+      background: #ffffff;
+      border: 2px solid #1f845a;
+      border-radius: 14px;
+      color: #1f845a;
+      font-size: 16px;
+      font-family: "TIMSans", sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 20px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      white-space: nowrap;
+    }
+
+    .riepilogo-offerta__cta-button:hover {
+      background: #1f845a;
+      color: #ffffff;
+    }
+
+    .riepilogo-offerta__buy-button {
+      width: 320px;
+      height: 48px;
+      padding: 16px 32px;
+      background: #122ac2;
+      border: none;
+      border-radius: 14px;
+      color: #ffffff;
+      font-size: 16px;
+      font-family: "TIMSans", sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 20px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      white-space: nowrap;
+    }
+
+    .riepilogo-offerta__buy-button:hover {
+      background: #081677;
+    }
+
+    /* Stili per il box riepilogo summary */
+    .riepilogo-summary-box {
+      border: 1px solid #d0d4f3;
+      border-radius: 32px;
+      padding: 32px;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-width: 280px;
+      height: fit-content;
+      position: sticky;
+      top: 0;
+      width: 30%;
+      gap: 0px;
+    }
+
+    .riepilogo-summary-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .riepilogo-summary-label {
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 26px;
+      color: #000000;
+      font-family: "TIMSans", sans-serif;
+    }
+
+    .riepilogo-summary-price {
+      display: flex;
+      align-items: flex-start;
+      gap: 2px;
+    }
+
+    .riepilogo-summary-price-main {
+      font-size: 30px;
+      font-weight: 500;
+      line-height: 26px;
+      color: #000000;
+      font-family: "TIMSans", sans-serif;
+    }
+
+    .riepilogo-summary-price-suffix {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .riepilogo-summary-price-cents {
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 17px;
+      color: #000000;
+      font-family: "TIMSans", sans-serif;
+      width: max-content;
+    }
+
+    .riepilogo-summary-price-vat {
+      font-size: 6.429px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 8px;
+      font-family: "TIMSans", sans-serif;
+    }
+
+    .riepilogo-summary-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .riepilogo-btn-primary {
+      width: 100%;
+      height: 48px;
+      padding: 16px 32px;
+      background: #122ac2;
+      border: none;
+      border-radius: 14px;
+      color: #ffffff;
+      font-size: 16px;
+      font-family: "TIMSans", sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 20px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      white-space: nowrap;
+    }
+
+    .riepilogo-btn-primary:hover {
+      background: #081677;
+    }
+
+    .riepilogo-btn-secondary {
+      width: 100%;
+      height: 48px;
+      padding: 16px 32px;
+      background: #ffffff;
+      border: 2px solid #1f845a;
+      border-radius: 14px;
+      color: #1f845a;
+      font-size: 16px;
+      font-family: "TIMSans", sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 20px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      white-space: nowrap;
+      display: none;
+    }
+
+    .riepilogo-btn-secondary:hover {
+      background: #1f845a;
+      color: #ffffff;
+    }
+
+    .riepilogo-summary-divider {
+      height: 1px;
+      background-color: #d0d4f3;
+      margin: 16px 0;
+    }
+
+    @media (max-width: 1200px) {
+      .riepilogo-offerta {
+        padding-left: 32px;
+        padding-right: 32px;
+      }
+
+      .receipt-content {
+        flex-direction: column;
+      }
+
+      .tm-receipt {
+        min-width: unset;
+      }
+
+      .riepilogo-summary-box {
+        position: static;
+        min-width: unset;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .has-stroke {
+        border-bottom: 1px solid #d0d4f3;
+      }
+      .expand-button-wrapper {
+        width: 100%;
+      }
+
+      .receipt-panel.expanded {
+        padding-top: 0;
+      }
+
+      /*      .riepilogo-offerta__expand-section {
+            border-bottom: 1px solid #d0d4f3;
+          } */
+      .expand-button {
+        flex-direction: row-reverse;
+        padding-top: 8px;
+        padding-bottom: 8px;
+      }
+
+      .riepilogo-summary-box {
+        width: 100%;
+      }
+
+      .tm-receipt {
+        border-radius: 0;
+        border: 0;
+        margin-bottom: 0;
+      }
+
+      .configuratore-card {
+        padding: 24px 0 24px 24px;
+      }
+
+      .section-title,
+      .section-description,
+      .padding-div {
+        padding-right: 24px;
+      }
+
+      .configuratore-card::after {
+        bottom: -200px;
+        height: 200px;
+      }
+
+      .riepilogo-offerta.visible {
+        padding-inline: 0;
+      }
+
+      .tm-server-item--wrapper {
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .riepilogo-offerta {
+        padding: 8px 24px 24px;
+      }
+
+      .tm-receipt__title {
+        padding: 24px;
+        padding-bottom: 24px;
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 31px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .tm-receipt__container {
+        padding: 24px;
+        padding-top: 24px;
+      }
+
+      .riepilogo-offerta__content {
+        flex-direction: column;
+        gap: 16px;
+        align-items: stretch;
+        margin-inline: 16px;
+      }
+
+      .riepilogo-offerta__price-section {
+        width: 100%;
+        height: auto;
+      }
+
+      .riepilogo-offerta__buttons {
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .riepilogo-offerta__cta-button,
+      .riepilogo-offerta__buy-button {
+        width: 100%;
+      }
+
+      .riepilogo-offerta__price-main {
+        font-size: 36px;
+        line-height: 32px;
+      }
+
+      .riepilogo-offerta__price-cents {
+        font-size: 20px;
+        line-height: 20px;
+      }
+
+      .tm-receipt__cols {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .tm-receipt__col {
+        text-align: left;
+      }
+
+      .receipt-content {
+        padding: 0;
+        gap: 0;
+      }
+
+      .riepilogo-offerta.riepilogo-visible .riepilogo-offerta__expand-section {
+        background-color: #fff;
+      }
+
+      .receipt-panel.expanded {
+        background-color: #fff;
+        padding-bottom: 0;
+      }
+
+      #timSkuCfg-receiptPanel {
+        width: 100% !important;
+      }
+    }
+
+    @media (max-width: 480px) {
+    }
+
+    @media (min-width: 768px) {
+      #configuratore-server {
+        background-color: #f6f6fd;
+        padding-bottom: 80px;
+
+        /*       background-color: #fff; */
+        background-image: url(/content/dam/flybu/img/tim-business-bg-cards.webp);
+        background-position: 10%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-blend-mode: multiply;
+        /* opzionale, se vuoi mischiare con il colore di fondo */
+      }
+
+      .main-container {
+        padding: 0;
+      }
+
+      .main-title {
+        padding-top: 80px;
+        font-size: 45px;
+        line-height: 50px;
+      }
+    }
+
+    .scroll-container {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      gap: 16px;
+      padding: 16px;
+      scroll-behavior: smooth;
+    }
+
+    .scroll-container li {
+      scroll-snap-align: start;
+      flex-shrink: 0;
+      width: 200px;
+      height: 100px;
+      background: #eee;
+      border-radius: 8px;
+    }
+
+    /* Barra di navigazione */
+    .scroll-nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      margin-top: 16px;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .scroll-nav {
+        display: none;
+      }
+    }
+
+    .scroll-dot {
+      width: 40px;
+      height: 3px;
+      border-radius: 5px;
+      background: #aaa;
+      transition: background-color 0.3s;
+    }
+
+    .scroll-dot.active {
+      background: #0042ff;
+    }
+
+    .input-container {
+      border: 1px solid #000;
+      border-radius: 10px;
+      padding: 12px;
+      height: 46px;
+      display: flex;
+      justify-content: space-between;
+      width: 127px;
+    }
+
+    .input-container:focus-within {
+      outline: none;
+      border-color: #122ac2;
+      color: #122ac2;
+    }
+
+    .input-place {
+      display: flex;
+      flex-direction: column;
+      justify-content: end;
+    }
+
+    .input-place-top {
+      font-size: 14.286px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 14.286px;
+      color: #666;
+    }
+
+    .input-place-bottom {
+      font-size: 7.143px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      color: #666;
+    }
+
+    .swiper-container {
+      z-index: 0;
+    }
+
+    @media (max-width: 767px) {
+      .riepilogo-summary-box {
+        border-bottom: none;
+        border-radius: 0;
+      }
+
+      .input-container {
+        width: 100%;
+      }
+
+      .tm-counter {
+        width: 100%;
+      }
+
+      .tm-counter__wrapper {
+        width: 100%;
+      }
+
+      .tm-counter__input-wrapper {
+        width: 100%;
+      }
+
+      .tm-counter__wrapper-value {
+        width: 100%;
+      }
+
+      .tm-server-item--content.-content-input {
+        width: 100%;
+        display: block;
+      }
+
+      .tm-server-item--content.-content-info {
+        width: 100%;
+      }
+
+      .ta-configuratore-select select.tm-select {
+        width: 100%;
+      }
+
+      .tm-sku-card {
+        width: 160px;
+      }
+    }
+
+    /* Stili per sezione riepilogo configurazione */
+    .riepilogo-config-section {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .riepilogo-config-title {
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 26px;
+      color: #000000;
+      font-family: "TIMSans", sans-serif;
+      margin-bottom: 4px;
+    }
+
+    .riepilogo-config-name {
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 23px;
+      color: #000000;
+      font-family: "TIMSans", sans-serif;
+    }
+
+    .riepilogo-config-list {
+      list-style: disc;
+      padding-left: 20px;
+      margin: 4px 0 0 0;
+    }
+
+    .riepilogo-config-list li {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+      color: #666666;
+      font-family: "TIMSans", sans-serif;
+    }
+
+    /* Aggiunto stile per il container scroll con touch scrolling */
+    #timSkuCfg-skuRadios {
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      /* Firefox */
+      -ms-overflow-style: none;
+      /* Internet Explorer 10+ */
+      -webkit-overflow-scrolling: touch;
+      /* iOS touch scrolling */
+      touch-action: pan-x;
+      /* Abilita swipe orizzontale su touch */
+    }
+
+    #timSkuCfg-skuRadios::-webkit-scrollbar {
+      display: none;
+      /* Chrome, Safari, Opera */
+    }
+
+    #timSkuCfg-receiptPanel {
+      width: 60%;
+    }
+
+    .tm-receipt__item-single:last-child {
+      padding-bottom: 0;
+    }
+
+    /* Applica lo stile quando è selezionata un'opzione valida E il select NON è in focus */
+    /* Questo previene che lo stile venga applicato al popup dropdown */
+    select.tm-select.selected-valid:not(:focus) {
+      font-weight: 500 !important;
+      font-size: 23px !important;
+    }
+
+    /* Quando il select è in focus (dropdown aperto), usa lo stile normale */
+    select.tm-select.selected-valid:focus {
+      font-weight: 400 !important;
+      font-size: 14px !important;
+    }
+
+    /* Assicura che le opzioni abbiano sempre lo stile normale */
+    select.tm-select.selected-valid option {
+      font-weight: 400 !important;
+      font-size: 14px !important;
+    }
+
+    /* Suggerimento Windows */
+    .windows-suggestion {
+      width: 100%;
+      padding: 16px;
+      background: #f6f6fd;
+      border-radius: 10px;
+      outline: 1px #d0d4f3 solid;
+      outline-offset: -1px;
+      margin-top: 16px;
+      color: #333333;
+      font-size: 14px;
+      font-family: "TIM Sans", sans-serif;
+      font-weight: 300;
+      line-height: 18px;
+      word-wrap: break-word;
+    }
+
+    @media (min-width: 48em) {
+      .windows-suggestion {
+        width: auto;
+        max-width: none;
+        width: 491px;
+        /* margin-left: 88px; */
+      }
+    }
+    .tm-radiobuttons__radio:checked + .tm-sku-card .tm-sku-card__check::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 16px;
+      height: 12px;
+      background: no-repeat center/contain
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='12' viewBox='0 0 16 12' fill='none'><path fill-rule='evenodd' clip-rule='evenodd' d='M13.4351 0.707031L14.4957 1.76769L5.74467 10.5187L0.707031 5.48109L1.76769 4.42043L5.74467 8.39741L13.4351 0.707031Z' fill='white' stroke='white'/></svg>");
+    }
+  </style>
+
+  <script>
+    (function () {
+      // Riferimenti agli elementi del summary box
+      const summaryPriceRecurrent = document.getElementById(
+        "price-recurrent-summary"
+      );
+      const summaryCentsRecurrent = document.getElementById(
+        "cents-recurrent-summary"
+      );
+      const summaryPriceSetup = document.getElementById("price-setup-summary");
+      const summaryCentsSetup = document.getElementById("cents-setup-summary");
+
+      // Riferimenti agli elementi della sticky bar (destinazione)
+      const stickyPriceMain = document.getElementById("prezzo-totale-main");
+      const stickyPriceCents = document.getElementById("prezzo-totale-cents");
+
+      // Funzione per copiare il prezzo dal summary alla sticky
+      function syncStickyPrice() {
+        if (summaryPriceRecurrent && stickyPriceMain) {
+          stickyPriceMain.textContent = summaryPriceRecurrent.textContent;
+        }
+        if (summaryCentsRecurrent && stickyPriceCents) {
+          stickyPriceCents.textContent = summaryCentsRecurrent.textContent;
+        }
+      }
+
+      // Observer che monitora le modifiche agli elementi del summary
+      const observer = new MutationObserver(syncStickyPrice);
+
+      // Osserva gli elementi del summary
+      [summaryPriceRecurrent, summaryCentsRecurrent].forEach(function (el) {
+        if (el) {
+          observer.observe(el, {
+            childList: true,
+            characterData: true,
+            subtree: true,
+          });
+        }
+      });
+
+      // Sincronizza subito i valori iniziali
+      syncStickyPrice();
+
+      // Sincronizza anche ogni 500ms come fallback
+      setInterval(syncStickyPrice, 500);
+    })();
+  </script>
+
+  <script>
+    (function () {
+      console.log("[Profile Summary] Script inizializzato");
+
+      const riepilogoProfileName = document.getElementById(
+        "timSkuCfg-recap-skuName-display"
+      );
+      const riepilogoProfileSpecs = document.getElementById(
+        "timSkuCfg-recap-profile-specs"
+      );
+
+      // Mappatura statica dei profili (le chiavi devono corrispondere ai value dei radio button)
+      const PROFILE_DATA = {
+        XS: {
+          name: "Extra Small",
+          specs: ["1 vCPU", "2 GB di RAM", "50 GB di storage"],
+        },
+        S: {
+          name: "Small",
+          specs: ["2 vCPU", "4 GB di RAM", "100 GB di storage"],
+        },
+        M: {
+          name: "Medium",
+          specs: ["4 vCPU", "8 GB di RAM", "150 GB di storage"],
+        },
+        L: {
+          name: "Large",
+          specs: ["8 vCPU", "16 GB di RAM", "200 GB di storage"],
+        },
+        XL: {
+          name: "Extra Large",
+          specs: ["16 vCPU", "32 GB di RAM", "250 GB di storage"],
+        },
+      };
+
+      function updateConfigSummary() {
+        console.log("[Profile Summary] updateConfigSummary chiamata");
+
+        // Trova il radio button selezionato
+        const selectedInput = document.querySelector(
+          '#timSkuCfg-skuRadios input[type="radio"]:checked'
+        );
+
+        if (!selectedInput) {
+          console.log("[Profile Summary] Nessun radio button selezionato");
+          return;
+        }
+
+        const profileId = selectedInput.value;
+        console.log("[Profile Summary] Radio selezionato:", profileId);
+
+        // Recupera i dati dalla mappatura statica
+        const profileData = PROFILE_DATA[profileId];
+
+        if (!profileData) {
+          console.log(
+            "[Profile Summary] Profilo non trovato nella mappatura:",
+            profileId
+          );
+          return;
+        }
+
+        console.log("[Profile Summary] Dati profilo:", profileData);
+
+        // Funzione helper per aggiornare un elemento
+        function updateElement(nameElement, specsElement) {
+          if (!nameElement || !specsElement) return false;
+
+          nameElement.textContent = profileData.name;
+          specsElement.innerHTML = "";
+          profileData.specs.forEach(function (spec) {
+            const li = document.createElement("li");
+            li.textContent = spec;
+            specsElement.appendChild(li);
+          });
+          return true;
+        }
+
+        // Aggiorna nella sticky bar (elementi originali con ID)
+        const updated1 = updateElement(
+          riepilogoProfileName,
+          riepilogoProfileSpecs
+        );
+        console.log("[Profile Summary] Sticky bar aggiornata:", updated1);
+
+        // Aggiorna anche nel pannello clonato (senza ID) se esiste
+        const clonedPanel = document.querySelector(
+          "#timSkuCfg-receiptPanel .tm-receipt"
+        );
+        if (clonedPanel) {
+          // Cerca gli elementi nel clone (non hanno ID, usa selettori più specifici)
+          const clonedNameElements = clonedPanel.querySelectorAll(
+            '[style*="font-size: 18px"][style*="font-weight: 400"]'
+          );
+          const clonedSpecsElements = clonedPanel.querySelectorAll(
+            '[style*="list-style: disc"]'
+          );
+
+          // Cerca l'elemento del nome profilo (dovrebbe essere il primo dopo "Profilo base")
+          for (let i = 0; i < clonedNameElements.length; i++) {
+            const elem = clonedNameElements[i];
+            // Controlla se è l'elemento del profilo (non ha altri attributi specifici)
+            if (
+              !elem.id &&
+              elem.textContent
+                .trim()
+                .match(/^(Extra Small|Small|Medium|Large|Extra Large)$/)
+            ) {
+              elem.textContent = profileData.name;
+              console.log("[Profile Summary] Nome profilo clonato aggiornato");
+              break;
+            }
+          }
+
+          // Aggiorna le specs nel clone
+          for (let i = 0; i < clonedSpecsElements.length; i++) {
+            const elem = clonedSpecsElements[i];
+            if (!elem.id && elem.tagName === "UL") {
+              elem.innerHTML = "";
+              profileData.specs.forEach(function (spec) {
+                const li = document.createElement("li");
+                li.textContent = spec;
+                elem.appendChild(li);
+              });
+              console.log("[Profile Summary] Specs profilo clonato aggiornate");
+              break;
+            }
+          }
+        }
+
+        console.log("[Profile Summary] Aggiornamento completato");
+      }
+
+      // Esponi la funzione globalmente per permettere ad altri script di chiamarla
+      window.updateConfigSummary = updateConfigSummary;
+
+      // Listener per i cambiamenti dei profili
+      const skuRadiosContainer = document.getElementById("timSkuCfg-skuRadios");
+      if (skuRadiosContainer) {
+        console.log("[Profile Summary] Container trovato, aggiungo listener");
+
+        // Event listener per i cambiamenti - usa setTimeout per aspettare che il DOM sia aggiornato
+        skuRadiosContainer.addEventListener("change", function (e) {
+          if (e.target.type === "radio") {
+            console.log(
+              "[Profile Summary] Evento change rilevato, profilo:",
+              e.target.value
+            );
+            // Usa setTimeout 0 per aspettare che il browser completi l'aggiornamento del DOM
+            setTimeout(function () {
+              updateConfigSummary();
+            }, 50);
+          }
+        });
+      } else {
+        console.log("[Profile Summary] Container non trovato");
+      }
+
+      // Aspetta che le card siano caricate e inizializza
+      function waitForCardsAndInit() {
+        const cards = document.querySelectorAll(
+          "#timSkuCfg-skuRadios .tm-radiobuttons__opt"
+        );
+        if (cards.length > 0) {
+          console.log(
+            "[Profile Summary] Cards caricate (" +
+              cards.length +
+              "), inizializzo"
+          );
+          setTimeout(updateConfigSummary, 200);
+        } else {
+          console.log(
+            "[Profile Summary] Cards non ancora caricate, riprovo..."
+          );
+          setTimeout(waitForCardsAndInit, 500);
+        }
+      }
+
+      waitForCardsAndInit();
+    })();
+  </script>
+
+  <script>
+    (function () {
+      const scrollContainer = document.getElementById("timSkuCfg-skuRadios");
+      const scrollDots = document.querySelectorAll(".scroll-dot");
+
+      if (!scrollContainer || scrollDots.length === 0) return;
+
+      let isScrollingProgrammatically = false;
+
+      // Ottieni tutte le card
+      function getCards() {
+        return Array.from(
+          scrollContainer.querySelectorAll(".tm-radiobuttons__opt")
+        );
+      }
+
+      // Funzione per aggiornare i dots in base alla posizione dello scroll
+      function updateDotsBasedOnScroll() {
+        const cards = getCards();
+        if (cards.length === 0) return;
+
+        const scrollLeft = scrollContainer.scrollLeft;
+        const containerWidth = scrollContainer.offsetWidth;
+
+        // Calcola quale card è più visibile
+        let maxVisibility = 0;
+        let mostVisibleIndex = 0;
+
+        cards.forEach(function (card, index) {
+          const cardRect = card.getBoundingClientRect();
+          const containerRect = scrollContainer.getBoundingClientRect();
+
+          // Calcola quanto della card è visibile
+          const visibleLeft = Math.max(cardRect.left, containerRect.left);
+          const visibleRight = Math.min(cardRect.right, containerRect.right);
+          const visibleWidth = Math.max(0, visibleRight - visibleLeft);
+
+          if (visibleWidth > maxVisibility) {
+            maxVisibility = visibleWidth;
+            mostVisibleIndex = index;
+          }
+        });
+
+        // Aggiorna i dots
+        scrollDots.forEach(function (dot, index) {
+          if (index === mostVisibleIndex) {
+            dot.classList.add("active");
+          } else {
+            dot.classList.remove("active");
+          }
+        });
+      }
+
+      // Listener per scroll - aggiorna dots in tempo reale durante lo swipe
+      scrollContainer.addEventListener(
+        "scroll",
+        function () {
+          updateDotsBasedOnScroll();
+        },
+        { passive: true }
+      );
+
+      // Click sui dots per navigare
+      scrollDots.forEach(function (dot, index) {
+        dot.addEventListener("click", function () {
+          const cards = getCards();
+          if (cards[index]) {
+            isScrollingProgrammatically = true;
+            cards[index].scrollIntoView({
+              behavior: "smooth",
+              block: "nearest",
+              inline: "center",
+            });
+            setTimeout(function () {
+              isScrollingProgrammatically = false;
+            }, 600);
+          }
+        });
+      });
+
+      // Listener per cambio profilo - aggiorna anche i dots
+      scrollContainer.addEventListener("change", function (e) {
+        // Aggiorna i dots dopo un breve delay
+        setTimeout(updateDotsBasedOnScroll, 100);
+      });
+
+      // Previeni scroll automatico quando un radio button prende il focus
+      let savedScrollPosition = 0;
+      let isUserScrolling = false;
+      let isTouchDevice = false;
+      let touchStartScroll = 0;
+
+      // Rileva se è un touch device e salva la posizione scroll
+      scrollContainer.addEventListener(
+        "touchstart",
+        function (e) {
+          isTouchDevice = true;
+          isUserScrolling = true;
+          // Salva la posizione scroll all'inizio del touch
+          touchStartScroll = scrollContainer.scrollLeft;
+          savedScrollPosition = scrollContainer.scrollLeft;
+          console.log(
+            "[Swiper] Touch start - posizione salvata:",
+            savedScrollPosition
+          );
+        },
+        { passive: true }
+      );
+
+      scrollContainer.addEventListener(
+        "touchmove",
+        function () {
+          isUserScrolling = true;
+        },
+        { passive: true }
+      );
+
+      scrollContainer.addEventListener(
+        "touchend",
+        function () {
+          // Mantieni isUserScrolling true per un po' dopo il touch per permettere l'inertial scrolling
+          setTimeout(function () {
+            isUserScrolling = false;
+          }, 500);
+        },
+        { passive: true }
+      );
+
+      // Solo per mouse (non touch)
+      scrollContainer.addEventListener(
+        "mousedown",
+        function (e) {
+          // Ignora se è un touch device
+          if (isTouchDevice) return;
+
+          // Salva la posizione prima che il click venga processato
+          savedScrollPosition = scrollContainer.scrollLeft;
+          console.log(
+            "[Swiper] Mouse click - posizione salvata:",
+            savedScrollPosition
+          );
+        },
+        true
+      );
+
+      // Intercetta quando un radio button prende focus e ripristina lo scroll
+      scrollContainer.addEventListener(
+        "focus",
+        function (e) {
+          if (e.target.type === "radio") {
+            console.log(
+              "[Swiper] Radio focus rilevato, isTouchDevice:",
+              isTouchDevice
+            );
+
+            // Per touch device, previeni SEMPRE lo scroll causato dal focus
+            if (isTouchDevice) {
+              console.log(
+                "[Swiper] Touch device - previeni scroll focus, ripristino a:",
+                savedScrollPosition
+              );
+              e.preventDefault();
+              requestAnimationFrame(function () {
+                scrollContainer.scrollLeft = savedScrollPosition;
+              });
+              // Mantieni la posizione per un po' perché il browser potrebbe provare a scrollare più volte
+              setTimeout(function () {
+                scrollContainer.scrollLeft = savedScrollPosition;
+              }, 50);
+            }
+            // Per mouse, previeni solo se non sta scrollando
+            else if (!isUserScrolling) {
+              console.log("[Swiper] Mouse - ripristino scroll");
+              requestAnimationFrame(function () {
+                scrollContainer.scrollLeft = savedScrollPosition;
+              });
+            }
+          }
+        },
+        true
+      );
+
+      // Inizializza i dots dopo che le card sono state generate
+      setTimeout(updateDotsBasedOnScroll, 500);
+    })();
+    window.addEventListener("load", () => {
+      const header = document.querySelector(".to-header");
+      const footerEl = document.querySelector(".riepilogo-offerta"); // se necessario
+
+      if (!header) {
+        console.warn("Elemento .to-header non trovato!");
+        return;
+      }
+
+      // crea o riusa <style> dinamico per top
+      let dynamicStyle = document.getElementById("dynamic-riepilogo-style");
+      if (!dynamicStyle) {
+        dynamicStyle = document.createElement("style");
+        dynamicStyle.id = "dynamic-riepilogo-style";
+        document.head.appendChild(dynamicStyle);
+      }
+
+      function aggiornaTop() {
+        const altezza = header.offsetHeight;
+        dynamicStyle.textContent = `.riepilogo-visible { top: ${altezza}px !important; background: #f6f6fd !important;}`;
+        console.log(
+          "✅ Top aggiornato per .riepilogo-visible:",
+          altezza + "px"
+        );
+      }
+
+      aggiornaTop();
+      window.addEventListener("resize", aggiornaTop);
+
+      // 🔍 osserva receipt-panel per cambi di classe `.expanded`
+      const receiptPanel = document.querySelector(".receipt-panel");
+      if (receiptPanel) {
+        const observerReceipt = new MutationObserver((mutations) => {
+          for (const mutation of mutations) {
+            if (
+              mutation.type === "attributes" &&
+              mutation.attributeName === "class"
+            ) {
+              if (receiptPanel.classList.contains("expanded")) {
+                receiptPanel.style.setProperty(
+                  "max-height",
+                  "unset",
+                  "important"
+                );
+
+                const el = document.querySelector(
+                  "riepilogo-offerta__expand-section"
+                );
+                console.log("el", el);
+                el.style.borderBottom = "1px";
+
+                /* radius */
+
+                const summaryEL = document.getElementById("summary-box");
+                if (window.innerWidth < 768) {
+                  console.log("entra");
+                  summaryEL.style.borderBottomLeftRadius = "0px";
+                  summaryEL.style.borderBottomRightRadius = "0px";
+                  summaryEL.style.borderTopLeftRadius = "0px";
+                  summaryEL.style.borderTopRightRadius = "0px";
+                  summaryEL.style.borderBottomWidth = "0px";
+                }
+
+                console.log("✅ .expanded aggiunta ⇒ max-height: unset");
+              } else {
+                // opzionale: ripristina valore di default
+                receiptPanel.style.removeProperty("max-height");
+                console.log("↩️ .expanded rimossa ⇒ max-height rimosso");
+              }
+            }
+          }
+        });
+
+        observerReceipt.observe(receiptPanel, { attributes: true });
+      }
+
+      // opzionale: osserva anche footerEl per attivare aggiornamenti top
+      if (footerEl) {
+        const observerFooter = new MutationObserver((mutations) => {
+          for (const mutation of mutations) {
+            if (
+              mutation.type === "attributes" &&
+              mutation.attributeName === "class" &&
+              mutation.target.classList.contains("riepilogo-visible")
+            ) {
+              aggiornaTop();
+            }
+          }
+        });
+        observerFooter.observe(footerEl, { attributes: true });
+      }
+    });
+
+    function dynamicReceiptHeight() {
+      const header = document.querySelector(".to-header");
+      const expandSection = document.querySelector(
+        ".riepilogo-offerta__expand-section"
+      );
+      if (!header) return;
+
+      const receiptPanel = document.querySelector(".receipt-panel");
+      if (!receiptPanel) return;
+
+      const hHeader = header.offsetHeight;
+      const hExpand = expandSection?.offsetHeight || 0;
+
+      const calcValue = `calc(100dvh - ${hHeader + hExpand}px)`;
+
+      // Itera su tutti i fogli di stile della pagina
+      for (const sheet of document.styleSheets) {
+        try {
+          // Ogni stylesheet ha una lista di regole CSS
+          for (const rule of sheet.cssRules) {
+            if (rule.selectorText === ".receipt-panel.expanded") {
+              // Trovata la regola giusta 👉 modifico direttamente la proprietà
+              rule.style.setProperty("height", calcValue, "important");
+              rule.style.setProperty("max-height", "none", "important");
+              console.log(
+                "✅ Regola .receipt-panel.expanded aggiornata:",
+                calcValue
+              );
+
+              const bodyEL = document.getElementsByName("body");
+              bodyEL.setProperty("overflow", "hidden", "important");
+            }
+          }
+        } catch (error) {
+          // Alcuni stylesheet esterni (es. da CDN) non permettono accesso per CORS
+          console.warn("Impossibile accedere a uno stylesheet:", error);
+        }
+      }
+    }
+    window.addEventListener("load", () => {
+      setTimeout(dynamicReceiptHeight, 500);
+    });
+
+    // Funzione per inizializzare lo stile del select IP
+    function initSelectIPStyle() {
+      const select = document.getElementById("timSkuCfg-input-ip");
+
+      if (!select) {
+        console.log("[IP Select] Select non trovato ancora");
+        return false;
+      }
+
+      // Controlla se è già stato inizializzato per evitare duplicati
+      if (select.dataset.styleInitialized === "true") {
+        console.log("[IP Select] Select già inizializzato, skip");
+        return true;
+      }
+
+      console.log("[IP Select] Select trovato! Valore attuale:", select.value);
+
+      // Applica lo stile SEMPRE al select
+      // Lo stile CSS è configurato per applicarsi solo al valore visibile,
+      // non alle opzioni del dropdown
+      console.log("[IP Select] ✅ Applico classe selected-valid sempre");
+      select.classList.add("selected-valid");
+
+      // Aggiungi event listener per rimuovere il focus dopo la chiusura del dropdown
+      // Questo previene che lo stile :focus rimanga attivo dopo aver chiuso il dropdown
+      select.addEventListener("change", function () {
+        console.log("[IP Select] Change evento - rimuovo focus");
+        // Rimuovi il focus dopo un brevissimo delay per permettere al browser di processare il change
+        setTimeout(function () {
+          select.blur();
+        }, 10);
+      });
+
+      // Anche quando si clicca via senza cambiare valore
+      select.addEventListener("blur", function () {
+        console.log("[IP Select] Blur evento - focus rimosso");
+      });
+
+      // Marca come inizializzato
+      select.dataset.styleInitialized = "true";
+
+      console.log("[IP Select] ✅ Inizializzazione completata");
+      return true;
+    }
+
+    // Prova a inizializzare quando il DOM è pronto
+    window.addEventListener("DOMContentLoaded", () => {
+      console.log("[IP Select] DOMContentLoaded - inizio inizializzazione");
+
+      // Prova subito
+      initSelectIPStyle();
+
+      console.log("[IP Select] Avvio observer per monitorare cambiamenti");
+
+      // Observer che continua a monitorare - NON disconnette mai
+      // Questo permette di ri-inizializzare il select ogni volta che viene ricreato (es. cambio profilo)
+      const observer = new MutationObserver(() => {
+        const select = document.getElementById("timSkuCfg-input-ip");
+        // Se il select esiste ma non è inizializzato, inizializzalo
+        if (select && select.dataset.styleInitialized !== "true") {
+          console.log("[IP Select] Select ricreato, ri-inizializzo");
+          initSelectIPStyle();
+        }
+      });
+
+      const itemsContainer = document.getElementById("timSkuCfg-items");
+      if (itemsContainer) {
+        console.log("[IP Select] Observer attivato su timSkuCfg-items");
+        observer.observe(itemsContainer, { childList: true, subtree: true });
+      } else {
+        console.log("[IP Select] ❌ Container timSkuCfg-items non trovato");
+      }
+    });
+    const riepilogo = document.querySelector(".riepilogo-offerta");
+    const targetEl = document.querySelector(".expand-button-wrapper");
+
+    if (riepilogo && targetEl) {
+      // Funzione che aggiorna lo stroke in base alla classe presente
+      const updateStroke = () => {
+        if (riepilogo.classList.contains("riepilogo-visible")) {
+          targetEl.classList.add("has-stroke");
+          document.body.style.overflow = "hidden"; // 🚫 blocca scroll
+          /*           document.body.style.position = "fixed";
+          document.body.style.width = "100%"; */
+        } else {
+          targetEl.classList.remove("has-stroke");
+          document.body.style.overflow = "";
+          document.body.style.position = "";
+          document.body.style.width = "";
+        }
+      };
+
+      // Controllo iniziale
+      updateStroke();
+
+      // Intercetta ogni variazione di classe
+      const observer = new MutationObserver((mutationsList) => {
+        for (const mutation of mutationsList) {
+          if (mutation.attributeName === "class") {
+            updateStroke();
+          }
+        }
+      });
+
+      observer.observe(riepilogo, { attributes: true });
+    }
+  </script>
+</html>

@@ -1,0 +1,11 @@
+cta:
+  grid:
+    -
+      title: "Blog"
+      cta:
+        - { label: "Tutti gli articoli", link: "/blog" }
+    -
+      title: "Sei pronto a innovare il tuo prodotto?"
+      description: "Collaboriamo insieme per trovare la migliore soluzione digitale che si adatta alle tue esigenze."
+      cta:
+        - { label: "Contattaci", link: "/contact" }
